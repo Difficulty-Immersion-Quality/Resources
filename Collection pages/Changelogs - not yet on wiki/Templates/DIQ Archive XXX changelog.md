@@ -10,48 +10,44 @@
 
 ### Spells:✨
 
--
+- 
 
 ### Feats:💪
 
--
+- 
 
 ### Classes and class features:📊
 
--
+- 
 
 ### Gameplay:🧌
 
--
+- 
 
 ### Items:⚔️
 
--
+- 
 
 ### Dialogue and cutscenes:🤗
 
--
+- 
 
 ### UI:💻
 
--
+- 
 
 ### Visuals:📸
 
--
+- 
 
 ### Character customisation:👗
 
--
+- 
 
 ### Other:🔍
 
--
+- 
 
-## Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
-
--
-
-## Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm): 🗑
+## Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
 
 -

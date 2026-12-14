@@ -1,19 +1,18 @@
-### Revision X Changelog (Work in progress)
+# 🔥Patch #8/Hotfix #36 - TITLE🔥
 
-# 🔥Patch #8/Hotfix #36 - XXXXXXXXXXXXXXXXXXX.🔥
-
-### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Kofi](https://ko-fi.com/baldursgoonsack)!💖
+### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
 ***
 
-- Read!📜Follow [updating instructions](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/04-Updating)!
+- Read!📜Follow [updating instructions](https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/04-Updating)!
 - [BG3MM](https://github.com/LaughingLeader/BG3ModManager) version [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.9).
-- Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
-- Save safe!✅**BUT**, updating instructions must be followed and the following must actually be read.
+- [Vortex](https://www.nexusmods.com/vortex) version [X.XX](https://github.com/Nexus-Mods/Vortex/releases/tag/vX.XX.0)+.
+- Get the updated load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
+- Save safe!✅**BUT**, updating instructions must be followed and the following changelog should be read.
 
 ***
 
-- Stuff
+- 
 
 ***
 
@@ -21,43 +20,43 @@
 
 ### Spells:✨
 
--
+- 
 
 ### Feats:💪
 
--
+- 
 
 ### Classes and class features:📊
 
--
+- 
 
 ### Gameplay:🧌
 
--
+- 
 
 ### Items:⚔️
 
--
+- 
 
 ### Dialogue and cutscenes:🤗
 
--
+- 
 
 ### UI:💻
 
--
+- 
 
 ### Visuals:📸
 
--
+- 
 
 ### Character customisation:👗
 
--
+- 
 
 ### Other:🔍
 
--
+- 
 
 ***
 
@@ -65,27 +64,19 @@
 
 ### Moved to optional mods: 💯
 
--
+- 
 
 ### Moved from optional mods to main list: 💯
 
--
+- 
 
-### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
 
--
+- 
 
-### Moved from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) to [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
+### Moved from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) to [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
 
--
-
-### Moved to [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm): 🥵
-
--
-
-### Moved from [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) to [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
-
--
+- 
 
 ***
 
@@ -93,94 +84,98 @@
 
 ### Spells:✨
 
--
+- 
 
 ### Feats:💪
 
--
+- 
 
 ### Classes and class features:📊
 
--
+- 
 
 ### Gameplay:🧌
 
--
+- 
 
 ### Items:⚔️
 
--
+- 
 
 ### Dialogue and cutscenes:🤗
 
--
+- 
 
 ### UI:💻
 
--
+- 
 
 ### Visuals:📸
 
--
+- 
 
 ### Character customisation:👗
 
--
+- 
 
 ### Other:🔍
 
--
+- 
 
-### Added to optional mods: 📦
+### Added to optional mods: 💯
 
--
+- 
 
 ***
 
-## Updated 🔧
+# Updated 🔧
 
 > 📌It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
 ### Spells:✨
 
--
+- 
 
 ### Feats:💪
 
--
+- 
 
 ### Classes and class features:📊
 
--
+- 
 
 ### Gameplay:🧌
 
--
+- 
 
 ### Items:⚔️
 
--
+- 
 
 ### Dialogue and cutscenes:🤗
 
--
+- 
 
 ### UI:💻
 
--
+- 
 
 ### Visuals:📸
 
--
+- 
 
 ### Character customisation:👗
 
--
+- 
 
 ### Other:🔍
 
--
+- 
 
 ### Updated optional mods: 🔧
 
--
+- 
+
+***
+
+# Auto-generated changelog
