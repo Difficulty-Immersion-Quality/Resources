@@ -153,7 +153,6 @@
 
 ### Visuals:📸
 
-- [Immersive World Textures](https://www.nexusmods.com/baldursgate3/mods/18252) `Architecture`; `Armor`; `Bodies`; `Clothing`; `Creatures`; `Decoration`; `Effects`; `Nature`; `Props`; `Weapons`
 - [STAV - Snailzx Tattoos And VTs](https://www.nexusmods.com/baldursgate3/mods/23613) `STAV`; `STAV - VT`; `Default Genital Tattoos`
 - [Glow Eyes - Universal Automatic Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/25103) `Glow Eyes - Universal Automatic Patcher`
 - [Dirt B Gone - NPC Edition](https://www.nexusmods.com/baldursgate3/mods/18263)&#x20;
@@ -191,6 +190,7 @@
 - [Hit Dice RAW](https://www.nexusmods.com/baldursgate3/mods/22898) `Hit Dice RAW - Faster Casting`
 - [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) `WASD`
 - [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945)&#x20;
+- [Immersive World Textures](https://www.nexusmods.com/baldursgate3/mods/18252) `Architecture`; `Armor`; `Bodies`; `Clothing`; `Creatures`; `Decoration`; `Effects`; `Nature`; `Props`; `Weapons`
 
 ***
 
