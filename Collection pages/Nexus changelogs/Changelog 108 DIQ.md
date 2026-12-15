@@ -1,0 +1,93 @@
+# 🔥Patch #7 - THIS IS A TEST BUILD!🔥
+
+### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
+
+***
+
+# Updated 🔧
+
+- [Carry Weight Increased - Up To Over 9000](https://www.nexusmods.com/baldursgate3/mods/522) `X100 Increase`; `Standalone - Pickup and Send Heavy Objects - V2`
+- [No Press Any Key Menu](https://www.nexusmods.com/baldursgate3/mods/745) `for MCM`
+- [Better Combat Log 2](https://www.nexusmods.com/baldursgate3/mods/2212)
+- [Better Maps All-In-One](https://www.nexusmods.com/baldursgate3/mods/2256) `Better Map .85 Scale`; `Better Map Icons`; `Clear Map No Grid`
+- [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) `16to9 5x33 grid 0.75`
+- [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597) + `Addon for Default and Default IUI versions`
+- [ReactionPointsOnUI Patch 7](https://www.nexusmods.com/baldursgate3/mods/12151)
+- [Exhaustion. Resources regen. Final version with add-ons.](https://www.nexusmods.com/baldursgate3/mods/2986) \
+  x9 files swapped for [Custom Exhaustion with Addons Patch 7.](https://www.nexusmods.com/baldursgate3/mods/12165) x9 files.
+- [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) + `Standalone AI`
+- [Infinite Turn Fix](https://www.nexusmods.com/baldursgate3/mods/11440)
+- [Fix Stragglers](https://www.nexusmods.com/baldursgate3/mods/10795)
+- [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172)
+- [BlocknMiss Differentiation](https://www.nexusmods.com/baldursgate3/mods/9646)
+- [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312)
+- [Unofficial Bug Fixer](https://www.nexusmods.com/baldursgate3/mods/5595)
+- [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119)
+- [Remove Broken Objects](https://www.nexusmods.com/baldursgate3/mods/6627)
+- [Unarmed and Upgraded - Monk Equipment](https://www.nexusmods.com/baldursgate3/mods/7254)
+- [Faith and Fortitude - Cleric Equipment](https://www.nexusmods.com/baldursgate3/mods/9415)
+- [Gifts of the Absolute - Branded Equipment](https://www.nexusmods.com/baldursgate3/mods/11487)
+- [Grove and Growl - Druid Equipment](https://www.nexusmods.com/baldursgate3/mods/10304)
+- [Ancient Jewelry](https://www.nexusmods.com/baldursgate3/mods/1425)
+- [Ancient Weaponry](https://www.nexusmods.com/baldursgate3/mods/4584)
+- FocusBG3 Repository + _Lodestones_.
+- WASD Character Movement
+- Native Camera Tweaks
+- Auto Send Food To Camp
+- Auto Lockpicking
+- Reduce NPC Banter Repetitiveness
+- Encounters Overhaul - Additional Enemies and Encounters _ZeroXP_.
+- ImpUI (ImprovedUI) Patch7Ready
+- Mod Configuration Menu (MCM)
+- Magic Mirror Menu (MMM)
+- Better Character and Party Panels
+- Better Containers
+- Better Split Item Menu
+- Better Trade Menu
+- Dynamic Sidebar
+- Better Various Widgets
+- Companions Panel and Camp Chest Everywhere
+- Better Topbar
+- Better Target Info
+- Damage Preview
+- Better Context Menu
+- Better Dyeing
+- Better Tooltips
+- No Intro
+- Advanced Character Sheet (ACS)
+- Highlight North
+- Always Show Approvals
+- Darker Paper
+- Vivid Landscapes - Fire and Ashes _1k_.
+- Baldur's Gate 3 Community Library
+- [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224)
+- [Trips' Shader Pack](https://www.nexusmods.com/baldursgate3/mods/4752)
+- Volition Cabinet
+- Vlad's Grimoire - Spell VFX Library (Patch 7 Ready)
+- VFX Library by Shivero (Part 1)
+- AahzLib
+- Myky's Heads
+- Gale's Wizardly Updo
+- Half-Tiefs (Tiefling Horns and Tail for All)
+- Kay's Hair Mod
+- Jerinski's Alt Hairs
+- Kay's Hair Extensions
+- P4 Bangs Bangs Everywhere (a Fringes and Extra Hair mod)
+- Astralities' Hair Color Supplement
+- Astralities' Hair Color Overhaul
+- Astralities' Hair Color Collection + _Compatibility Patch_.
+- Astralities' Fantasy Skintone Expansion
+- Astralities' Sublime Skintones
+- Draconic Scales - Color Expansion
+- P4 Dragonborn Scale Colours
+- Trips' Accessory Collection
+- P4 Horn Makeup Lip and Tattoo Colours (Custom and Vanilla)
+- LVNDR's makeup and tattoo colours
+- Astralities' Glow Eyes + _UTAV Patch_.
+- Demon Eyes - Eye Color Collection
+- Feywild Eyes - Eye Color Collection
+- Tasha's Cauldron of Faces
+- Dice of Shar
+- Bane Spell Dice
+- Feywild Dice - Commission
+- Dark Urge (Durge) Dice - Path of Nightmares - Commission (Blood Warning)

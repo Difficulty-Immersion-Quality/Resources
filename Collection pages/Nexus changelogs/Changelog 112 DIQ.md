@@ -1,0 +1,111 @@
+# 🔥Patch #7/Hotfix #26 - THIS IS A TEST BUILD - Part 5!🔥
+
+### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
+
+***
+
+- Read! 📜
+- Update [BG3MM](https://github.com/LaughingLeader/BG3ModManager) to 1.0.11.1.
+- You don't have to change your Script Extender version anymore.
+- Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks).
+- Multiplayer is a giant pain in the ass for the moment.
+- Hotfix 27 has insane bugged out load times for large modlists.
+- The main page has not been updated with all information since revision 106.
+
+***
+
+# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+
+- View the archive.
+
+***
+
+# Added 📦
+
+- [Dark Urge Banter Dialogue Fixes](https://www.nexusmods.com/baldursgate3/mods/12683)
+- [Siggi's Tav Voice 8 Dark Urge Point-and-Click Dialogue Fixer](https://www.nexusmods.com/baldursgate3/mods/9499)
+- [Save Alfira](https://www.nexusmods.com/baldursgate3/mods/12709)
+- [Emperor Finale Follower Dialogue Extended](https://www.nexusmods.com/baldursgate3/mods/12555)
+- [Show me my Dream Guardian](https://www.nexusmods.com/baldursgate3/mods/12649)
+- [Redesigned Camp and new Tav Hut - Act I Wilderness](https://www.nexusmods.com/baldursgate3/mods/12625)
+- [Redesigned Tent - Karlach](https://www.nexusmods.com/baldursgate3/mods/12700)
+- [Redesigned Tent - Astarion](https://www.nexusmods.com/baldursgate3/mods/12701)
+- [Redesigned Tent - Laezel](https://www.nexusmods.com/baldursgate3/mods/12697)
+- [Redesigned Tent - Gale](https://www.nexusmods.com/baldursgate3/mods/12698)
+- [Awakened Blood of Lathander](https://www.nexusmods.com/baldursgate3/mods/12628)
+- [The Eye of Vecna](https://www.nexusmods.com/baldursgate3/mods/12601)
+- [The Hand of Vecna](https://www.nexusmods.com/baldursgate3/mods/12600)
+- [5e Path of the Juggernaut - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/12521)
+- [Order of the Mutant Subclass for Blood Hunter](https://www.nexusmods.com/baldursgate3/mods/12491) + `Compatibility patch`
+- [Commoner Class](https://www.nexusmods.com/baldursgate3/mods/12581)
+- [Class-based High Elf Cantrips](https://www.nexusmods.com/baldursgate3/mods/12617)
+- [Alt Lae'zelhawk - Hair Replacer](https://www.nexusmods.com/baldursgate3/mods/6409)
+- [P4 Horn Makeup Lip and Tattoo Colours (Custom and Vanilla)](https://www.nexusmods.com/baldursgate3/mods/340) `Vanilla CC Colours for All Sections`
+
+### Added to optional mods: 💯
+
+- [BG3 Texture Upscale Project (BG3TUP)](https://www.nexusmods.com/baldursgate3/mods/12402)
+- [HD Hair and Beards for Patch 7](https://www.nexusmods.com/baldursgate3/mods/12620)
+
+***
+
+# Updated 🔧
+
+> 📌It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
+
+### Class, spell and feat mods:✨
+
+- Expansion
+- Features from DnD 5E Planescape
+- Eldritch Blast Overhaul (Scarlet Warlock) (Patch 7 Ready)
+- Valkrana's Spellbook
+- Valkrana's Skeleton Emporium - Over 50 New Animate Dead Options
+- 5e Reckless Attack
+- Blackguard
+- [5e Way of the Kensei](https://www.nexusmods.com/baldursgate3/mods/11748) \
+  RESPEC ALL MONKS!
+- 5e Rune Knight
+- 5e Banneret
+- 5e Path of the Beast
+- Celestial Warlock
+- Circle of Stars
+- Oath of Conquest
+- [Hexblade Warlock Subclass - Patch 7 Plus](https://www.nexusmods.com/baldursgate3/mods/12575) + `Hexblade Invocations - Unearthed Arcana`
+
+### Other mods:🔍
+
+- DIQ Patches - _Dyes_, _Clothing_, _Nerfs_, _Misc_.
+- Hardcore Help
+- Bloodless Begone
+- Lathander's Armory
+- Randomized Equipment Loot v3
+- Ancient Armoury
+- Valkrana's Undead Encounters
+- Darker Underdark
+- Mod Configuration Menu (MCM)
+- Volition Cabinet
+- Auto Send Food To Camp
+- Advanced Character Sheet (ACS)
+- Better Tooltips
+- Better Inventory UI + _Lodestones Icons Addon_.
+- Mod Manager Fixes and Tweaks
+- Gothyanki Gear
+- Boring Dyes
+- Concept Art Styled Withers
+- NPC Visual Overhaul (WIP) - NPC VO + added _Apikusis_.
+- The following 2 mods are now 2 files.
+
+Jerinski's Masc Gith Heads + _Patch for Unique Tav or Kaz Virtual Tav_.
+
+Jerinski's Heads for the Short Lads + _Patch for Unique Tav or Kaz Virtual Tav_.
+
+- Saer's Horns
+- Ghouls Custom Piercings
+- Ghouls Simple Braid and Ponytail Hairstyle
+- Jerinski's Alt Hairs
+- P4 Bangs Bangs Everywhere
+- P4 Patches _Patches_for_VFX_Heads_.
+
+### Updated optional mods: 🔧
+
+- Sit This One Out 2
