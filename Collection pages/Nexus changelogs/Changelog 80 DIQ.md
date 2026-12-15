@@ -4,8 +4,6 @@
 
 ***
 
-- ![](https://media.discordapp.net/attachments/1177424298827329638/1215861796947361802/For_Shadowhearts_drip.png?ex=65fe4a8a&is=65ebd58a&hm=61c67901b2ca5106854fe9dfed56bab421ef121104a412648e6b43b149e03ea4&=&format=webp&quality=lossless&width=549&height=671) [CC Cleaner](https://www.nexusmods.com/baldursgate3/mods/6064) will be removed next revision due to it allegedly disabling access to some customisation options, and it not currently being needed in the collection.
-- **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 - I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.

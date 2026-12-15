@@ -18,7 +18,6 @@
 - A number of mods now have dependencies set up in [Vortex](https://www.nexusmods.com/about/vortex/). This will assist people with installing optional mods that other optional mods as dependencies, and make the list a lot more customisable for the average user; as disabling a mod may provide a warning if it's a dependency for another mod. This is not universally implemented, it's just some notable ones for now. \
   ❗️**Update:** Apparently these dependencies did not come through with the collection update.
 - [Companion And NPC Face Texture Tweaks](https://www.nexusmods.com/baldursgate3/mods/36) broke for some reason, probably related to my new OS and transferring of files; I'll look at having a properly clean [Vortex](https://www.nexusmods.com/about/vortex/) environment for Revision 140; I tried troubleshooting it but it's simply not included for 139. If you want to add it (loose files version), delete the Human folder from `Generated\Public\Shared\Assets\Characters\_Models` in its staging folder, and set it to load BEFORE all the conflicts in the [Vortex](https://www.nexusmods.com/about/vortex/) rules.
-- The changes in this changelog are not yet reflected on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page.
 - Massively appreciate the continued support on my [Ko-fi](https://ko-fi.com/baldursgoonsack)! Help me reach that monthly goal maybe uwu.
 
 **❓Revision 138 Issues that are fixed with Revision 139**

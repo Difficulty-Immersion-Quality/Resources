@@ -7,7 +7,6 @@
 - Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
 - Had to use screenshots this time because there's no way it all fits.
 - I've been busting my ass to get this one out, sorry for the delays. Please send some love to the mod at the top of the list!
-- Revision 132 will be out soon to tie up loose ends, rebalance some stuff, and just get some stuff done I was planning for this revision but couldn't fit. It will be save safe though, unlike this one, it's something I try to avoid that's why I've done a bunch of drastic changes all at once.
 - Anyway, time for bed after the Discord announcement, enjoy y'all.
 - **Note:** There's 3 mod.io mods below which you will be prompted to download in Vortex.
 
@@ -21,8 +20,7 @@
 
 # Added 📦
 
-- [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) \
-  \< ENDORSE! VOTE!
+- [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863)
 - [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717)
 - [Might and Metal - Fighter Equipment](https://www.nexusmods.com/baldursgate3/mods/14894)
 - [Rage and Resilience - Barbarian Equipment](https://www.nexusmods.com/baldursgate3/mods/14744)

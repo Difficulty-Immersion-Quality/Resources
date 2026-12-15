@@ -6,19 +6,6 @@
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
-**Preview for next revision:**
-
-- 😃**BIG UPDATE SHORTLY!** If you're not using [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) you can safely swap out [Vanilla Weapon OverHaul](https://www.nexusmods.com/baldursgate3/mods/3114) for [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) (Arsenal Compatible version, same load order position.)
-- [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) is a _soft_ requirement for [Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376).
-- Both are optional mods.
-- [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) is safe to remove mid playthrough, but not [Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376).
-- The only feature you will be missing by from [Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376) without the [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) installed is armor types reducing movement speed.
-- A compatibility patch will be available at some point, and at such time [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) will return, as I intend to remove it until then.
-- I'll finalise this coming update later, it's been a lot of testing. The reason I'm promoting making manual changes is because [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) adjusts gear which NPCs use, and will only apply to acts you have not been to yet. So if you're in act 3 it's no rush because it won't change your current playthrough, but players in nearing the end of Acts 1 and 2 may want to swap over immediately.
-
-**Regular changelog:**
-
-- Success Ratings have been getting bombed a bit, but there's not much of any feedback about issues. If the collection is working for you please give it the thumbs up when prompted, or on the collections page in Vortex. Thanks!
 - No load order is included at all with the Vortex download anymore. I cannot stand how slow Vortex is with the LSLib/Divine tool installed, but y'all should be using BG3MM for the load order anyway.
 - I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   If you do not, at worst you may crash on loading your save. At best other issues may arise, or you simply won't have access to new features.

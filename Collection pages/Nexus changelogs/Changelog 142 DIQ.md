@@ -13,7 +13,6 @@
 
 - No new configs, use Revision 141 configs.
 - No more inconsistent loading screen crashes.
-- Changes from Revision 141-142 are not yet reflected on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page.
 
 ***
 

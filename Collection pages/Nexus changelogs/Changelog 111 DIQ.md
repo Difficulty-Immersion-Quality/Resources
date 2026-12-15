@@ -10,7 +10,6 @@
 - Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks), as always. **Use 110 Configs this time**.
 - We appear to be having multiplayer connection issues on Patch 7, guide is WIP.
 - The main page has not been updated with all changelog information and other changes since Patch 7 and Revision 107.
-- Revision 112 will be out soon to iron out some more minor issues, then maybe I'll be done with "test builds".
 
 ***
 

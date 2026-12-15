@@ -9,7 +9,6 @@
 - Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj), view the archive changelog.
 - Hotfix 15 has fixed the issue preventing us from loading saves with missing mods! Workarounds are no longer needed!
 - [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037) is currently under "Moderation Review", and is not present in the collection.
-- Next update should come sooner than this one. I'm in the midst of testing lots of stuff. Before anyone asks about [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312), I'm waiting on compatibility with [Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376); which [StuddMuffinn101](https://www.nexusmods.com/baldursgate3/users/34789755) will be working on soon.
 - I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE PRIOR TO UPDATING! If you do not you may crash on loading in at worst, at best other issues may arise, or you simply won't have access to new features.
 
 ***

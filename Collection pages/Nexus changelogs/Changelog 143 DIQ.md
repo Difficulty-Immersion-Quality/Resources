@@ -8,7 +8,6 @@
 - [BG3MM](https://github.com/LaughingLeader/BG3ModManager) version [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.9).
 - Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
 - Has not been save safe for everyone!⚠️❗️Some mods may require use of [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for mid-playthrough updating. (This is less common nowadays, see below.)
-- Changes from this revision not yet reflected on the main collection page.
 
 ***
 

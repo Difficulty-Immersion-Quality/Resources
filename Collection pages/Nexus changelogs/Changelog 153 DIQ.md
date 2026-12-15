@@ -17,8 +17,6 @@
 - Added the config for [Spell List Customization Framework](https://www.nexusmods.com/baldursgate3/mods/21017) that I forgot last time. Thanks again [mikeshardmind](https://www.nexusmods.com/baldursgate3/users/103858733)!
 - Reorganised hairs a bit based on what's autosnapping (forced to load below) and what's based on race, just making it a bit less scrambled.
 - Removed some cooked mods from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg). One being my fault that it was even still there, one doing some funky stuff I did not bother to investigate the reasoning for, and the other was taken down by staff and could no longer be downloaded.
-- Please keep the positive success ratings coming if things are working for you, they do matter, and seek support if there's something wrong.&#x20;
-- Still wanting to see [STAV - Snailzx Tattoos And VTs](https://www.nexusmods.com/baldursgate3/mods/23613) and [Baldur's Emporium](https://www.nexusmods.com/baldursgate3/mods/26347) up for 2/5 mod of the month picks if we can!&#x20;
 
 ***
 

@@ -1,11 +1,10 @@
-# 🔥Revision 28🔥
+# 🔥Patch #4🔥
 
 ### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
 ***
 
-Patch 4! No issues on my end, let me know of any issues you have.\
-(And oi, subscribe to my YT channel. I'm chasing 1000 subs innit)
+Patch 4! No issues on my end, let me know of any issues you have.
 
 ***
 

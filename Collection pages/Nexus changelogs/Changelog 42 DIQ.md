@@ -1,4 +1,4 @@
-# 🔥Revision 42🔥
+# 🔥Patch #4/Hotfix #11🔥
 
 ### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
@@ -10,9 +10,6 @@ Do not use [Transmog Enhanced](https://www.nexusmods.com/baldursgate3/mods/2922)
 Characters with a modded Eldritch Blast from [Scarlet Warlock - Eldritch Blast Overhaul](https://www.nexusmods.com/baldursgate3/mods/1462) will need to respec and learn it again.\
 **Note:** As a precaution I advise respeccing your character(s) to another non-caster class (Barbarian/Rogue/Fighter) whenever your class/subclass/spell list gets an update; then redoing your build after updating. Alternatively, you can just update, and if you have issues try respeccing and/or reverting to previous mod version/revision. (This is a case by case basis, read the individual mod changelog/instructions, follow the precaution, or wing it?)\
 \
-**Coming next revision:**\
-[Better Inventory UI (with Mark Books as Read support)](https://www.nexusmods.com/baldursgate3/mods/4597) _"Better Inventory UI Default for Improved UI Assets"_. You can install this before the next revision if you wish.
-
 ***
 
 # Moved 📨

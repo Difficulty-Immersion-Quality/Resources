@@ -8,8 +8,6 @@
 2. 3/12 added mods are mine
 3. I'm tired boss
 
-**WARNING: VIEW THE PINNED POST IN COMMENTS, OR LOOK AT THE POST DIRECTLY IN DISCORD'S #** 📣 **diq-announcements!**
-
 ***
 
 - Read! 📜

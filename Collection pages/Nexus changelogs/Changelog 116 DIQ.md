@@ -7,7 +7,6 @@
 - Read! 📜
 - Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks). Clean out your Script Extender (configs) folder prior to avoid unlikely issues, if you haven't customised any configs there's nothing to lose!\
   **Note:** Configs hotfixed with a 116.1 release.
-- Revision 116 mod changes not updated on section 5 and 6 of the About page yet.
 - **UPDATE:** Increased carry weight is now handled by Easy Cheat, you can toggle it on in the Mod Configuration Menu in game.
 
 ***

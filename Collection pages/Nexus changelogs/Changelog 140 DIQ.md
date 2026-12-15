@@ -14,7 +14,6 @@
 - Yeah I know, no [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217) again, but I didn't want to delay maintenance again as that's been happening too much over the last couple months; reducing scope is good at times, maybe I'm learning.
 - Fixed bugs, this is what 139 basically should have been. Now all of my patches will actually take effect.
 - Let me know in the replies if you prefer this changelog formatting with the drop downs or not.
-- Changes from Revision 139 and Revision 140 are not yet reflected on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page.
 
 **❓Revision 139 Issues that are fixed with Revision 140**
 
