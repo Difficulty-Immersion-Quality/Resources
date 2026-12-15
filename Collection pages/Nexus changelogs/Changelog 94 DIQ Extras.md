@@ -4,9 +4,6 @@
 
 ***
 
-### ❗️WARNING: PLEASE read the entire changelog.❗
-
-- Nothing scary or tedious this time.
 - The links for the optional Mantis head presets need updating, sorry for the inconvenience.
 
 ***

@@ -18,7 +18,7 @@
 - [Myky's Tintable Piercings](https://www.nexusmods.com/baldursgate3/mods/11941) \
   Now an AIO instead of multiple files.
 - [Celestial Threads](https://www.nexusmods.com/baldursgate3/mods/12122) \
-  Now and AIO instead of multiple files.
+  Now an AIO instead of multiple files.
 - [SCO - Toolkit](https://www.nexusmods.com/baldursgate3/mods/14765)
 - [Kascayde's Lingerie - Corsets and Fishnets Galore](https://www.nexusmods.com/baldursgate3/mods/14627)
 - [Lydia's Heads - Servants of the Raven Queen (Shadar-kai)](https://www.nexusmods.com/baldursgate3/mods/11450)

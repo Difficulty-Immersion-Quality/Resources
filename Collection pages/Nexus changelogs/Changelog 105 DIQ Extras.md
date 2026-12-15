@@ -4,8 +4,6 @@
 
 ***
 
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
->
 > Furries rejoice
 
 ***

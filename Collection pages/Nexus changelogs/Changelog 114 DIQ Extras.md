@@ -4,12 +4,6 @@
 
 ***
 
-> ## **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH #6/HOTFIX #25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
-
-***
-
 ### Updated: ✅
 
 - [Moonlight Presets Collection](https://www.nexusmods.com/baldursgate3/mods/13074)

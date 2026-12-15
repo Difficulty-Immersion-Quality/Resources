@@ -4,8 +4,6 @@
 
 ***
 
-### ❗️WARNING: PLEASE read the entire changelog.❗
-
 - If you need the files which were previously optional for your current playthrough, make sure to only download the required files from [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj). Do not download any optional files from the archive!
 - Alternatively, just Enable the two mods yourself in Vortex.
 

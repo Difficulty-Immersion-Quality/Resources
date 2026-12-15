@@ -4,10 +4,6 @@
 
 ***
 
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
-
-***
-
 ### Added: 💯
 
 - [Em's Dreads and Braids Hair](https://www.nexusmods.com/baldursgate3/mods/8477)

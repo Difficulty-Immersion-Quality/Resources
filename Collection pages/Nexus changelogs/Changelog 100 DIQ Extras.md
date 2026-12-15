@@ -4,12 +4,6 @@
 
 ***
 
-> All new items except for [Drow Weaponry - Fencer](https://www.nexusmods.com/baldursgate3/mods/10873) are available through Withers!💯🔥💯🔥💯🔥
->
-> The above is a lie, I forgot to patch in MIXARMOUR 2, you can get it from the tutorial chest until I update again.
-
-***
-
 ### Moved from [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv) to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
 
 - [Lydia's Heads](https://www.nexusmods.com/baldursgate3/mods/5706) \

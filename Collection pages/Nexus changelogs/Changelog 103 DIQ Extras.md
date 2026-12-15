@@ -4,10 +4,6 @@
 
 ***
 
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
-
-***
-
 ### Moved from [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv) to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
 
 - [Yogurt Heads - Half Orc and Elf Presets](https://www.nexusmods.com/baldursgate3/mods/4213)

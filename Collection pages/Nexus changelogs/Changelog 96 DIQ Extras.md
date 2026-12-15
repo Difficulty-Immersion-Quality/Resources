@@ -4,12 +4,6 @@
 
 ***
 
-### ❗️WARNING: PLEASE read the entire changelog.❗
-
-- Nothing crazy this time. Please review previous changelogs if relevant. Follow updating instructions etc.
-
-***
-
 ### Moved from [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv) to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
 
 - [Meet Everdawn (head)](https://www.nexusmods.com/baldursgate3/mods/8799) \

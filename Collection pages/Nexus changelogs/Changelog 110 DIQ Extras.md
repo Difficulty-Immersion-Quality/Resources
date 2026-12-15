@@ -4,12 +4,6 @@
 
 ***
 
-> ## **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH #6/HOTFIX #25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
-
-***
-
 ### Moved from [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
 
 - [Mantis' Face Preset Collections](https://www.nexusmods.com/baldursgate3/mods/11456) `Fantasy Presets`\

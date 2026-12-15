@@ -4,8 +4,6 @@
 
 ***
 
-### ❗️WARNING: PLEASE read the entire changelog.❗
-
 - Delete the following item if you have acquired it, by placing it inside the summoned tutorial chest.
 - ALSO make sure to at least take one **long rest** before updating, to have the item removed from vendors.\
   IF YOU ARE UPDATING FROM **REVISION 11** UPDATE TO **REVISION 12** AND THEN **LONG REST**! Otherwise the item will not be removed from vendors.

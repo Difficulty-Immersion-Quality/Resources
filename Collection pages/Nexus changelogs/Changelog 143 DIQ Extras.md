@@ -4,10 +4,6 @@
 
 ***
 
-- Standby for changelog
-
-***
-
 ### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [Basket Underwear to Underwear Slot](https://www.nexusmods.com/baldursgate3/mods/1186) \

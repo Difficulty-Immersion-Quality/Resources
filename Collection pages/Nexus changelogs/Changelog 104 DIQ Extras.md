@@ -4,10 +4,6 @@
 
 ***
 
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
-
-***
-
 ### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
 
 - [Drow Weaponry - Fencer](https://www.nexusmods.com/baldursgate3/mods/10873)

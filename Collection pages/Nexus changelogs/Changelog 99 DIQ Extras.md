@@ -4,12 +4,6 @@
 
 ***
 
-### ❗️Please follow updating instructions.❗
-
-- Nothing crazy this time. Please review previous changelogs if relevant. Follow updating instructions etc.
-
-***
-
 ### Added: 💯
 
 - [Stardust Head Preset](https://www.nexusmods.com/baldursgate3/mods/10572)

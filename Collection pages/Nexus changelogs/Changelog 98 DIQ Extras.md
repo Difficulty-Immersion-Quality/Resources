@@ -4,12 +4,6 @@
 
 ***
 
-### ❗️Please follow updating instructions.❗
-
-- Nothing crazy this time. Please review previous changelogs if relevant. Follow updating instructions etc.
-
-***
-
 ### Added: 💯
 
 - [Stellar Ponytails - Long Ponytails with Physics](https://www.nexusmods.com/baldursgate3/mods/10269)
