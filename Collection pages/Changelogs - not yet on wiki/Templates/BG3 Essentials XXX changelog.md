@@ -6,8 +6,8 @@
 
 - Read!📜
 - Use [BG3MM](https://github.com/LaughingLeader/BG3ModManager) version [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases), or whatever the latest is at the time of installation (assuming it's patch compatible).
-- Use the [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) *Load Order*, hit "remove all missing" after importing, then save and export.
-- You can also install my *Configs* from the same page. Not every config will be relevant, but you'll get my settings for all the mods in this collection.
+- Use the [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Load Order`, hit "remove all missing" after importing, then save and export.
+- You can also install my `Configs` from the same page. Not every config will be relevant, but you'll get my settings for all the mods in this collection.
 
 ***
 
@@ -38,3 +38,8 @@
 ### Removed: 🗑
 
 -
+
+***
+
+# Auto-generated changelog
+

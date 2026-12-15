@@ -50,4 +50,9 @@
 
 ## Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
 
--
+- 
+
+***
+
+# Auto-generated changelog
+
