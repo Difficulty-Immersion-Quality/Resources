@@ -71,7 +71,7 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 - Valkrana's Skeleton Emporium
 - Features from DnD 5E Spelljammer
 - The Ruffian - A Strength Rogue
-- The Genie Patron for Warlock + Added _GenieWarlock_ToggledWrath_.
+- The Genie Patron for Warlock + Added `GenieWarlock_ToggledWrath`.
 - The Fathomless Patron for Warlock
 - Shadow Magic - Sorcerer Subclass
 - Champion fighter PHB 2024

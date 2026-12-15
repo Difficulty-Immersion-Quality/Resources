@@ -104,7 +104,7 @@ Jerinski's Heads for the Short Lads + _Patch for Unique Tav or Kaz Virtual Tav_.
 - Ghouls Simple Braid and Ponytail Hairstyle
 - Jerinski's Alt Hairs
 - P4 Bangs Bangs Everywhere
-- P4 Patches _Patches_for_VFX_Heads_.
+- P4 Patches `Patches_for_VFX_Heads`.
 
 ### Updated optional mods: 🔧
 
