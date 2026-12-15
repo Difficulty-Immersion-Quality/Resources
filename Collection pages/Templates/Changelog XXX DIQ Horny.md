@@ -27,8 +27,3 @@
 ### Updated: ✅
 
 -
-
-***
-
-# Auto-generated changelog
-

@@ -83,59 +83,59 @@
 
 ### Feats:💪
 
-- [Valkrana's Spellbook - 15 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Valkrana's Impart Undeath Feat`
+- [Valkrana's Spellbook - 15 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Valkrana's Impart Undeath Feat` (1.00.00)
 
 ### Classes and class features:📊
 
-- [Stargazer - Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/20251)&#x20;
+- [Stargazer - Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/20251) (1)
 - [Justicar - Rogue Subclass](https://www.nexusmods.com/baldursgate3/mods/8318) `Justicar - 5e Spells Compatibility 1.5.0`
-- [The Necrobroker Patron - Warlock Subclass](https://www.nexusmods.com/baldursgate3/mods/19848)&#x20;
-- [The Archmage Patron - Warlock Subclass](https://www.nexusmods.com/baldursgate3/mods/20162)&#x20;
+- [The Necrobroker Patron - Warlock Subclass](https://www.nexusmods.com/baldursgate3/mods/19848) (1.00.00)
+- [The Archmage Patron - Warlock Subclass](https://www.nexusmods.com/baldursgate3/mods/20162) (1.1)
 - [Hierophant - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/7859) `Hierophant - 5e Spells Compatibility 1.6.0`
 
 ### Gameplay:🧌
 
-- [Goon's Vendor Overhaul - Trader Exploit Prevention](https://www.nexusmods.com/baldursgate3/mods/19741)&#x20;
+- [Goon's Vendor Overhaul - Trader Exploit Prevention](https://www.nexusmods.com/baldursgate3/mods/19741) (1.0.0.1)
 
 ### Items:⚔️
 
-- [Maradi's Immersive Firearms](https://www.nexusmods.com/baldursgate3/mods/19508)&#x20;
-- [Garb of the Ghustil](https://www.nexusmods.com/baldursgate3/mods/20262)&#x20;
-- [Distinctive Arrows of Slaying](https://www.nexusmods.com/baldursgate3/mods/20199)&#x20;
+- [Maradi's Immersive Firearms](https://www.nexusmods.com/baldursgate3/mods/19508) (2.0.0.0)
+- [Garb of the Ghustil](https://www.nexusmods.com/baldursgate3/mods/20262) (1.0.0.8)
+- [Distinctive Arrows of Slaying](https://www.nexusmods.com/baldursgate3/mods/20199) (1.1)
 
 ### Dialogue and cutscenes:🤗
 
-- [More Options for Barcus Windmill Dialogue](https://www.nexusmods.com/baldursgate3/mods/20134)&#x20;
-- [Wyll - Theo Solomon Banter](https://www.nexusmods.com/baldursgate3/mods/19832)&#x20;
+- [More Options for Barcus Windmill Dialogue](https://www.nexusmods.com/baldursgate3/mods/20134) (1.0.0.0)
+- [Wyll - Theo Solomon Banter](https://www.nexusmods.com/baldursgate3/mods/19832) (1.1)
 
 ### UI:💻
 
-- [Progression Preview - Full Class Progressions Shown Ingame](https://www.nexusmods.com/baldursgate3/mods/20193)&#x20;
+- [Progression Preview - Full Class Progressions Shown Ingame](https://www.nexusmods.com/baldursgate3/mods/20193) (1.1.0.0)
 
 ### Visuals:📸
 
-- [Vivid Landscapes - All in One](https://www.nexusmods.com/baldursgate3/mods/20021) `Vivid Landscapes AiO - Loose Files - 1k`; `Vivid Landscapes - Rough Sea - Best Performance`
-- [Viconia DeVir Redone - The Harbinger of Darkness](https://www.nexusmods.com/baldursgate3/mods/19774) `Viconia DeVir Redone - Younger Update`
+- [Vivid Landscapes - All in One](https://www.nexusmods.com/baldursgate3/mods/20021) `Vivid Landscapes AiO - Loose Files - 1k`; `Vivid Landscapes - Rough Sea - Best Performance` (1.0.0)
+- [Viconia DeVir Redone - The Harbinger of Darkness](https://www.nexusmods.com/baldursgate3/mods/19774) `Viconia DeVir Redone - Younger Update` (1.0.0.6)
 
 ### Character customisation:👗
 
 - [Character Preset Framework (CPF)](https://www.nexusmods.com/baldursgate3/mods/19805)&#x20;
-- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Community CPF Presets`
+- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Community CPF Presets` (1.4.1.0)
 
 ### Other:🔍
 
 - [Labeled Container Creator](https://www.nexusmods.com/baldursgate3/mods/20228)&#x20;
-- [Auto Send Read Books To Camp](https://www.nexusmods.com/baldursgate3/mods/7035) \
+- [Auto Send Read Books To Camp](https://www.nexusmods.com/baldursgate3/mods/7035) (2.0.2) \
   Disabled by default.
 - [Oops All Characters with simple NPC enemy spawner](https://www.nexusmods.com/baldursgate3/mods/19914)&#x20;
 
 ### Added to optional mods: 💯
 
-- [Sandi's Waypoint Only Fast Travel](https://www.nexusmods.com/baldursgate3/mods/19884)&#x20;
-- [All-In-One Collector Total (Auto Loot)](https://www.nexusmods.com/baldursgate3/mods/17089)&#x20;
-- [Shadows of the Gate](https://www.nexusmods.com/baldursgate3/mods/17611) `Shadowed Torches -- Performance`
-- [Vivid Landscapes - All in One](https://www.nexusmods.com/baldursgate3/mods/20021) `Vivid Landscapes AiO - Loose Files - 4k`; `Vivid Landscapes - Rough Sea 4k`
-- [Dragon Age - Origins Font Style](https://www.nexusmods.com/baldursgate3/mods/8052)&#x20;
+- [Sandi's Waypoint Only Fast Travel](https://www.nexusmods.com/baldursgate3/mods/19884) (1)
+- [All-In-One Collector Total (Auto Loot)](https://www.nexusmods.com/baldursgate3/mods/17089) (3.1.8.4)
+- [Shadows of the Gate](https://www.nexusmods.com/baldursgate3/mods/17611) `Shadowed Torches -- Performance` (1.0.0.88)
+- [Vivid Landscapes - All in One](https://www.nexusmods.com/baldursgate3/mods/20021) `Vivid Landscapes AiO - Loose Files - 4k`; `Vivid Landscapes - Rough Sea 4k` (1.0.0)
+- [Dragon Age - Origins Font Style](https://www.nexusmods.com/baldursgate3/mods/8052) (1.02)
 
 ***
 

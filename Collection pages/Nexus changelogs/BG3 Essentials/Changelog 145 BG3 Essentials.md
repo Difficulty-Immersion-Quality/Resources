@@ -18,28 +18,28 @@
 
 ### Added: 💯
 
-- [Baldur's Gate 3 Script Extender (BG3SE)](https://www.nexusmods.com/baldursgate3/mods/2172) `Baldur's Gate 3 Script Extender`\
+- [Baldur's Gate 3 Script Extender (BG3SE)](https://www.nexusmods.com/baldursgate3/mods/2172) `Baldur's Gate 3 Script Extender` (2024April-30)\
   Norbyte is now the author of the Nexus uploaded Script Extender, so I've swapped to it from the Github release for convenience.
 
 ### Updated: ✅
 
-- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `BG3SE Configs`
-- [Full Restore Fix](https://www.nexusmods.com/baldursgate3/mods/18642)
-- [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162)
+- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `BG3SE Configs` (138.3 → 145)
+- [Full Restore Fix](https://www.nexusmods.com/baldursgate3/mods/18642) (1.1 → 1.2)
+- [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) (1.39.0 → 1.40.1)
 
 ### Updated optional mods: ✅
 
-- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `BG3SE Configs - Advanced`
+- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `BG3SE Configs - Advanced` (138.3 → 145)
 
 ### Moved from optional mods to main list: ✅
 
 - [Auto Wares - MCM](https://www.nexusmods.com/baldursgate3/mods/18924)
 - [BG2 Mouse Cursors](https://www.nexusmods.com/baldursgate3/mods/1923)
-- [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) \
+- [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) (1.0.3 → 1.1.0) \
   Also updated.
 - [Fix Stragglers](https://www.nexusmods.com/baldursgate3/mods/10795)
 - [Reduce NPC Banter Repetitiveness](https://www.nexusmods.com/baldursgate3/mods/7034)
-- [Tooltip Manager - Highlight Everything SE - MCM](https://www.nexusmods.com/baldursgate3/mods/18208) \
+- [Tooltip Manager - Highlight Everything SE - MCM](https://www.nexusmods.com/baldursgate3/mods/18208) (2.4.0.3 → 2.5.0.0) \
   Also updated.
 
 ### Moved to optional mods from main list: ✅
@@ -49,23 +49,3 @@
 ### Removed: 🗑
 
 - [Baldur's Gate 3 Script Extender](https://github.com/Norbyte/bg3se) `BG3SE-Updater-20240430.zip`
-
-***
-
-# Auto-generated changelog
-
-## Added mods
-
-- Baldur's Gate 3 Script Extender (BG3SE) (2024April-30)
-
-## Updated mods
-
-- Configurable Party Limit (1.0.3 → 1.1.0)
-- Difficulty Immersion Quality Collection - Misc Files (138.3 → 145)
-- Full Restore Fix (1.1 → 1.2)
-- Mod Configuration Menu (MCM) (1.39.0 → 1.40.1)
-- Tooltip Manager - Highlight Everything SE - MCM (2.4.0.3 → 2.5.0.0)
-
-## Removed mods
-
-- BG3SE-Updater-20240430.zip

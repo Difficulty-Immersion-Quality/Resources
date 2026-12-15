@@ -13,12 +13,4 @@
 
 ### Updated: ✅
 
-- [Mazzle's EZ-Documentation (MazzleDocs)](https://www.nexusmods.com/baldursgate3/mods/18883) `MazzleDocs` (renamed from `MazzleDocs 2.7..6`)
-
-***
-
-# Auto-generated changelog
-
-## Updated mods
-
-- Mazzle's EZ-Documentation (MazzleDocs) (2.7.6 → 2.7.7)
+- [Mazzle's EZ-Documentation (MazzleDocs)](https://www.nexusmods.com/baldursgate3/mods/18883) `MazzleDocs` (renamed from `MazzleDocs 2.7..6`) (2.7.6 → 2.7.7)

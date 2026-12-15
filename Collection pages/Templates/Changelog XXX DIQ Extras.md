@@ -39,8 +39,3 @@
 ### Updated optional mods: ✅
 
 - 
-
-***
-
-# Auto-generated changelog
-

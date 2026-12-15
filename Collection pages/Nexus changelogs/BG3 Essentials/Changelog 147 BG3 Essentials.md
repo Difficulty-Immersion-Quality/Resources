@@ -13,18 +13,7 @@
 
 ### Updated: ✅
 
-- [Baldur's Gate 3 Script Extender (BG3SE)](https://www.nexusmods.com/baldursgate3/mods/2172) `Baldur's Gate 3 Script Extender`
-- [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) `Configurable Party Limit 1.2.1` (renamed from `Configurable Party Limit 1.1.0`)
-- [Mazzle's EZ-Documentation (MazzleDocs)](https://www.nexusmods.com/baldursgate3/mods/18883) `MazzleDocs 2.4.1` (renamed from `MazzleDocs 2.3.3`)
-- [Records - A Party Statistics Tracker](https://www.nexusmods.com/baldursgate3/mods/19021) `Records`
-
-***
-
-# Auto-generated changelog
-
-## Updated mods
-
-- Baldur's Gate 3 Script Extender (BG3SE) (2024April-30 → v31-20260417)
-- Configurable Party Limit (1.1.0 → 1.2.1)
-- Mazzle's EZ-Documentation (MazzleDocs) (2.3.3 → 2.4.1)
-- Records - A Party Statistics Tracker (2.0.0.0 → 2.0.0.1)
+- [Baldur's Gate 3 Script Extender (BG3SE)](https://www.nexusmods.com/baldursgate3/mods/2172) `Baldur's Gate 3 Script Extender` (2024April-30 → v31-20260417)
+- [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) `Configurable Party Limit 1.2.1` (renamed from `Configurable Party Limit 1.1.0`) (1.1.0 → 1.2.1)
+- [Mazzle's EZ-Documentation (MazzleDocs)](https://www.nexusmods.com/baldursgate3/mods/18883) `MazzleDocs 2.4.1` (renamed from `MazzleDocs 2.3.3`) (2.3.3 → 2.4.1)
+- [Records - A Party Statistics Tracker](https://www.nexusmods.com/baldursgate3/mods/19021) `Records` (2.0.0.0 → 2.0.0.1)

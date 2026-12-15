@@ -38,8 +38,3 @@
 ### Removed: 🗑
 
 -
-
-***
-
-# Auto-generated changelog
-

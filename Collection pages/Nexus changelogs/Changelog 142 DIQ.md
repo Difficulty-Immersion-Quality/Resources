@@ -40,11 +40,11 @@
 
 ### Classes and class features:📊
 
-- [Automatic Magical Secrets Extender](https://www.nexusmods.com/baldursgate3/mods/20247)&#x20;
+- [Automatic Magical Secrets Extender](https://www.nexusmods.com/baldursgate3/mods/20247) (1.0.0)
 
 ### Dialogue and cutscenes:🤗
 
-- [Little Secrets with Quil (Dark Urge Spoilers)](https://www.nexusmods.com/baldursgate3/mods/20101)&#x20;
+- [Little Secrets with Quil (Dark Urge Spoilers)](https://www.nexusmods.com/baldursgate3/mods/20101) (1.0.0.0)
 
 ***
 
@@ -54,11 +54,11 @@
 
 ### Spells:✨
 
-- [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Level 3`
+- [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Level 3` (2.1.6.11 → 2.1.7.1)
 
 ### Gameplay:🧌
 
-- [Ultimate NPC Stat Overhaul (UNSO)](https://www.nexusmods.com/baldursgate3/mods/15535)&#x20;
+- [Ultimate NPC Stat Overhaul (UNSO)](https://www.nexusmods.com/baldursgate3/mods/15535) (2.5.0.1 → 2.5.1.0)
 
 ### Other:🔍
 
