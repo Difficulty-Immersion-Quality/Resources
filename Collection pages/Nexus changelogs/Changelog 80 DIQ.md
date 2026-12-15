@@ -17,7 +17,7 @@
 - [HD Githyanki (and Lae'zel) Body Spot Textures](https://www.nexusmods.com/baldursgate3/mods/5506) \
   Overwrites the tattoo .DDS, we've still got [Githyanki Ridged Spots (Body and Face) Textures](https://www.nexusmods.com/baldursgate3/mods/5663) though.
 - [Companions - Old Shaders](https://www.nexusmods.com/baldursgate3/mods/4774) `Old Shaders`\
-  & _Old Shaders (Textures)_. Minthara and Shadowheart don't have lowkey abs anymore, but Shadowheart does get her concept art tattoo; worth it IMO.
+  & `Old Shaders (Textures)`. Minthara and Shadowheart don't have lowkey abs anymore, but Shadowheart does get her concept art tattoo; worth it IMO.
 
 ***
 
@@ -26,7 +26,7 @@
 - [Silvanus Deity](https://www.nexusmods.com/baldursgate3/mods/6591) \
   Only has generic good god dialogue options, but at least it has functional tags.
 - [Makeups for Minthara and dirt remove](https://www.nexusmods.com/baldursgate3/mods/1795) `Blood on face remove`\
-  & _Main_. It should extract version _H_ from _Main_.\
+  & `Main`. It should extract version `H` from `Main`.\
   ![](https://staticdelivery.nexusmods.com/mods/3474/images/1795/1795-1693653662-101062258.jpeg)If her makeup is something other than this let me know.
 - [Shadowheart's Tattoos](https://www.nexusmods.com/baldursgate3/mods/6541) `Lighter Version`\
   On clothing which modifies the body, such as outfits from [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) and some from [Basket Full of Equipment. NSFW version](https://www.nexusmods.com/baldursgate3/mods/97) the tattoo will not show up correctly on the upper arm. There is nothing I can do about this.

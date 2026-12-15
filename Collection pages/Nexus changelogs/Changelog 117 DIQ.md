@@ -27,7 +27,7 @@
 - [Highlight Everything Revised Tooltip](https://www.nexusmods.com/baldursgate3/mods/1493) `Disable Kitchenware`; `Disable Rotten Food`
 - [Karlach's Long Hair](https://www.nexusmods.com/baldursgate3/mods/10435)
 - [Jax' Companion Edits - Wyll](https://www.nexusmods.com/baldursgate3/mods/13381) `Wyll`\
-  & _Wyll (Devil Form)_. Based and hairy pilled.
+  & `Wyll (Devil Form)`. Based and hairy pilled.
 - [Arcane Jinx Hairstyle](https://www.nexusmods.com/baldursgate3/mods/13402)
 
 ***
@@ -54,7 +54,7 @@
 - [The Eye of Vecna](https://www.nexusmods.com/baldursgate3/mods/12601)
 - [Tav's Room in Act III Camp - Lower City (Slums)](https://www.nexusmods.com/baldursgate3/mods/13282)
 - [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) \
-  Main file & _Update_.
+  Main file & `Update`.
 - [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Misc Patches`
 - [The Great Goon Library](https://www.nexusmods.com/baldursgate3/mods/12932)
 - [Goon's Passive Library for Combat Extender](https://www.nexusmods.com/baldursgate3/mods/12834)

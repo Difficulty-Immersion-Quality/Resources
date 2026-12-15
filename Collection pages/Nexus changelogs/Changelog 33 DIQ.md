@@ -16,7 +16,7 @@ Moved clothing mods from optional to the main download. If you don't want them j
 
 - [Icons for Modded Subclasses](https://www.nexusmods.com/baldursgate3/mods/4216)
 - [Custom Subclass Icon and Compatibility Framework Fixes](https://www.nexusmods.com/baldursgate3/mods/4117) `Oath of Glory`\
-  & _"Oath of the Watchers"_. Paladin subclasses.
+  & `Oath of the Watchers`. Paladin subclasses.
 - [Compatibility Framework Legacy Support Patches](https://www.nexusmods.com/baldursgate3/mods/4131) `Barbarian Giant (SewinLife) CF Legacy Patch`; `Fighter PsiWarrior Sixfingeredmage CF Legacy Patch`; `Paladin Oaths (Mako27) CF Legacy Patch`; `Ranger Drakewarden (KiderionLykon) CF Legacy Patch`; `Sorcerer Stone (CodyAbode) CF Legacy Patch`; `Warlock Pacts (Veenab) CF Legacy Patch`
 - [Chronurgy and Graviturgy Wizard 5e Spells Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/3547)
 - [Circle of Stormchasers Druid Subclass](https://www.nexusmods.com/baldursgate3/mods/3584)

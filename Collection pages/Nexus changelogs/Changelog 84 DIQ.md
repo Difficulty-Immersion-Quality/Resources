@@ -35,7 +35,7 @@
 
 - [Lunar Sorcery Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/8218)
 - [LaserLlama Shaman Class](https://www.nexusmods.com/baldursgate3/mods/6081) \
-  With _Magus Compatibility Patch_.
+  + `Magus Compatibility Patch`.
 - [Volition Cabinet](https://www.nexusmods.com/baldursgate3/mods/7676)
 - [Preemptively Label Containers](https://www.nexusmods.com/baldursgate3/mods/6313)
 - [Valuable Gemstones](https://www.nexusmods.com/baldursgate3/mods/5963)

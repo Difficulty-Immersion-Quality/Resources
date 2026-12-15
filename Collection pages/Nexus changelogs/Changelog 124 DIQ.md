@@ -66,7 +66,7 @@
 ### Other mods:🔍
 
 - [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) \
-  swapped to _Better Hotbar 2 Vova's Edition_.
+  swapped to `Better Hotbar 2 Vova's Edition`.
 - [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) \
   reverted to 1.17.1 to prevent a minor issue.
 - [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) \

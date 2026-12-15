@@ -68,7 +68,7 @@ Also, I constantly get asked questions in Discord when the simple answers are pr
 ### Swapped out:
 
 - [Improved World Tooltips](https://www.nexusmods.com/baldursgate3/mods/5342) \
-  Swapped out _Improved World Tooltips - For Better Hotbar 2_ for _IWT - BH2 - Preview_. When hovering over the tooltip for a container you will now be able to see a preview of the contents.
+  Swapped out `Improved World Tooltips - For Better Hotbar 2` for `IWT - BH2 - Preview`. When hovering over the tooltip for a container you will now be able to see a preview of the contents.
 - [Norbyte's Baldur's Gate 3 Script Extender](https://www.nexusmods.com/baldursgate3/mods/2172) `(Console)`\
-  with [Yet Another Script Extender Configuration](https://www.nexusmods.com/baldursgate3/mods/7283) _Option 2_.\
-  Missing _ScriptExtenderSettings.json_ file is fixed too, this was my fault. Previously it had to be fixed by reinstalling the above mod file, manually creating the file, or selecting SE settings through BG3MM.
+  with [Yet Another Script Extender Configuration](https://www.nexusmods.com/baldursgate3/mods/7283) `Option 2`.\
+  Missing `ScriptExtenderSettings.json` file is fixed too, this was my fault. Previously it had to be fixed by reinstalling the above mod file, manually creating the file, or selecting SE settings through BG3MM.

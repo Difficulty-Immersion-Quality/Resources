@@ -76,7 +76,7 @@ g
   OP stuff.\
   ❗️Require use of [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for mid-playthrough updating.
 - [Arcanist Feat](https://www.nexusmods.com/baldursgate3/mods/1087) \
-  Replaced with the _SE_ version.
+  Replaced with the `SE` version.
 - [Troubadour](https://www.nexusmods.com/baldursgate3/mods/472) \
   Doesn't have proper 13-20 support.
 - [Oath of the Storm - Paladin Subclass](https://www.nexusmods.com/baldursgate3/mods/4682) \
@@ -130,10 +130,10 @@ g
 - [XS Sporty Sexy Map for UTAV - KAVT](https://www.nexusmods.com/baldursgate3/mods/8413) `XS Sporty Sexy Map BG3 - KAVT`\
   Made redundant by [ABSolutely](https://www.nexusmods.com/baldursgate3/mods/18726).
 - [Black Nail Polish (Hands and Foot)](https://www.nexusmods.com/baldursgate3/mods/637) `Shadowheart`\
-  Made redundant by [Alternative Shadowheart Tattoos](https://www.nexusmods.com/baldursgate3/mods/8115) _Left Arm - Breast - Chest and Back (Black Nails)_.
+  Made redundant by [Alternative Shadowheart Tattoos](https://www.nexusmods.com/baldursgate3/mods/8115) `Left Arm - Breast - Chest and Back (Black Nails)`.
 - [Pushed Back Gortash Hair](https://www.nexusmods.com/baldursgate3/mods/8310) `Pushed Back Hair - Full Swoop`
 - [Mizora's Human Form Restored](https://www.nexusmods.com/baldursgate3/mods/16825) `Complete Immersion`\
-  Swapped to _Wyrm's Crossing Only_.
+  Swapped to `Wyrm's Crossing Only`.
 - [Viconia and Sarevok head replacement WIP](https://www.nexusmods.com/baldursgate3/mods/8751) `Sarevok head replacement`\
   While it gets some more of the discreet BG2 features correct, it just feels off the more I look at it; BG3 Sarevok definitely just looks more the part given the time that has passed.
 
@@ -199,7 +199,7 @@ g
 ### UI:💻
 
 - [Better Tooltips](https://www.nexusmods.com/baldursgate3/mods/6324) \
-  Swapped to _Better Tooltips for Heavy Weapons RAW_, instead of the main file.
+  Swapped to `Better Tooltips for Heavy Weapons RAW`, instead of the main file.
 
 ### Visuals:📸
 
@@ -322,7 +322,7 @@ g
 - [Animate Dead Plus Plus - Necromancy Patch](https://www.nexusmods.com/baldursgate3/mods/642)
 - [Illithid Powers Consolidated (compatible with IPO2)](https://www.nexusmods.com/baldursgate3/mods/16671)
 - [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches`; `DIQ Dialogue Patches`; `BG3SE Configs`\
-  (formerly _Norbyte's BG3SE Configs_.)
+  (formerly *Norbyte's BG3SE Configs*.)
 - [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `DIQ Clothing Patches`
 - [Goon's Library - Passives Functions Spells and More](https://www.nexusmods.com/baldursgate3/mods/12834)
 - [Xara's Library and Patches](https://www.nexusmods.com/baldursgate3/mods/17107)
@@ -330,7 +330,7 @@ g
 - [Object Character Support](https://www.nexusmods.com/baldursgate3/mods/3940)
 - [Action Resource Passives](https://www.nexusmods.com/baldursgate3/mods/8913)
 - [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224) \
-  Removed _2. DVQR - Audio_, added _DVQR - Voice1_, _DVQR - Voice2_ & _DVQR - VoiceMeta_.
+  Removed `2. DVQR - Audio`, added `DVQR - Voice1`, `DVQR - Voice2` & `DVQR - VoiceMeta`.
 
 ### Updated optional mods: 🔧
 
@@ -340,5 +340,5 @@ g
   Added _TheHallowleafs_Restyled_V2_.\
   ![](https://i.postimg.cc/gkWLtJkF/Screenshot-2025-09-27-203624.png)
 - [Mizora's Human Form Restored](https://www.nexusmods.com/baldursgate3/mods/16825) \
-  Removed _Complete Immersion_ in favour of _Wyrm's Crossing Only_.\
+  Removed `Complete Immersion` in favour of `Wyrm's Crossing Only`.\
   When she's like astral projecting or whatever prior to the colony she shows as her human form, that's really not very immersive, I dunno. If it was just when she was in the pod it would make more sense, and there's some reported bugs besides.

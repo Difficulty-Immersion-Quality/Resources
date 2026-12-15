@@ -4,7 +4,7 @@
 
 ***
 
-If you're playing a Monk or Druid I recommend respeccinng out of that class/to level 1, saving, updating, loading and changing back. Just as a precaution for any potential issues. 
+If you're playing a Monk or Druid I recommend respeccinng out of that class/to level 1, saving, updating, loading and changing back. Just as a precaution for any potential issues.
 
 ***
 

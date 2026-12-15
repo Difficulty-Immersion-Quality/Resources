@@ -14,7 +14,7 @@
 
 - [Druid Wild Shape Overhaul](https://www.nexusmods.com/baldursgate3/mods/1148) `RitualOnly`
 - [Enemies Enhanced (Honour)](https://www.nexusmods.com/baldursgate3/mods/5553) \
-  replaced by [Enemies Enhanced](https://www.nexusmods.com/baldursgate3/mods/2166) _"Honour Mode"_.
+  replaced by [Enemies Enhanced](https://www.nexusmods.com/baldursgate3/mods/2166) `Honour Mode`.
 
 ***
 
@@ -48,7 +48,7 @@
 ### Class, spell and feat mods:✨
 
 - Respec all druids! I recommend making a "clean" save without [Druid Wild Shape Overhaul](https://www.nexusmods.com/baldursgate3/mods/1148) prior to updating!
-- War Domain Clerics
+- [War Domain Clerics](https://www.nexusmods.com/baldursgate3/mods/5736)
 - [Vanguard Class](https://www.nexusmods.com/baldursgate3/mods/3686)
 - [Echo Knight Fighter](https://www.nexusmods.com/baldursgate3/mods/3939)
 - [Feats Extra](https://www.nexusmods.com/baldursgate3/mods/167)

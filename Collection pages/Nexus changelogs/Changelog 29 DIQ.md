@@ -41,4 +41,4 @@ Cleaned up load order in a way where items tutorial chest will be broken up cate
 ### Swapped:
 
 - [Extra Dyes for the Fashionable Folk of Faerun](https://www.nexusmods.com/baldursgate3/mods/1774) `AstralSprout's Extra Dyes`\
-  for _"AstralSprout's Extra Dyes - Bundle Version."_ Less clutter.
+  for `AstralSprout's Extra Dyes - Bundle Version`. Less clutter.

@@ -21,7 +21,7 @@
 
 # Moved 📨
 
-### Moved to DIQ Expanded: 🧙🏻‍♂️
+### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
 
 - Basically all of [Kharneth](https://next.nexusmods.com/profile/kharneth/mods?gameId=3474)'s mods (Elven Weaponry etc.) are being moved. You will need this addon collection for existing saves, otherwise use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) to remove them all. (Transmogged items will not be uninstalled properly.)
 
@@ -29,8 +29,8 @@
 
 - [Valkrana's Spellbook - 12 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Revert Glow-in-the-Dark VFX`
 - [Myky's Makeup and Tattoos](https://www.nexusmods.com/baldursgate3/mods/11280) \
-  _Myky's Makeup and Tattoos - Unique Tav_\
-  _Myky's Makeup (Stubble) - Unique Tav_.
+  `Myky's Makeup and Tattoos - Unique Tav`\
+  `Myky's Makeup (Stubble) - Unique Tav`.
 
 ***
 

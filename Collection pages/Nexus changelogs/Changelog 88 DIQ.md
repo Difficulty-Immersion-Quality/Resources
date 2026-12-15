@@ -82,4 +82,4 @@
 ### Swapped out:
 
 - [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763) `Your Favourite Knife - Stillmaker Version`\
-  for _Your Favourite Knife_. (Just an update really.)
+  for `Your Favourite Knife`. (Just an update really.)

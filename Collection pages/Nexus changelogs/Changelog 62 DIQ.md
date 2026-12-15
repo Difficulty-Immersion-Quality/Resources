@@ -4,7 +4,7 @@
 
 ***
 
-- Controller users must download [ImprovedUI](https://www.nexusmods.com/baldursgate3/mods/366) _"Assets"_ 3.17.2 to stop crashes on radial menu!
+- Controller users must download [ImprovedUI](https://www.nexusmods.com/baldursgate3/mods/366) `Assets` 3.17.2 to stop crashes on radial menu!
 - If you are using [Honour Features Unlocker](https://www.nexusmods.com/baldursgate3/mods/4743) (previously optional, moving to archive) you should keep it installed for current playthroughs, even when using the updated _Stronger Bosses and Enemies_.
 - [Stronger Bosses and Enemies](https://www.nexusmods.com/baldursgate3/mods/782) now includes _HFU_, I have moved it to the optional files. Even though _HFU_ is included there is still a console error when removing the standalone _HFU_ from an existing save.
 - Updating _Stronger Bosses and Enemies_ will probably cause problems for anyone playing the collection on Honour Mode (which is not recommended). You will likely have to stay on the previous version.

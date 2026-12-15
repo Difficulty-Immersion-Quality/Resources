@@ -24,7 +24,7 @@
 # Added 📦
 
 - [Psychotter's Goth Dyes](https://www.nexusmods.com/baldursgate3/mods/7329) `Bright Metal Version`\
-  & _Dark Metal Version_. _Version 1_ of both mods included instead of _1.1_, dyes available in the tutorial chest.
+  & `Dark Metal Version`. `Version 1` of both mods included instead of `1.1`, dyes available in the tutorial chest.
 - [Goblin Armors](https://www.nexusmods.com/baldursgate3/mods/6879) `Tutorial Chest`
 - [Elven Weaponry - Phoenix and Valkyrie](https://www.nexusmods.com/baldursgate3/mods/6923)
 - [Elven Weaponry - Dryad](https://www.nexusmods.com/baldursgate3/mods/7405)
@@ -85,4 +85,4 @@
 ### Swapped out:
 
 - [Spell List Combiner](https://www.nexusmods.com/baldursgate3/mods/2577) \
-  swapped out for [Spell List Combiner Revised](https://www.nexusmods.com/baldursgate3/mods/6394). We weren't getting the errors fixed in _Revised_, this is for future proofing.
+  swapped out for [Spell List Combiner Revised](https://www.nexusmods.com/baldursgate3/mods/6394). We weren't getting the errors fixed in `Revised`, this is for future proofing.

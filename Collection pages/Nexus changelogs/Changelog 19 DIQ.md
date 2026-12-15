@@ -6,7 +6,7 @@
 
 Check your potion bag for the items from Customizable Loot Aura, read the mod page. It's a super duper useful mod.\
 \
-Whenever classes/subclasses you're using get updated I recommend respeccing out of that class before updating and rebuilding your build after updating. This is simply a precaution, I know it's an inconvenience. 
+Whenever classes/subclasses you're using get updated I recommend respeccing out of that class before updating and rebuilding your build after updating. This is simply a precaution, I know it's an inconvenience.
 
 ***
 
@@ -14,7 +14,7 @@ Whenever classes/subclasses you're using get updated I recommend respeccing out 
 
 - [Cazador's Beard](https://www.nexusmods.com/baldursgate3/mods/3418)
 - [Customizable Auto Loot Aura - Item Pickup AoE for Obsessive Hoarders](https://www.nexusmods.com/baldursgate3/mods/2342) \
-  with "_AoE Reduced 5_".
+  + `AoE Reduced 5`.
 - [Krayn Head](https://www.nexusmods.com/baldursgate3/mods/3432)
 - [Boring Dyes](https://www.nexusmods.com/baldursgate3/mods/3444)
 - [P4 NPC and Outfit Inspired Dyes](https://www.nexusmods.com/baldursgate3/mods/1318)

@@ -11,7 +11,7 @@
   1. Delete the mod's stones/ring (acquired from the tutorial chest) if you have them, by placing them in a summoned tutorial chest.
   2. Respec warlocks.
   3. Save and exit game.
-  4. Uninstall both the main file and _"Elemental Damage addon"_.
+  4. Uninstall both the main file and `Elemental Damage addon`.
   5. Remove them from your BG3MM load order.
   6. Load your game, save your game, and exit. It will now be safe to update.
 - I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -80,6 +80,6 @@
 - [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) \
   is replacing [Vanilla Weapon overhaul](https://www.nexusmods.com/baldursgate3/mods/3114).
 - [Better Raphael Outfit(s)](https://www.nexusmods.com/baldursgate3/mods/5483) \
-  swapped to _"Duke's (More Gold)"_.
+  swapped to `Duke's (More Gold)`.
 - [Enemies Enchanced (Honour)](https://www.nexusmods.com/baldursgate3/mods/5553) \
   is replacing the original [Enemies Enhanced](https://www.nexusmods.com/baldursgate3/mods/2166) and the [patch](https://www.nexusmods.com/baldursgate3/mods/3199) for it. (OPTIONAL MOD!)

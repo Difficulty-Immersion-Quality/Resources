@@ -10,7 +10,7 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Stuff, read archive changelog.
+- Stuff, read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
 
 ***
 
@@ -36,13 +36,13 @@
 
 - [Valkrana's Spellbook - 12 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Revert Glow-in-the-Dark VFX`
 - [Harder Bosses on Tactician Difficulty](https://www.nexusmods.com/baldursgate3/mods/10370) \
-  _addon Advantage_\
-  _addon Damage Resistances_\
-  _addon Immunities_\
-  _addon Legendary Resistance charges_.
+  `addon Advantage`\
+  `addon Damage Resistances`\
+  `addon Immunities`\
+  `addon Legendary Resistance charges`.
 - [Myky's Makeup and Tattoos](https://www.nexusmods.com/baldursgate3/mods/11280) \
-  _Myky's Makeup and Tattoos - Unique Tav_\
-  _Myky's Makeup (Stubble) - Unique Tav_.
+  `Myky's Makeup and Tattoos - Unique Tav`\
+  `Myky's Makeup (Stubble) - Unique Tav`.
 - [Vivid Landscapes - Fire and Ashes](https://www.nexusmods.com/baldursgate3/mods/11520) `4k`
 
 ***
@@ -56,7 +56,7 @@
 - [Expansion](https://www.nexusmods.com/baldursgate3/mods/279)
 - [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)
 - [OneDnD Modules - Wizard](https://www.nexusmods.com/baldursgate3/mods/9661) \
-  Swapped main file out for _Scholar_.
+  Swapped main file out for `Scholar`.
 - [Automated Summons](https://www.nexusmods.com/baldursgate3/mods/10922)
 - [Animate Dead Plus Plus](https://www.nexusmods.com/baldursgate3/mods/642)
 - [Valkrana's Skeleton Emporium](https://www.nexusmods.com/baldursgate3/mods/5808)
@@ -74,32 +74,34 @@
 
 ### Other mods:🔍
 
-- DIQ Patches - Treasure Tables and More
-- Configurable Party Limit
-- Scroll Casting Revised
-- Mod Configuration Menu
-- EasyCheat
-- Valkrana's Undead Encounters
-- Combat Console Commands
-- Combat Extender
-- Lathander's Armory
-- Elven Weaponry - Katana, Blades & Phoenix and Valkyrie
-- Dwarven Weaponry - Drakefire Flintlock
-- Power Hunger
-- Baldur's Gate 3 Community Library
-- Vlad's Grimoire
-- Lae'zel Face Tweak
-- Gale Edits - Piercings and Beard
-- Piercing Improvement - Physics
-- Patches for CC Mods
-- Kay's Hair Extensions
-- Tav's Hair Salon
-- Icon and Race Patches for Tav's Hair Salon
-- Horned Hairstyles
+- [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095)
+- [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172)
+- [Scroll Casting Revised](https://www.nexusmods.com/baldursgate3/mods/10027)
+- [Mod Configuration Menu](https://www.nexusmods.com/baldursgate3/mods/9162)
+- [EasyCheat](https://www.nexusmods.com/baldursgate3/mods/9827)
+- [Valkrana's Undead Encounters](https://www.nexusmods.com/baldursgate3/mods/9024)
+- [Combat Console Commands](https://www.nexusmods.com/baldursgate3/mods/9282)
+- [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207)
+- [Lathander's Armory](https://www.nexusmods.com/baldursgate3/mods/4711)
+- [Elven Weaponry - Katana](https://www.nexusmods.com/baldursgate3/mods/4145)
+- [Elven Weaponry - Blades](https://www.nexusmods.com/baldursgate3/mods/4073)
+- [Elven Weaponry - Phoenix and Valkyrie](https://www.nexusmods.com/baldursgate3/mods/6923)
+- [Dwarven Weaponry - Drakefire Flintlock](https://www.nexusmods.com/baldursgate3/mods/8797)
+- [Power Hunger](https://www.nexusmods.com/baldursgate3/mods/3989)
+- [Baldur's Gate 3 Community Library](https://www.nexusmods.com/baldursgate3/mods/1333)
+- [Vlad's Grimoire](https://www.nexusmods.com/baldursgate3/mods/1820)
+- [Lae'zel Face Tweak](https://www.nexusmods.com/baldursgate3/mods/9084)
+- [Gale Edits - Piercings and Beard](https://www.nexusmods.com/baldursgate3/mods/9372)
+- [Piercing Improvement - Physics](https://www.nexusmods.com/baldursgate3/mods/6705)
+- [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353)
+- [Kay's Hair Extensions](https://www.nexusmods.com/baldursgate3/mods/5006)
+- [Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/213)
+- [Icon and Race Patches for Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/3346)
+- [Horned Hairstyles](https://www.nexusmods.com/baldursgate3/mods/3586)
 
 ### Updated optional mods: 🔧
 
-- Absolute Wrath
+- [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552)
 - [Harder Bosses on Tactician Difficulty](https://www.nexusmods.com/baldursgate3/mods/10370) \
   Was "More Buffs".\
   Drop difficulty from Tactician before updating, then put it back up after.

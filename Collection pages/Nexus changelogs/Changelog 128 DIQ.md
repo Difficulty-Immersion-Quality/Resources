@@ -11,7 +11,7 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Please read archive changelog for important removals.
+- Please read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) for important removals.
 
 ***
 
@@ -78,7 +78,7 @@
 - [Gifts of the Absolute - Branded Equipment](https://www.nexusmods.com/baldursgate3/mods/11487)
 - [Beast and Bow - Ranger Equipment](https://www.nexusmods.com/baldursgate3/mods/12016)
 - [Song and Steel - Bard Equipment](https://www.nexusmods.com/baldursgate3/mods/14078)
-- NPC Appearance Redesign by AzazeL (WIP) - Patch 7
-- Really Shadowheart
-- P4 Patches
-- Mizora's Horns
+- [NPC Appearance Redesign by AzazeL (WIP) - Patch 7](https://www.nexusmods.com/baldursgate3/mods/14054)
+- [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524)
+- [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353)
+- [Mizora's Horns](https://www.nexusmods.com/baldursgate3/mods/3589)

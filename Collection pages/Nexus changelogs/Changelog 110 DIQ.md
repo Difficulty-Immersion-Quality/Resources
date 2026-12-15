@@ -26,7 +26,7 @@ The following mods are not safe to remove mid-playthrough:
 - [Encounters Overhaul Addon - 5e Spells](https://www.nexusmods.com/baldursgate3/mods/11063)
 - [Utut's Core Library](https://www.nexusmods.com/baldursgate3/mods/11061)
 - [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763) `Your Favourite Knife - Kressa's Keepsake`; `Your Favourite Knife`\
-  **NOTE:** You could use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for _Your Favourite Knife_ however until this revision (1.4.0 of MU) [Circle of the Shepherd Druid Subclass](https://www.nexusmods.com/baldursgate3/mods/8515) stopped it from working.
+  **NOTE:** You could use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for `Your Favourite Knife` however until this revision (1.4.0 of MU) [Circle of the Shepherd Druid Subclass](https://www.nexusmods.com/baldursgate3/mods/8515) stopped it from working.
 
 ***
 
@@ -64,7 +64,7 @@ The following mods are not safe to remove mid-playthrough:
 
 - **_Norbyte's BG3SE configs_**
 
-_ScriptExtenderUpdaterConfig.json_ included so people don't stay on SE V19 from Patch 6/Hotfix 25 downgrades.
+`ScriptExtenderUpdaterConfig.json` included so people don't stay on SE V19 from Patch 6/Hotfix 25 downgrades.
 
 - [Shadowheart Idol of Shar Kiss Bug Fix](https://www.nexusmods.com/baldursgate3/mods/7396)
 - [Dragonborn Enhanced - Patch 7](https://www.nexusmods.com/baldursgate3/mods/12064)

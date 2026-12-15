@@ -27,7 +27,7 @@
 # Added 📦
 
 - [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822) \
-  & _"Lenient Rules"_. Leave "_UAWarCasterLenient"_ out of the load order.
+  + `Lenient Rules`. Leave `UAWarCasterLenient` out of the load order.
 - [Deity Tag Activator](https://www.nexusmods.com/baldursgate3/mods/1870)
 - [Faithful and Faithless - No Mandatory Choice of God](https://www.nexusmods.com/baldursgate3/mods/1512)
 - [5e Monster Slayer - Ranger Subclasss (Plus New Spells)](https://www.nexusmods.com/baldursgate3/mods/5842)
@@ -57,7 +57,7 @@
 
 - [Jerinski's Masc Gith Heads](https://www.nexusmods.com/baldursgate3/mods/4648)
 - [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) \
-  Main file & _"JWL Soul Smithing Compat"_.
+  Main file & `JWL Soul Smithing Compat`.
 - [Astralities' Glow Eyes](https://www.nexusmods.com/baldursgate3/mods/4964)
 - [Zip's Heads](https://www.nexusmods.com/baldursgate3/mods/5357)
 - [Alternate Horns for Tieflings](https://www.nexusmods.com/baldursgate3/mods/1226) \

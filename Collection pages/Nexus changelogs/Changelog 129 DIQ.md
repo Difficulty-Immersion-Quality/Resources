@@ -11,7 +11,7 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Please read archive changelog for important removals.
+- Please read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) for important removals.
 - [Ajax's Degreaser](https://www.nexusmods.com/baldursgate3/mods/14194) \
   Gotta hit this with [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) prior to updating.
 
@@ -60,7 +60,7 @@
 - [Metamagic Extended](https://www.nexusmods.com/baldursgate3/mods/405)
 - [Shadowheart Cantrip Night Piercer](https://www.nexusmods.com/baldursgate3/mods/1560)
 - [5e Fey Wanderer - Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/13959) \
-  Swapped to the _CompanionAISafe version_.
+  Swapped to the `CompanionAISafe version`.
 - [The Guardian - A Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/13998)
 
 ### Other mods:🔍

@@ -75,6 +75,6 @@
 ### Swapped out:
 
 - [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763) `Your Favourite Knife - Sebille's Needle Version`\
-  for [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763) _"Your Favourite Knife - Stillmaker Version"_.
+  for [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763) `Your Favourite Knife - Stillmaker Version`.
 - [Better Raphael Outfits](https://www.nexusmods.com/baldursgate3/mods/5483) `Duke's (More Gold)`\
-  for [Better Raphael Outfits](https://www.nexusmods.com/baldursgate3/mods/5483) _"Decadent Ensemble"_.
+  for [Better Raphael Outfits](https://www.nexusmods.com/baldursgate3/mods/5483) `Decadent Ensemble`.

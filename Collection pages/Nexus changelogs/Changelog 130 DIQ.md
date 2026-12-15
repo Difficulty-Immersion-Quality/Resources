@@ -7,7 +7,7 @@
 - Read!📜
 - Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
 
-> Please consider supporting me on [Kofi](https://ko-fi.com/baldursgoonsack) to help me continue pumping loads of time into the collection, current mods, and future mod projects! This revision alone took dozens of hours of tedious cross referencing, patching, development and bug fixing. 😵‍💫 Enjoy! 🥳
+> Please consider supporting me on [Ko-fi](https://ko-fi.com/baldursgoonsack) to help me continue pumping loads of time into the collection, current mods, and future mod projects! This revision alone took dozens of hours of tedious cross referencing, patching, development and bug fixing. 😵‍💫 Enjoy! 🥳
 
 ***
 
@@ -34,11 +34,11 @@
 - [Dark Urge - Rebirth](https://www.nexusmods.com/baldursgate3/mods/14598) `(Option 2) Dark Urge - Rebirth - Saving Throw`
 - [Pact of the Shroud](https://www.nexusmods.com/baldursgate3/mods/6001)
 - [NPC Redesign - Church of Shar by AzazeL (WIP)](https://www.nexusmods.com/baldursgate3/mods/14620) `Viconia DeVir`\
-  + _Viconia's Mace and Shield._
+  + `Viconia's Mace and Shield`.
 - [Wyllzel Flirty Banter Restored - Wyll Cinematic Universe Mod 3 (WCU)](https://www.nexusmods.com/baldursgate3/mods/14566)
 - [The Leg Thing - Astarion's Act 3 Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/11460)
 - [Bloodmoon Armour Set](https://www.nexusmods.com/baldursgate3/mods/11493) \
-  Was supposed to be in DIQ Extras lol.
+  Was supposed to be in [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) lol.
 
 ***
 

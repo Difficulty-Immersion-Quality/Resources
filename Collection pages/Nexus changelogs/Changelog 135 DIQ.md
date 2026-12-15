@@ -23,7 +23,7 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Read archive changelog!
+- Read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)!
 
 ***
 
@@ -95,7 +95,7 @@
 - [Companion Gale Can Consume Shadow Weave](https://www.nexusmods.com/baldursgate3/mods/16877)
 - [Aylin and Isobel Epilogue Letters](https://www.nexusmods.com/baldursgate3/mods/16055)
 - [Customized - Companion Tents](https://www.nexusmods.com/baldursgate3/mods/14973) `Minsc`\
-  Tent & _Minthara Tent - Underdark_.\
+  Tent & `Minthara Tent - Underdark`.\
   NPC Visuals:
 - [Neutral Facial Expressions](https://www.nexusmods.com/baldursgate3/mods/11491)
 - [Githyanki Frog Eyes](https://www.nexusmods.com/baldursgate3/mods/17647)
@@ -107,7 +107,7 @@
 - [Jaheira - Dirt B Gone](https://www.nexusmods.com/baldursgate3/mods/17079)
 - [Florrick - Dirt B Gone](https://www.nexusmods.com/baldursgate3/mods/16702)
 - [Florrick Restyled](https://www.nexusmods.com/baldursgate3/mods/17039) `Version 2`\
-  + _Florricks Retinue_.
+  + `Florricks Retinue`.
 - [Dame Aylin Redone - Holy Sword of the Moonmaiden](https://www.nexusmods.com/baldursgate3/mods/17426)
 - [Marcus Falgor Edits - The Betrayer](https://www.nexusmods.com/baldursgate3/mods/17318)
 - [Zevlor Redone - The Exiled Hellrider Commander](https://www.nexusmods.com/baldursgate3/mods/17034)
@@ -122,7 +122,7 @@
   Cosmetics:
 - [Colorizer - Makeup and Tattoo Color Organizer](https://www.nexusmods.com/baldursgate3/mods/16656)
 - [Jerinski's BT1 - BT3 Heads](https://www.nexusmods.com/baldursgate3/mods/16985) \
-  Main file + _Patch for Kazstra Virtual Tav - Unique Tav_.
+  Main file + `Patch for Kazstra Virtual Tav - Unique Tav`.
 - [Reza head - for different races and body types](https://www.nexusmods.com/baldursgate3/mods/1384) `Unique Tav or Kaz Virtual Tav - PATCH`
 - [M Human Head 8 for Body Type 4](https://www.nexusmods.com/baldursgate3/mods/2316) `Unique Tav - KazVT patch`
 - [more beards for Dwarves](https://www.nexusmods.com/baldursgate3/mods/3934) `patch for other vanilla races`
@@ -143,7 +143,7 @@
 - [AnimationUnlocker](https://www.nexusmods.com/baldursgate3/mods/16058)
 - [Reassign Necromancy of Thay (and Danse Macabre and Codex Blessing)](https://www.nexusmods.com/baldursgate3/mods/15290)
 - [DVQR - Really Shadowheart Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/15822) `DVQR - Really Shadowheart Compatibility Patch 7`\
-  If you have issues with muted dialogue or anything just remove this and "_2. Dialogue Voice Quality Restoration - Audio_" in Vortex.
+  If you have issues with muted dialogue or anything just remove this and `2. Dialogue Voice Quality Restoration - Audio` in Vortex.
 
 ### Added to optional mods: 💯
 
@@ -161,7 +161,7 @@
 - [Features from DnD 5E Planescape](https://www.nexusmods.com/baldursgate3/mods/12096)
 - [Features from DnD 5E Spelljammer](https://www.nexusmods.com/baldursgate3/mods/13195)
 - [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) \
-  Now split into modules based on level. _Misc_, _Cantrips_, _Level 1_, _Level 2_, _Level 3_, _Level 4_, _Level 5_, _Level 7_, _Level 8_ & _Level 9_.
+  Now split into modules based on level. `Misc`, `Cantrips`, `Level 1`, `Level 2`, `Level 3`, `Level 4`, `Level 5`, `Level 7`, `Level 8` & `Level 9`.
 - [Valdacil's 5e Spells Adjustment - Up 2 Date addon](https://www.nexusmods.com/baldursgate3/mods/13853)
 - [Rebalance - Level 3 Spells](https://www.nexusmods.com/baldursgate3/mods/5325)
 - [Rebalance - Level 4 Spells](https://www.nexusmods.com/baldursgate3/mods/5389)
@@ -255,7 +255,7 @@
 - [Astralities' Hair Color Overhaul](https://www.nexusmods.com/baldursgate3/mods/5020)
 - [Astralities' Hair Color Collection](https://www.nexusmods.com/baldursgate3/mods/7852) + `Astralities' Hair Color Compatibility Patch`
 - [Astralities' Glow Eyes](https://www.nexusmods.com/baldursgate3/mods/4964) `Original`\
-  + _Unique Tav and KAVT Compatibility Patch_.
+  + `Unique Tav and KAVT Compatibility Patch`.
 - [Demon Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/4974)
 - [Feywild Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/9097)
 - [Astralities' Skintone Expansion - Natural Tones](https://www.nexusmods.com/baldursgate3/mods/2536)
@@ -266,7 +266,7 @@
 - [Reza head - for different races and body types](https://www.nexusmods.com/baldursgate3/mods/1384) `Main File`
 - [M Human Head 8 for Body Type 4](https://www.nexusmods.com/baldursgate3/mods/2316) `Main File`
 - [Jerinski's Masc Gith Heads](https://www.nexusmods.com/baldursgate3/mods/4648) \
-  Main file + _Patch for Unique Tav or Kaz Virtual Tav_.
+  Main file + `Patch for Unique Tav or Kaz Virtual Tav`.
 - [Bububull's beard pack 01](https://www.nexusmods.com/baldursgate3/mods/6396)
 - [more beards for Dwarves](https://www.nexusmods.com/baldursgate3/mods/3934) `more dwarven beards`
 - [Big Dwarven Beards](https://www.nexusmods.com/baldursgate3/mods/3810)
@@ -310,16 +310,16 @@
 ### Swapped out:
 
 - [Goon's Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126) \
-  Main file for _Goon's Gear and Throwing Overhaul_.\
+  Main file for `Goon's Gear and Throwing Overhaul`.\
   This is a pre-release, the intention was to get it to 2.0.0.0 but it's not there yet, multiple weapon types are not yet covered.
 - [Hardcore Help](https://www.nexusmods.com/baldursgate3/mods/10340) \
-  Main file for _Hardcore Help - Lenient_.
+  Main file for `Hardcore Help - Lenient`.
 - [Lone Wolf Feat - SE](https://www.nexusmods.com/baldursgate3/mods/14351) \
-  Main file for _Lone Wolf Feat - SE - No DR_.
+  Main file for `Lone Wolf Feat - SE - No DR`.
 - [Arcane Trickster Enhanced](https://www.nexusmods.com/baldursgate3/mods/6543) \
-  Main file for _Arcane Trickster Enhanced (Spell List Only) 1.0.0_.
+  Main file for `Arcane Trickster Enhanced (Spell List Only) 1.0.0`.
 - [P4 Dragonborn Scale Colours](https://www.nexusmods.com/baldursgate3/mods/2981) \
-  _P4_DragonScale_Colours_ for _P4 DGB Scale Colours Enhanced_.
+  `P4_DragonScale_Colours` for `P4 DGB Scale Colours Enhanced`.
 - [Nightingale's Lord Astarion - Ascended Astarion Hugs Kisses Voiced Dialog](https://www.nexusmods.com/baldursgate3/mods/10066) \
   for [Happy facial expressions for Ascended Astarion kisses](https://www.nexusmods.com/baldursgate3/mods/9340) _MOXI_NightingalesLordAstarion_v3_using_patch7_.
 - [JWL Discordant Instruments - New Equipment Slot](https://www.nexusmods.com/baldursgate3/mods/9119) \

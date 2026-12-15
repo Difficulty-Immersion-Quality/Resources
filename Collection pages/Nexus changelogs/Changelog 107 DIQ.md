@@ -33,7 +33,7 @@
 
 # Moved 📨
 
-### Moved to DIQ Extras: 👔
+### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
 
 - [Solar - Body 2 Male Head Preset](https://www.nexusmods.com/baldursgate3/mods/4442)
 

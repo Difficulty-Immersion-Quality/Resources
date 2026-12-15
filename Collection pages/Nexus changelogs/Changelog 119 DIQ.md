@@ -15,7 +15,7 @@
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Initiative Variants](https://www.nexusmods.com/baldursgate3/mods/1247) `D6`\
-  for _MCM - A_.
+  for `MCM - A`.
 - [Halsin's Salon](https://www.nexusmods.com/baldursgate3/mods/2481)
 - [Extra Attack for Rogue](https://www.nexusmods.com/baldursgate3/mods/4036) \
   for [Extra Attack for Rogue CF](https://www.nexusmods.com/baldursgate3/mods/13487)

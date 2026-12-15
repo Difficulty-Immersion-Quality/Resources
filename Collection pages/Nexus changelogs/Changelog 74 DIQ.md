@@ -85,4 +85,4 @@
 ### Swapped out:
 
 - [Better Containers](https://www.nexusmods.com/baldursgate3/mods/1416) `(8x9) 0.85 scale`\
-  for _(8x9)_.
+  for `(8x9)`.

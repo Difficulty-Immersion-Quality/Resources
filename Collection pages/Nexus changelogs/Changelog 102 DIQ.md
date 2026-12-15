@@ -8,7 +8,7 @@
 
 - No new configs this time around, use revision 101's configs.
 - [5e Path of the Giant - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/8037) can return to the load order, as [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) has removed the conflicting entry.
-- Thought I could keep things simple like previously by having the addons for [Encounters Overhaul](https://www.nexusmods.com/baldursgate3/mods/7740) in the main list, but they will warn of missing dependencies on load and in BG3MM. [Addon - 5e Spells](https://www.nexusmods.com/baldursgate3/mods/11063) touches lots more than the _ZeroEXP_ file, they all should have just been optional in revision 101.
+- Thought I could keep things simple like previously by having the addons for [Encounters Overhaul](https://www.nexusmods.com/baldursgate3/mods/7740) in the main list, but they will warn of missing dependencies on load and in BG3MM. [Addon - 5e Spells](https://www.nexusmods.com/baldursgate3/mods/11063) touches lots more than the `ZeroEXP` file, they all should have just been optional in revision 101.
 - If you previously downloaded and were playing with the above addon files, without using or without intent to use [Encounters Overhaul](https://www.nexusmods.com/baldursgate3/mods/7740) I'd recommend using [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) on them instead of just removing.
 
 ***

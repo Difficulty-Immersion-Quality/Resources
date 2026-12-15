@@ -12,13 +12,13 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Please read archive changelog for important removals.
+- Please read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) for important removals.
 
 ***
 
 # Moved 📨
 
-### Moved to DIQ Armoury: ⚔️
+### Moved to [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf): ⚔️
 
 - [Randomized Equipment Loot](https://www.nexusmods.com/baldursgate3/mods/6326) \
   If you're not using [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf?tab=changelog) you have to use Mod Uninstaller on the following mods when updating mid-playthrough.

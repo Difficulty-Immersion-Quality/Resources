@@ -20,7 +20,7 @@
 - Cosmetic items showing in vendors and with stats? Utility spells not in the container? Other overwrites not present?\
   -\>Just update **every mod that I have authored** in [Vortex](https://www.nexusmods.com/about/vortex/) so they definitely have the correct packing priority, fresh install of my multitool borked me.
 - Shadow Blade has concentration and only lasts for 10 turns when it shouldn't.\
-  -\> Update [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) _Level 2_ in [Vortex](https://www.nexusmods.com/about/vortex/).
+  -\> Update [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Level 2` in [Vortex](https://www.nexusmods.com/about/vortex/).
 - [Companion And NPC Face Texture Tweaks](https://www.nexusmods.com/baldursgate3/mods/36) broke for some reason, probably related to my new OS and transferring of files; I'll look at having a properly clean [Vortex](https://www.nexusmods.com/about/vortex/) environment for Revision 140; I tried troubleshooting it but it's simply not included for 139. If you want to add it (loose files version), delete the Human folder from `Generated\Public\Shared\Assets\Characters\_Models` in its staging folder, and set it to load BEFORE all the conflicts in the [Vortex](https://www.nexusmods.com/about/vortex/) rules.
 
 ***

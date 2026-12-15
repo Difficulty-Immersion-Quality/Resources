@@ -6,8 +6,8 @@
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
-- [All Beards for Drow Elves and HalfOrc](https://www.nexusmods.com/baldursgate3/mods/1460) moved to the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog), I missed this one. Any _"Randomise Appearance"_ crashes should be resolved now. (Using the beard slot on Elves causes problems.)
-- Hopefully the above change doesn't make it so y'all have to select _"Randomise Appearance"_ to confirm changes in the CC mirror. If it does, I'm sorry. It should be the last time.
+- [All Beards for Drow Elves and HalfOrc](https://www.nexusmods.com/baldursgate3/mods/1460) moved to the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog), I missed this one. Any `Randomise Appearance` crashes should be resolved now. (Using the beard slot on Elves causes problems.)
+- Hopefully the above change doesn't make it so y'all have to select `Randomise Appearance` to confirm changes in the CC mirror. If it does, I'm sorry. It should be the last time.
 - [Extra Attack Compatibility FIXED](https://www.nexusmods.com/baldursgate3/mods/5439) is now included as the replacement for [Extra Attack Compatibility (EAC)](https://www.nexusmods.com/baldursgate3/mods/1981). No longer an optional mod, BUGS BEGONE!
 - I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE **PRIOR TO UPDATING**! If you do not you may crash on loading in at worst, at best other issues may arise, or you simply won't have access to new features.
 

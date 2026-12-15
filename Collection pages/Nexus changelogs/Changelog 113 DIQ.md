@@ -54,34 +54,34 @@
 
 ### Class, spell and feat mods:✨
 
-- Expansion
-- Automated Summons swapped to _SE_.
-- Valkrana's Skeleton Crew
-- Valkrana's Skeleton Emporium
-- Commoner Class
-- Order of the Mutant Subclass for Blood Hunter
-- Giant Soul - Sorcerer Subclass
-- Stone Sorcery - Subclass for Sorcerer
-- Shadow Sorcery
-- 5e Path of the Beast - Barbarian Subclass
-- 5e Path of the Giant - Barbarian Subclass
-- 5e Way of the Astral Self - Monk Subclass
-- 5e Way of the Kensei - Monk Subclass
-- Hexblade Warlock Subclass - Patch 7 Plus
+- [Expansion](https://www.nexusmods.com/baldursgate3/mods/279)
+- [Automated Summons](https://www.nexusmods.com/baldursgate3/mods/10922) swapped to `SE`.
+- [Valkrana's Skeleton Crew](https://www.nexusmods.com/baldursgate3/mods/4496)
+- [Valkrana's Skeleton Emporium](https://www.nexusmods.com/baldursgate3/mods/5808)
+- [Commoner Class](https://www.nexusmods.com/baldursgate3/mods/12581)
+- [Order of the Mutant Subclass for Blood Hunter](https://www.nexusmods.com/baldursgate3/mods/12491)
+- [Giant Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/9960)
+- [Stone Sorcery - Subclass for Sorcerer](https://www.nexusmods.com/baldursgate3/mods/8299)
+- [Shadow Sorcery](https://www.nexusmods.com/baldursgate3/mods/9420)
+- [5e Path of the Beast - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/6404)
+- [5e Path of the Giant - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/8037)
+- [5e Way of the Astral Self - Monk Subclass](https://www.nexusmods.com/baldursgate3/mods/10078)
+- [5e Way of the Kensei - Monk Subclass](https://www.nexusmods.com/baldursgate3/mods/11748)
+- [Hexblade Warlock Subclass - Patch 7 Plus](https://www.nexusmods.com/baldursgate3/mods/12575)
 
 ### Other mods:🔍
 
-- DIQ Patches - _Dyes, Clothing, Nerfs, Misc, Companions, IWT_.
+- [DIQ Patches](https://www.nexusmods.com/baldursgate3/mods/9095) `Dyes, Clothing, Nerfs, Misc, Companions, IWT`.
 - [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639) \
   HP bug fixed
-- Unlocked Unarmed Strike
-- Grove and Growl - Druid Equipment
-- Beast and Bow - Ranger Equipment
-- Faith and Fortitude - Cleric Equipment
+- [Unlocked Unarmed Strike](https://www.nexusmods.com/baldursgate3/mods/1345)
+- [Grove and Growl - Druid Equipment](https://www.nexusmods.com/baldursgate3/mods/10304)
+- [Beast and Bow - Ranger Equipment](https://www.nexusmods.com/baldursgate3/mods/12016)
+- [Faith and Fortitude - Cleric Equipment](https://www.nexusmods.com/baldursgate3/mods/9415)
 - [Dark Urge Banter Dialogue Fixes](https://www.nexusmods.com/baldursgate3/mods/12683)
-- Better Hotbar 2 Swapped to _Scaling - Vova's Edition_.
-- Better Target Info
-- Mod Manager Fixes and Tweaks
+- [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) Swapped to `Scaling - Vova's Edition`.
+- [Better Target Info](https://www.nexusmods.com/baldursgate3/mods/3269)
+- [Mod Manager Fixes and Tweaks](https://www.nexusmods.com/baldursgate3/mods/11954)
 - [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162)
 - [Fix Stragglers](https://www.nexusmods.com/baldursgate3/mods/10795)
 - [Auto Send Food To Camp](https://www.nexusmods.com/baldursgate3/mods/6086) \
@@ -89,17 +89,17 @@
 - [Redesigned Tents](https://next.nexusmods.com/profile/AntifaLafel/mods?gameId=3474) \
   Gale\
   Astarion
-- Redesigned Camp and new Tav Hut - Act I Wilderness
+- [Redesigned Camp and new Tav Hut - Act I Wilderness](https://www.nexusmods.com/baldursgate3/mods/12625)
 - [Wyll's Keyart Armor](https://www.nexusmods.com/baldursgate3/mods/13008) \
   New page
-- Gothyanki Gear
-- Ghouls Customization Compendium
-- Myky's Heads
-- Jerinski's Heads for the Short Lads + _UTAV Patch_.
-- Veils of Faerun
-- Saer's Horns
-- Alternate Horns for Tieflings _AIO_.
-- P4 Patches _Patch 7 - Patches for CC Races_.
+- [Gothyanki Gear](https://www.nexusmods.com/baldursgate3/mods/5485)
+- [Ghouls Customization Compendium](https://www.nexusmods.com/baldursgate3/mods/2409)
+- [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274)
+- [Jerinski's Heads for the Short Lads](https://www.nexusmods.com/baldursgate3/mods/3695) + `UTAV Patch`.
+- [Veils of Faerun](https://www.nexusmods.com/baldursgate3/mods/8629)
+- [Saer's Horns](https://www.nexusmods.com/baldursgate3/mods/1833)
+- [Alternate Horns for Tieflings](https://www.nexusmods.com/baldursgate3/mods/1226) `AIO`
+- [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patch 7 - Patches for CC Races`.
 
 ### Updated optional mods: 🔧
 
@@ -107,5 +107,5 @@
   Crashes fixed
 - [Text Chat](https://www.nexusmods.com/baldursgate3/mods/10353)
 - [Harder Bosses on Tactician Difficulty](https://www.nexusmods.com/baldursgate3/mods/10370) \
-  Swapped to _Harder Bosses no reduction (request)_.
+  Swapped to `Harder Bosses no reduction (request)`.
 - Configurable movement speed - MCM compatible Moved to main list.

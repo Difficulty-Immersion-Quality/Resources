@@ -53,7 +53,7 @@
 
 - [Wifi potions](https://www.nexusmods.com/baldursgate3/mods/5080)
 - [Appearance Edit Enhanced](https://www.nexusmods.com/baldursgate3/mods/899) \
-  with _"Origins"_.
+  + `Origins`.
 
 ***
 

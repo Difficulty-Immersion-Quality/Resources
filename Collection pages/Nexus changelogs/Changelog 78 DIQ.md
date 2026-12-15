@@ -77,4 +77,4 @@
 - [Better Hints and New Loading Screens](https://www.nexusmods.com/baldursgate3/mods/816) `Lore Tidbits`\
   swapped out for [Goon's Loading Screen Hints](https://www.nexusmods.com/baldursgate3/mods/7644).
 - [JWL Drop All The Loot](https://www.nexusmods.com/baldursgate3/mods/1475) `Drop All The Loot`\
-  swapped out for _Drop ALL The Loot_, cap increased to 999.
+  swapped out for `Drop ALL The Loot`, cap increased to 999.

@@ -13,15 +13,15 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- View the Archive changelog.
+- View the [Archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
 
 ***
 
 # Moved 📨
 
-### Moved to DIQ Extras: 👔
+### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
 
-- View the Extras changelog.
+- View the [Extras changelog](https://next.nexusmods.com/baldursgate3/collections/k3zucg?tab=changelog).
 
 ### Moved from optional mods to main list: 💯
 
@@ -80,7 +80,7 @@
 ### Other mods:🔍
 
 - [Origin's Gods](https://www.nexusmods.com/baldursgate3/mods/6305) \
-  Swapped to _AEE_.
+  Swapped to `AEE`.
 - [Common Action Patch for DIQ](https://www.nexusmods.com/baldursgate3/mods/5403)
 - [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `DIQ Clothing Patches`
 - [Mod Configuration Menu](https://www.nexusmods.com/baldursgate3/mods/9162)
@@ -91,6 +91,6 @@
 - [Secret Scrolls for 5e Spells](https://www.nexusmods.com/baldursgate3/mods/2145)
 - [Piercing Improvement - Physics](https://www.nexusmods.com/baldursgate3/mods/6705) `Overrides Vanilla`
 - [Gale Edits - Piercings and Beard](https://www.nexusmods.com/baldursgate3/mods/9372) `Gale Edit`
-- Hearts' Heads
-- Tasha's Cauldron of Faces
-- Tasha's Cauldron of Hairstyles
+- [Hearts' Heads](https://www.nexusmods.com/baldursgate3/mods/5989)
+- [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/6635)
+- [Tasha's Cauldron of Hairstyles](https://www.nexusmods.com/baldursgate3/mods/5549)

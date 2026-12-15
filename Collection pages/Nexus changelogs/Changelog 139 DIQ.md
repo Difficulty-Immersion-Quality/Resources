@@ -76,7 +76,7 @@
 - [Chauntea Deity](https://www.nexusmods.com/baldursgate3/mods/12840) \
   All of the above are redundant, as the deities are covered in [Deity Expansion](https://www.nexusmods.com/baldursgate3/mods/19488).
 - [Immersive Infernal Robe](https://www.nexusmods.com/baldursgate3/mods/14235) \
-  Redundant, similar implementation in [Anders Crew Redone - True Paladins of Tyr](https://www.nexusmods.com/baldursgate3/mods/16696) _Anders Crew Redone - Infernal Robes Edition_.\
+  Redundant, similar implementation in [Anders Crew Redone - True Paladins of Tyr](https://www.nexusmods.com/baldursgate3/mods/16696) `Anders Crew Redone - Infernal Robes Edition`.\
   ❗️Require use of [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for mid-playthrough updating. (If it's not in the list for you, it's safe to skip.)
 
 ### Dialogue and cutscenes:🤗
@@ -91,7 +91,7 @@
 ### UI:💻
 
 - [Waiting With Style - AIMRYAX Loading Screen Overhaul](https://www.nexusmods.com/baldursgate3/mods/10713) `Waiting With Style - Base Edition`\
-  Swapped to [Immersive Loading Screens](https://www.nexusmods.com/baldursgate3/mods/1758) _With Vignette_.
+  Swapped to [Immersive Loading Screens](https://www.nexusmods.com/baldursgate3/mods/1758) `With Vignette`.
 
 ### Visuals:📸
 
@@ -309,7 +309,7 @@
 ### Dialogue and cutscenes:🤗
 
 - [New dialogues notifications (topical greetings)](https://www.nexusmods.com/baldursgate3/mods/13401) \
-  Previously _New dialogues notifications (Camp Events)_, swapped to the new _New dialogues notifications (one by one)_ version.\
+  Previously `New dialogues notifications (Camp Events)`, swapped to the new `New dialogues notifications (one by one)` version.\
   In this version notifications will disappear only over the characters you've talked to.
 - [Wyll Meets Minsc Fix](https://www.nexusmods.com/baldursgate3/mods/9998)
 

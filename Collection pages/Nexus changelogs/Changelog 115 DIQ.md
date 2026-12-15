@@ -62,7 +62,7 @@ The following are redundant and not harmful to remove.
 - [The Great Goon Library](https://www.nexusmods.com/baldursgate3/mods/12932)
 - [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827)
 - [Gale's Wizardly Updo](https://www.nexusmods.com/baldursgate3/mods/3546) `Default`\
-  & _Tav Edtion_. The UUID's for these have changed, they will show as missing on game load but ignore it.
+  & `Tav Edtion`. The UUID's for these have changed, they will show as missing on game load but ignore it.
 - [Jules' Heads](https://www.nexusmods.com/baldursgate3/mods/12136)
 - [AahzLib](https://www.nexusmods.com/baldursgate3/mods/9832)
 - [Veenab Spells](https://www.nexusmods.com/baldursgate3/mods/11461)

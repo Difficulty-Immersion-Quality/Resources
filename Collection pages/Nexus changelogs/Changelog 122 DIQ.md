@@ -12,7 +12,7 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- View the archive changelog.
+- View the [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
 
 ***
 
@@ -22,7 +22,7 @@
 
 - [Scribe - Mouseover Inspector](https://www.nexusmods.com/baldursgate3/mods/9200)
 
-### Moved to DIQ Expanded: 🧙🏻‍♂️
+### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
 
 - [Lich Feats](https://www.nexusmods.com/baldursgate3/mods/13540)
 
@@ -86,12 +86,12 @@
 
 ### Other mods:🔍
 
-- DIQ Patches - Treasure Tables and More + Misc Files
-- Sensible Ambushing - Stealth Combat Overhaul
-- Many More Monsters
-- Awakened Blood of Lathander
-- Really Shadowheart
-- Universal Feat Every X Level(s) - MCM
-- More Spell Choices and Slots - MCM
-- EasyCheat
-- AahzLib
+- [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) + Misc Files
+- [Sensible Ambushing - Stealth Combat Overhaul](https://www.nexusmods.com/baldursgate3/mods/13114)
+- [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639)
+- [Awakened Blood of Lathander](https://www.nexusmods.com/baldursgate3/mods/12628)
+- [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524)
+- [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193)
+- [More Spell Choices and Slots - MCM](https://www.nexusmods.com/baldursgate3/mods/13472)
+- [EasyCheat](https://www.nexusmods.com/baldursgate3/mods/9827)
+- [AahzLib](https://www.nexusmods.com/baldursgate3/mods/9832)

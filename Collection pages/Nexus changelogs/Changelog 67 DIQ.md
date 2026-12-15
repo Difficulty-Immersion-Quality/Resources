@@ -34,7 +34,7 @@
 - [Little Spell List Patches](https://www.nexusmods.com/baldursgate3/mods/6137) `Shadowheart Cantrip - Night Piercer Compatibility`
 - [Mirror Blade](https://www.nexusmods.com/baldursgate3/mods/480)
 - [Familiar Casting and Fixes](https://www.nexusmods.com/baldursgate3/mods/6149) \
-  with _"Help via Familiar"_ & _"Wildfire Druid Support"_.
+  + `Help via Familiar` & `Wildfire Druid Support`.
 - [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822) `More Upcasting`
 - [Compatibility Framework Mods - Repertoire of Random Requests](https://www.nexusmods.com/baldursgate3/mods/5862) `Tasha's Mind Whip for Warlocks`
 - [Auto Lockpicking](https://www.nexusmods.com/baldursgate3/mods/6188)
@@ -69,7 +69,7 @@
 
 - [Always Show Approvals](https://www.nexusmods.com/baldursgate3/mods/4675)
 - [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/3432) \
-  formerly _"Krayn Head"_.
+  formerly *Krayn Head*.
 - [HGY Heads](https://www.nexusmods.com/baldursgate3/mods/4895)
 - [Elven Weaponry - Spears](https://www.nexusmods.com/baldursgate3/mods/4944)
 - [Elven Weaponry - Katana](https://www.nexusmods.com/baldursgate3/mods/4145)

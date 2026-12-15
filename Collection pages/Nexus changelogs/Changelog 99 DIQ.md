@@ -16,7 +16,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Stuff, read archive changelog.
+- Stuff, read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
 
 ***
 
@@ -77,24 +77,24 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 - Difficulty Immersion Quality Collection - Misc Files Patches.
 - DIQ Patches - Treasure Tables and More Nerfs.
-- Goon's Loading Screen Hints
-- BlocknMiss Differentiation
-- Mod Configuration Menu
-- ImprovedUI ReleaseReady
-- Vlad's Grimoire
-- 5e Spells Compatibility Patch
-- Rebalance - Common Effects
-- Rebalance - Level 6 Spells
-- Valkrana's Undead Encounters
-- Druid Wildshape Items
-- Ninja-to and Katana sets
-- Wasteland Weaponry - Barbarian Armory
-- Secret Scrolls for 5e Spells
-- Secret Scrolls
-- Customized Subclass Icons
-- Unique Tav Custom Appearance
+- [Goon's Loading Screen Hints](https://www.nexusmods.com/baldursgate3/mods/7644)
+- [BlocknMiss Differentiation](https://www.nexusmods.com/baldursgate3/mods/9646)
+- [Mod Configuration Menu](https://www.nexusmods.com/baldursgate3/mods/9162)
+- [ImprovedUI ReleaseReady](https://www.nexusmods.com/baldursgate3/mods/366)
+- [Vlad's Grimoire](https://www.nexusmods.com/baldursgate3/mods/1820)
+- [5e Spells Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/7054)
+- [Rebalance - Common Effects](https://www.nexusmods.com/baldursgate3/mods/5755)
+- [Rebalance - Level 6 Spells](https://www.nexusmods.com/baldursgate3/mods/5518)
+- [Valkrana's Undead Encounters](https://www.nexusmods.com/baldursgate3/mods/9024)
+- [Druid Wildshape Items](https://www.nexusmods.com/baldursgate3/mods/4535)
+- [Ninja-to and Katana sets](https://www.nexusmods.com/baldursgate3/mods/2405)
+- [Wasteland Weaponry - Barbarian Armory](https://www.nexusmods.com/baldursgate3/mods/9762)
+- [Secret Scrolls for 5e Spells](https://www.nexusmods.com/baldursgate3/mods/2145)
+- [Secret Scrolls](https://www.nexusmods.com/baldursgate3/mods/416)
+- [Customized Subclass Icons](https://www.nexusmods.com/baldursgate3/mods/8807)
+- [Unique Tav Custom Appearance](https://www.nexusmods.com/baldursgate3/mods/2754)
 - Astralities' Glow Eyes + UTAV Patch.
-- Lydia's Heads (Face Presets)
+- [Lydia's Heads (Face Presets)](https://www.nexusmods.com/baldursgate3/mods/5706)
 
 ### Updated optional mods: 🔧
 

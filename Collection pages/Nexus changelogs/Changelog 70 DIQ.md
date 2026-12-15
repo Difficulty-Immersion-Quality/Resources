@@ -53,7 +53,7 @@
 ### Class, spell and feat mods:✨
 
 - [Scarlet Warlock - Eldritch Blast Overhaul](https://www.nexusmods.com/baldursgate3/mods/1462) \
-  & _"Elemental Damage Addon"_. **NOTE:** Old items (gems/rings) from this mod have been removed entirely. Current items (rings) have been moved to _"Bonus addon"_ optional download which **I HAVE NOT** included in the collection. PLEASE DELETE ALL ASSOCIATED ITEMS BY PLACING THEM IN THE SUMMONED TUTORIAL CHEST!
+  + `Elemental Damage Addon`. **NOTE:** Old items (gems/rings) from this mod have been removed entirely. Current items (rings) have been moved to `Bonus addon` optional download which **I HAVE NOT** included in the collection. PLEASE DELETE ALL ASSOCIATED ITEMS BY PLACING THEM IN THE SUMMONED TUTORIAL CHEST!
 - [Illrigger Class - MCDM's revised knight of the Nine Hells](https://www.nexusmods.com/baldursgate3/mods/5876)
 - [Bloodletter - a rogue sublcass](https://www.nexusmods.com/baldursgate3/mods/5018) \
   **No respec needed:**

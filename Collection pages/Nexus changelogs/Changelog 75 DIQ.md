@@ -58,7 +58,7 @@ So there's been some drama in the modding community in regards to Larian's commu
 - [Secret Scrolls](https://www.nexusmods.com/baldursgate3/mods/416)
 - [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207)
 - [Advanced Character Sheet (ACS)](https://www.nexusmods.com/baldursgate3/mods/6458) \
-  formerly _All Types of Resistance_.
+  formerly *All Types of Resistance*.
 - [VFX Library by Shivero](https://www.nexusmods.com/baldursgate3/mods/3888)
 - [Summon Tara - Gale's Beloved Tressym](https://www.nexusmods.com/baldursgate3/mods/5742)
 - [Vlad's Grimoire - Spell VFX Library](https://www.nexusmods.com/baldursgate3/mods/1820)

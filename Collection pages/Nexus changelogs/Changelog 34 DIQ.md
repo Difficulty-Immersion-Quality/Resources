@@ -43,7 +43,7 @@ I've created a [Discord](https://discord.com/invite/baldursgoonsacks) because th
 - [Object Character Support](https://www.nexusmods.com/baldursgate3/mods/3940) \
   Dependency for ^
 - [Scarlet Warlock - Multicolored Eldritch Blast (2.7)](https://www.nexusmods.com/baldursgate3/mods/1462) `Multicolored Eldritch Blast`\
-  & _"Elemental Damage"_ for variant Eldritch Blast choices.
+  & `Elemental Damage` for variant Eldritch Blast choices.
 - [MJK Blond Hair Dark Brows](https://www.nexusmods.com/baldursgate3/mods/3930)
 - [Yves Hair Gallery](https://www.nexusmods.com/baldursgate3/mods/4239)
 - [Bulky Dwarf Heads](https://www.nexusmods.com/baldursgate3/mods/3921) `Andmetta_BulkyDwarfHead_Drak`

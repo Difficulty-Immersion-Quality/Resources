@@ -52,4 +52,4 @@
 ### Swapped:
 
 - [Dynamic Sidebar](https://www.nexusmods.com/baldursgate3/mods/2668) `Dynamic Sidebar Vanilla plus Auto-Hide`\
-  out for _"Dynamic Sidebar 16 to 9"_. Auto-Hide on the sidebar is something I've grown to not really like, and Vanilla plus auto-hide is not getting updated anymore anyway. Use whichever sidebar you like.
+  out for `Dynamic Sidebar 16 to 9`. Auto-Hide on the sidebar is something I've grown to not really like, and Vanilla plus auto-hide is not getting updated anymore anyway. Use whichever sidebar you like.

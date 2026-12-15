@@ -40,7 +40,7 @@ If destroying the items isn't enough respec all characters.
 
 - [Eyepatch Collection](https://www.nexusmods.com/baldursgate3/mods/6525)
 - [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/6635) \
-  Replacing _Krayn Head_.
+  Replacing `Krayn Head`.
 - [Elven Weaponry - Glaives](https://www.nexusmods.com/baldursgate3/mods/6639)
 - [Helm's Armory - Shield and Longsword for Paladin Cleric](https://www.nexusmods.com/baldursgate3/mods/6345)
 - [Send Wares To Trader](https://www.nexusmods.com/baldursgate3/mods/6540)
@@ -69,7 +69,7 @@ If destroying the items isn't enough respec all characters.
 - [Rebalance - Feats](https://www.nexusmods.com/baldursgate3/mods/5614) `Ritual Caster`
 - NO RESPEC NEEDED:
 - [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822) \
-  with _Lenient Rules_.
+  + `Lenient Rules`.
 - [Repelling Blast Fix](https://www.nexusmods.com/baldursgate3/mods/6034)
 - [Druid Wildshape Viability](https://www.nexusmods.com/baldursgate3/mods/4366)
 - [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)
@@ -80,29 +80,33 @@ If destroying the items isn't enough respec all characters.
 
 ### Other mods:🔍
 
-- Auto Send Food To Camp
-- Lydia's Heads
-- Preemptively Label Containers
-- Combat Extender AI
-- Dr. Kekyll's Grappling Framework
-- Kylin's Heads
-- All the Instamommy mods
-- Leyline Leila's Loops And Swirls Piercing Mod
-- Hearts' Heads
-- Elven Weaponry - Ranger Armor
-- Orin's Customisable Head
-- Oath Framework
-- okelani's lovely lads
-- Tara - Gale's Beloved Tressym
-- Slightly Better Dyeing
-- Improved World Tooltips
-- More Reactive Companions
-- Vanilla Equipment Overhaul
-- Kay's Hair Extensions
-- Druid Wildshape Items
-- Elven Weaponry - Longbows
-- Elven Weaponry - Blades
-- VFX Library by Shivero
-- TC Dyes
-- Scantily Camp Outfit
-- Nightmare Nurse Head
+- [Auto Send Food To Camp](https://www.nexusmods.com/baldursgate3/mods/6086)
+- [Lydia's Heads](https://www.nexusmods.com/baldursgate3/mods/5706)
+- [Preemptively Label Containers](https://www.nexusmods.com/baldursgate3/mods/6313)
+- [Combat Extender AI](https://www.nexusmods.com/baldursgate3/mods/5207)
+- [Dr. Kekyll's Grappling Framework](https://www.nexusmods.com/baldursgate3/mods/3382)
+- [Kylin's Heads](https://www.nexusmods.com/baldursgate3/mods/6148)
+- [InstaMommies](https://www.nexusmods.com/baldursgate3/mods/5843)
+- [InstaMommy Nady](https://www.nexusmods.com/baldursgate3/mods/5871)
+- [InstaMommy Cortney](https://www.nexusmods.com/baldursgate3/mods/5942)
+- [InstaMommy Jennifer](https://www.nexusmods.com/baldursgate3/mods/5967)
+- [InstaMommy Miley](https://www.nexusmods.com/baldursgate3/mods/6484)
+- [Leyline Leila's Loops And Swirls Piercing Mod](https://www.nexusmods.com/baldursgate3/mods/5934)
+- [Hearts' Heads](https://www.nexusmods.com/baldursgate3/mods/5989)
+- [Elven Weaponry - Ranger Armor](https://www.nexusmods.com/baldursgate3/mods/6384)
+- [Orin's Customisable Head](https://www.nexusmods.com/baldursgate3/mods/6485)
+- [Oath Framework](https://www.nexusmods.com/baldursgate3/mods/6493)
+- [lokelani's lovely lads](https://www.nexusmods.com/baldursgate3/mods/5764)
+- [Tara - Gale's Beloved Tressym](https://www.nexusmods.com/baldursgate3/mods/5742)
+- [Slightly Better Dyeing](https://www.nexusmods.com/baldursgate3/mods/5673)
+- [Improved World Tooltips](https://www.nexusmods.com/baldursgate3/mods/5342)
+- [More Reactive Companions](https://www.nexusmods.com/baldursgate3/mods/5447)
+- [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312)
+- [Kay's Hair Extensions](https://www.nexusmods.com/baldursgate3/mods/5006)
+- [Druid Wildshape Items](https://www.nexusmods.com/baldursgate3/mods/4535)
+- [Elven Weaponry - Longbows](https://www.nexusmods.com/baldursgate3/mods/4246)
+- [Elven Weaponry - Blades](https://www.nexusmods.com/baldursgate3/mods/4073)
+- [VFX Library by Shivero](https://www.nexusmods.com/baldursgate3/mods/3888)
+- [TC Dyes](https://www.nexusmods.com/baldursgate3/mods/3925)
+- [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617)
+- [Nightmare Nurse Head](https://www.nexusmods.com/baldursgate3/mods/6230)

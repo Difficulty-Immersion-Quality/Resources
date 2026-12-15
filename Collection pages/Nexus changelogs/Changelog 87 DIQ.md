@@ -18,12 +18,12 @@
 - [Modular Pants and Skirts](https://www.nexusmods.com/baldursgate3/mods/8587) `No vendors`
 - [Less Wrinkled Expression and Forehead for Face](https://www.nexusmods.com/baldursgate3/mods/1058)
 - [Karlach's Glowing Horns](https://www.nexusmods.com/baldursgate3/mods/8636)
-- Piercing Improvement - Physics
-- Veils of Faerun
-- Kylin's Horns
-- Glizty Horns
-- Blossom's Unique Presets
-- Witcher 3 Inspired Heads
+- [Piercing Improvement - Physics](https://www.nexusmods.com/baldursgate3/mods/6705)
+- [Veils of Faerun](https://www.nexusmods.com/baldursgate3/mods/8629)
+- [Kylin's Horns](https://www.nexusmods.com/baldursgate3/mods/8681)
+- [Glizty Horns](https://www.nexusmods.com/baldursgate3/mods/8642)
+- [Blossom's Unique Presets](https://www.nexusmods.com/baldursgate3/mods/8560)
+- [Witcher 3 Inspired Heads](https://www.nexusmods.com/baldursgate3/mods/8578)
 
 ***
 
@@ -58,40 +58,40 @@
 
 ### Other mods:🔍
 
-- Baldur's Gate 3 Community Library
-- Volition Cabinet
-- Better Dyeing (with all dye mods support)
-- Shivero's Icon Library
-- VFX Library by Shivero (Part 1)
-- Scantily Camp Outfit + _SCO Addon_.
-- Shirts Dresses Corsets
-- Raphael's Outfit as Camp Clothing
-- Druid Wildshape Items - Weapons Armor and more gear
-- Elven Weaponry - Academy Robes
-- Elven Weaponry - Longbows + _Remove Keen Eye_.
-- Elven Weaponry - Katana + _Friendly_.
-- Elven Weaponry - Blades
-- Fancy noble gear
-- Secret Scrolls for 5e Spells
-- JWL Deck of Many Things
-- Patches for CC Mods _Races_ & _VFX_.
-- Unique Tav Custom Appearance _PAK_.
-- P4 Custom Eye Colours
-- Demon Eyes - Eye Color Collection
-- Neon's Assorted Hairs
-- Jerinski's Alt Hairs
-- New CC Head Presets Vol. 2
-- Lydia's Heads (Face Presets)
-- Blossom's Presets
-- lt M Half-elf Head 2 - for other races
-- Baldurian Beauty
+- [Baldur's Gate 3 Community Library](https://www.nexusmods.com/baldursgate3/mods/1333)
+- [Volition Cabinet](https://www.nexusmods.com/baldursgate3/mods/7676)
+- [Better Dyeing (with all dye mods support)](https://www.nexusmods.com/baldursgate3/mods/5673)
+- [Shivero's Icon Library](https://www.nexusmods.com/baldursgate3/mods/4745)
+- [VFX Library by Shivero (Part 1)](https://www.nexusmods.com/baldursgate3/mods/3888)
+- [Scantily Camp Outfit + `SCO Addon`.](https://www.nexusmods.com/baldursgate3/mods/2617)
+- [Shirts Dresses Corsets](https://www.nexusmods.com/baldursgate3/mods/5981)
+- [Raphael's Outfit as Camp Clothing](https://www.nexusmods.com/baldursgate3/mods/5326)
+- [Druid Wildshape Items - Weapons Armor and more gear](https://www.nexusmods.com/baldursgate3/mods/4535)
+- [Elven Weaponry - Academy Robes](https://www.nexusmods.com/baldursgate3/mods/8137)
+- [Elven Weaponry - Longbows](https://www.nexusmods.com/baldursgate3/mods/4246) + `Remove Keen Eye`.
+- [Elven Weaponry - Katana](https://www.nexusmods.com/baldursgate3/mods/4145) + `Friendly`.
+- [Elven Weaponry - Blades](https://www.nexusmods.com/baldursgate3/mods/4073)
+- [Fancy noble gear](https://www.nexusmods.com/baldursgate3/mods/5397)
+- [Secret Scrolls for 5e Spells](https://www.nexusmods.com/baldursgate3/mods/2145)
+- [JWL Deck of Many Things](https://www.nexusmods.com/baldursgate3/mods/7820)
+- [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) `Races` & `VFX`.
+- [Unique Tav Custom Appearance](https://www.nexusmods.com/baldursgate3/mods/2754) `PAK`.
+- [P4 Custom Eye Colours](https://www.nexusmods.com/baldursgate3/mods/423)
+- [Demon Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/4974)
+- [Neon's Assorted Hairs](https://www.nexusmods.com/baldursgate3/mods/4507)
+- [Jerinski's Alt Hairs](https://www.nexusmods.com/baldursgate3/mods/4163)
+- [New CC Head Presets Vol. 2](https://www.nexusmods.com/baldursgate3/mods/7370)
+- [Lydia's Heads (Face Presets)](https://www.nexusmods.com/baldursgate3/mods/5706)
+- [Blossom's Presets](https://www.nexusmods.com/baldursgate3/mods/8317)
+- [lt M Half-elf Head 2 - for other races](https://www.nexusmods.com/baldursgate3/mods/1384)
+- [Baldurian Beauty](https://www.nexusmods.com/baldursgate3/mods/7812)
 
 ### Updated optional mods: 🔧
 
 - [Sit This One Out 2](https://www.nexusmods.com/baldursgate3/mods/6183)
 - [Illithid Powers Overhaul 2](https://www.nexusmods.com/baldursgate3/mods/5105)
 - [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224) `Main`\
-  & _Audio_. Now just 2 files and 5GB.
+  & `Audio`. Now just 2 files and 5GB.
 
 ***
 

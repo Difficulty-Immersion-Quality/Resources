@@ -47,7 +47,7 @@ I was going to add [Mystic Class](https://www.nexusmods.com/baldursgate3/mods/27
 - [Plus UI](https://www.nexusmods.com/baldursgate3/mods/4273) \
   Overhauls the UI for respec/level up/character creation. Optional until any and all potential issues are resolved.
 - [More Penises](https://www.nexusmods.com/baldursgate3/mods/3560) `Smoother Penises`\
-  & _"More Penises"_. Both hilarious, and legitimately great customisation variety lmao.
+  & `More Penises`. Both hilarious, and legitimately great customisation variety lmao.
 - [Bags of Sorting - Bean's Preset with auto-sort function](https://www.nexusmods.com/baldursgate3/mods/2797) \
   Way more auto-sorting containers than Bags Bags Bags. Optional for now, will probably become the main bag mod in the future.
 

@@ -41,7 +41,7 @@
 - [Additional Grove Raid Dialogue Options](https://www.nexusmods.com/baldursgate3/mods/8517)&#x20;
 - [Be Nice to Skoona (Elfsong Half-Orc) Dialogue Edit](https://www.nexusmods.com/baldursgate3/mods/8764) `Be nice to Skoona (Elfsong Half-Orc) Dialogue Edit`
 - [Minsc Dialogue Flow Fix](https://www.nexusmods.com/baldursgate3/mods/9061) \
-  These are all included in [Immersive Dialogues](https://www.nexusmods.com/baldursgate3/mods/26706)  now.
+  These are all included in [Immersive Dialogues](https://www.nexusmods.com/baldursgate3/mods/26706) now.
 
 ### Visuals:📸
 

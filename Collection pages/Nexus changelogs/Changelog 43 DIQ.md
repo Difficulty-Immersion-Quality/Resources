@@ -29,7 +29,7 @@ Basically all of you will have [Bags Bags Bags](https://www.nexusmods.com/baldur
   Archived on Nexus.
 - [Blonded Elf Male Head Mod 01 - Non-Replacer -](https://www.nexusmods.com/baldursgate3/mods/2798)
 - [Monk 5e Adjustments](https://www.nexusmods.com/baldursgate3/mods/1411) \
-  Main file, _"Alt Monk 5E Adj Patch"_ & _"Monk 5e Adj - Mercy Patch"._
+  Main file, `Alt Monk 5E Adj Patch` & `Monk 5e Adj - Mercy Patch`.
 - [Monk Subclass - Way of Mercy](https://www.nexusmods.com/baldursgate3/mods/1749)
 
 **Note:** As a precaution I advise respeccing your character(s) to another non-caster class (Barbarian/Rogue/Fighter) whenever your class/subclass/spell list gets an update; then redoing your build after updating. Alternatively, you can just update, and if you have issues try respeccing and/or reverting to previous mod version/revision. (This is a case by case basis, read the individual mod changelog/instructions, follow the precaution, or wing it?)

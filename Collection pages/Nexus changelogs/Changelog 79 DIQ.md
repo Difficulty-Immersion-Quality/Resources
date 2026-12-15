@@ -30,7 +30,7 @@
 - [Extra Heads](https://www.nexusmods.com/baldursgate3/mods/7273)
 - [CBR Strong Heads](https://www.nexusmods.com/baldursgate3/mods/6610)
 - [Improved Dragonborn Breath Weapon](https://www.nexusmods.com/baldursgate3/mods/993) \
-  with _Addon- Elemental Surface Effects_. Just like Fizban's Treasury of Dragons except it won't brick your save when removed.
+  + `Addon- Elemental Surface Effects`. Just like Fizban's Treasury of Dragons except it won't brick your save when removed.
 - [Oath of Redemption Paladin Subclass](https://www.nexusmods.com/baldursgate3/mods/7635) \
   A class that can actually tank?!
 - [No Temporary HP Effects](https://www.nexusmods.com/baldursgate3/mods/7257)
@@ -46,7 +46,7 @@
 - None of these should require respecs this time around.
 - [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)
 - [5e Horizon Walker - Ranger Subclasss](https://www.nexusmods.com/baldursgate3/mods/5442) \
-  with _DrKGF_.
+  + `DrKGF`.
 - [Graviturgy Magic Wizard Subclass (Full Release Ready)](https://www.nexusmods.com/baldursgate3/mods/484)
 
 ### Other mods:🔍

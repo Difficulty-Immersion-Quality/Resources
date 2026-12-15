@@ -31,7 +31,7 @@
 
 # Moved 📨
 
-### Moved to DIQ Extras: 👔
+### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
 
 - View the moved mods on the [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) changelog.
 

@@ -13,7 +13,7 @@
 
 - Lots of bug fixes. Very good stuff yes.
 - Very save safe update.
-- Highly recommend ensuring you're updated to Vortex 2.11 (stable branch).
+- Highly recommend ensuring you're updated to [Vortex](https://www.nexusmods.com/vortex) [2.11](https://github.com/Nexus-Mods/Vortex/releases/tag/v2.11.0) (stable branch).
 
 ***
 

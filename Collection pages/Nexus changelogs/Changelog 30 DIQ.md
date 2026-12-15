@@ -6,7 +6,7 @@
 
 Get the new BG3 MM load order for Dragonborn breath weapons to be functional, "Fizbans Treasury of Dragons - Dragonborn" had a conflict. Has to be loaded after "Stronger Bosses".\
 \
-[Tactician Plus](https://www.nexusmods.com/baldursgate3/mods/661) reverted to 1.4 from 1.4.1 due to incompatibility with [Difficulty Plus](https://www.nexusmods.com/baldursgate3/mods/2515) _"Damage Plus - E."_\
+[Tactician Plus](https://www.nexusmods.com/baldursgate3/mods/661) reverted to 1.4 from 1.4.1 due to incompatibility with [Difficulty Plus](https://www.nexusmods.com/baldursgate3/mods/2515) `Damage Plus - E`.\
 Difficulty Plus author aware of the conflict.\
 \
 **ESSENTIAL**: When updating (or in this case downgrading) "Stronger Bosses and Enemies" and/or "Tactician Plus", you must change the difficulty down from Tactician. Then put it back up to Tactician for all changes to take effect.

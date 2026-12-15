@@ -36,7 +36,7 @@
 ### Class, spell and feat mods:✨
 
 - [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763) \
-  with _"Your Favourite Knife - Sebille's Needle Version"_.
+  + `Your Favourite Knife - Sebille's Needle Version`.
 - [Artificer class](https://www.nexusmods.com/baldursgate3/mods/1779)
 - [5e Horizon Walker](https://www.nexusmods.com/baldursgate3/mods/5442)
 - [Echo Knight Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/3939)
@@ -84,4 +84,4 @@
 - [Critical Miss Has Consequences FIXED](https://www.nexusmods.com/baldursgate3/mods/6050) \
   Empty passive fixed.
 - [Difficulty Plus](https://www.nexusmods.com/baldursgate3/mods/2515) `Damage Plus - F`\
-  swapped out for _"C1"_. 1dlevel dmg vs 2 dmg per 4 levels, capped at 8.
+  swapped out for `C1`. 1dlevel dmg vs 2 dmg per 4 levels, capped at 8.

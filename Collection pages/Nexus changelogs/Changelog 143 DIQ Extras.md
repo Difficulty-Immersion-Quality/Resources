@@ -12,7 +12,7 @@
   Not as cool as [Fire and Smoke Dice](https://www.nexusmods.com/baldursgate3/mods/17402) IMO.
 - [Scantily Mizora - Outfit Replacer (NPC VO Compatible)](https://www.nexusmods.com/baldursgate3/mods/13782) `Scantily Mizora E`; `Scantily Mizora Wings Addon - NPC VO`
 - [Scantily Alfira - Outfit Replacer](https://www.nexusmods.com/baldursgate3/mods/14322) `Scantily Alfira B`\
-  Not really fitting with the scope of DIQ Extras or the theme of DIQ, even as optionals I just wanted to remove them.
+  Not really fitting with the scope of [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) or the theme of DIQ, even as optionals I just wanted to remove them.
 - [Nia' Heads - DELETED](https://www.nexusmods.com/baldursgate3/mods/17445) \
   Deprecated, replaced by [Nia' Heads Pack 1](https://www.nexusmods.com/baldursgate3/mods/20570).
 - [Nia' Heads 2 - DELETED](https://www.nexusmods.com/baldursgate3/mods/17944) \

@@ -60,43 +60,43 @@
 
 ### Other mods:🔍
 
-- Better Target Info
-- Better Inventory UI
+- [Better Target Info](https://www.nexusmods.com/baldursgate3/mods/3269)
+- [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597)
 - [Universal Max Stack](https://www.nexusmods.com/baldursgate3/mods/4359)
-- Better Various Widgets
+- [Better Various Widgets](https://www.nexusmods.com/baldursgate3/mods/5291)
 - [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) \
   AI.
 - [Tara - Gale's Beloved Tressym](https://www.nexusmods.com/baldursgate3/mods/5742)
 - [Automatically Hide Summons](https://www.nexusmods.com/baldursgate3/mods/5788)
 - [Vivid Landscapes - HD Ground](https://www.nexusmods.com/baldursgate3/mods/6473)
-- Better Cursor Text Panel
-- Better Context Menu
-- Dynamic Sidebar
-- Better Topbar
+- [Better Cursor Text Panel](https://www.nexusmods.com/baldursgate3/mods/4137)
+- [Better Context Menu](https://www.nexusmods.com/baldursgate3/mods/3617)
+- [Dynamic Sidebar](https://www.nexusmods.com/baldursgate3/mods/2668)
+- [Better Topbar](https://www.nexusmods.com/baldursgate3/mods/2790)
 - [Wifi potions v2 tm](https://www.nexusmods.com/baldursgate3/mods/5080)
 - [More Reactive Companions](https://www.nexusmods.com/baldursgate3/mods/5447)
 - [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552)
-- Slightly Better Dyeing
+- [Slightly Better Dyeing](https://www.nexusmods.com/baldursgate3/mods/5673)
 - [Hearts' Heads](https://www.nexusmods.com/baldursgate3/mods/5989)
 - [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617)
-- Better Tooltips
+- [Better Tooltips](https://www.nexusmods.com/baldursgate3/mods/6324)
 - [Lodestones](https://www.nexusmods.com/baldursgate3/mods/6244)
 - [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/6635)
-- Better Character and Party Panels
-- Better Maps All-In-One
+- [Better Character and Party Panels](https://www.nexusmods.com/baldursgate3/mods/1580)
+- [Better Maps All-In-One](https://www.nexusmods.com/baldursgate3/mods/2256)
 - [New Character Creation Presets WIP](https://www.nexusmods.com/baldursgate3/mods/205)
 - [ImprovedUI](https://www.nexusmods.com/baldursgate3/mods/366) + Assets & Dialogue.
 - [Appearance Edit Enhanced](https://www.nexusmods.com/baldursgate3/mods/899)
 - [No Press Any Key Menu](https://www.nexusmods.com/baldursgate3/mods/745)
 - [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781)
 - [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945)
-- Better Containers
+- [Better Containers](https://www.nexusmods.com/baldursgate3/mods/1416)
 - [Alternate Horns for Tieflings](https://www.nexusmods.com/baldursgate3/mods/1226) \
   Pack 1.
 - [Vessnelle's Hair Collection](https://www.nexusmods.com/baldursgate3/mods/1420) \
   Pack 2.
-- Slightly Better Split Item Menu
-- Better Hotbar 2
+- [Slightly Better Split Item Menu](https://www.nexusmods.com/baldursgate3/mods/1722)
+- [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417)
 - [Auto Loot Seller V3](https://www.nexusmods.com/baldursgate3/mods/2435)
 - [Mark books as read](https://www.nexusmods.com/baldursgate3/mods/3682)
 - [Jerinski's Heads for the Short Lads](https://www.nexusmods.com/baldursgate3/mods/3695)

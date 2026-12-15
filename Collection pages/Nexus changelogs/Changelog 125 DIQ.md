@@ -17,11 +17,11 @@
 
 # Moved 📨
 
-### Moved to DIQ Expanded: 🧙🏻‍♂️
+### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
 
 - [Asgorath Chaos Sorcerer - Subclass](https://www.nexusmods.com/baldursgate3/mods/5979)
 - [Elemental Spells - Chromatic Spells](https://www.nexusmods.com/baldursgate3/mods/4751) \
-  Has items, use Mod Uninstaller if not using DIQ Expanded.
+  Has items, use Mod Uninstaller if not using [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z).
 - [Eldritch Blast Overhaul (Scarlet Warlock)](https://www.nexusmods.com/baldursgate3/mods/1462)
 
 ### Moved to optional mods: 💯
@@ -70,33 +70,33 @@
 - [Arcanist Feat](https://www.nexusmods.com/baldursgate3/mods/1087)
 - [Valkrana's Skeleton Emporium](https://www.nexusmods.com/baldursgate3/mods/5808)
 - [The Raven Queen Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/1895)
-- 5e Way of Mercy
-- 5e Way of the Long Death
-- 5e Way of the Astral Self
-- 5e Way of the Sun Soul
-- 5e Way of the Ascendant Dragon
-- 5e Way of the Kensei
-- 5e Way of the Drunken Master
+- [5e Way of Mercy](https://www.nexusmods.com/baldursgate3/mods/1749)
+- [5e Way of the Long Death](https://www.nexusmods.com/baldursgate3/mods/9715)
+- [5e Way of the Astral Self](https://www.nexusmods.com/baldursgate3/mods/10078)
+- [5e Way of the Sun Soul](https://www.nexusmods.com/baldursgate3/mods/10606)
+- [5e Way of the Ascendant Dragon](https://www.nexusmods.com/baldursgate3/mods/10909)
+- [5e Way of the Kensei](https://www.nexusmods.com/baldursgate3/mods/11748)
+- [5e Way of the Drunken Master](https://www.nexusmods.com/baldursgate3/mods/12752)
 
 ### Other mods:🔍
 
-- Remove Broken Objects
-- Mass Unsummon
-- Many More Monsters
-- Valkrana's Undead Encounters
-- Dialogue Voice Quality Restoration (DVQR) _Audio_.
+- [Remove Broken Objects](https://www.nexusmods.com/baldursgate3/mods/6627)
+- [Mass Unsummon](https://www.nexusmods.com/baldursgate3/mods/5870)
+- [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639)
+- [Valkrana's Undead Encounters](https://www.nexusmods.com/baldursgate3/mods/9024)
+- [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224) `Audio`.
 - NPC Visual Overhaul (WIP) - NPC VO All included files.
-- Fade's Equipment Distribution (FED) Swapped to SE.
-- Beast and Bow - Ranger Equipment
-- DIQ Patches - Treasure Tables and More +_Nerfs_.
-- Difficulty Immersion Quality Collection - Misc Files _Misc Patches_.
-- Goon's Passive Library for Combat Extender
-- Myky's Heads + _UTAV Patch_.
-- hijimare hairs
-- Really Shadowheart
-- Highlight Everything Revised Addons _Everything Else_.
-- Awakened Blood of Lathander
-- Universal Feat Every X Level(s) - MCM
-- Clean and Furnished Camp - Lower City (Slums) - Act III
-- Fully Edited Level -1- Elfsong camp
-- Vlad's Codex - Enhanced VFX Library
+- [Fade's Equipment Distribution (FED)](https://www.nexusmods.com/baldursgate3/mods/13824) Swapped to SE.
+- [Beast and Bow - Ranger Equipment](https://www.nexusmods.com/baldursgate3/mods/12016)
+- [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) + `Nerfs`.
+- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Misc Patches`.
+- [Goon's Passive Library for Combat Extender](https://www.nexusmods.com/baldursgate3/mods/12834)
+- [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274) + `UTAV Patch`.
+- [hijimare hairs](https://www.nexusmods.com/baldursgate3/mods/13881)
+- [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524)
+- [Highlight Everything Revised Addons](https://www.nexusmods.com/baldursgate3/mods/12078) `Everything Else`.
+- [Awakened Blood of Lathander](https://www.nexusmods.com/baldursgate3/mods/12628)
+- [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193)
+- [Clean and Furnished Camp - Lower City (Slums) - Act III](https://www.nexusmods.com/baldursgate3/mods/13137)
+- [Fully Edited Level -1- Elfsong camp](https://www.nexusmods.com/baldursgate3/mods/13786)
+- [Vlad's Codex - Enhanced VFX Library](https://www.nexusmods.com/baldursgate3/mods/13797)

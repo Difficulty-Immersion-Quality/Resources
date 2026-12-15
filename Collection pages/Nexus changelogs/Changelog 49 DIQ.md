@@ -6,7 +6,7 @@
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
-- Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj), view the archive changelog.
+- Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj), view the [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
 - Hotfix 15 has fixed the issue preventing us from loading saves with missing mods! Workarounds are no longer needed!
 - [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037) is currently under "Moderation Review", and is not present in the collection.
 - I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE PRIOR TO UPDATING! If you do not you may crash on loading in at worst, at best other issues may arise, or you simply won't have access to new features.

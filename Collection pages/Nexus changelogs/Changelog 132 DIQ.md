@@ -14,13 +14,13 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 - Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
 - Use Mod Uninstaller on the following prior to updating:\
   [Countdown to Ceremorphosis](https://www.nexusmods.com/baldursgate3/mods/14672) (Was optional)\
-  [Camp Pants](https://www.nexusmods.com/baldursgate3/mods/4437) (If not using DIQ Extras)
+  [Camp Pants](https://www.nexusmods.com/baldursgate3/mods/4437) (If not using [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg))
 
 ***
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Read archive changelog!
+- Read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)!
 
 ***
 
@@ -28,7 +28,7 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 
 - [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Ultimate NPC Stat Overhaul test drive pre-release`
 - [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) \
-  Added _Injuries - JWL Discordant Instruments Patch_.
+  Added `Injuries - JWL Discordant Instruments Patch`.
 - [Goon's Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126)
 - [Returning Weapon QOL](https://www.nexusmods.com/baldursgate3/mods/14877)
 - [Feats Overhaul](https://www.nexusmods.com/baldursgate3/mods/15044) `FeatsOverhaulPlus`
@@ -63,18 +63,18 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 
 ### Class, spell and feat mods:✨
 
-- AdvancedTabletopSpells
-- Valkrana's Spellbook
-- Veenab Homebrew and 5e Spells
-- Animate Dead Plus Plus
-- Valkrana's Skeleton Crew
-- Valkrana's Skeleton Emporium
-- Features from DnD 5E Spelljammer
-- The Ruffian - A Strength Rogue
-- The Genie Patron for Warlock + Added `GenieWarlock_ToggledWrath`.
-- The Fathomless Patron for Warlock
-- Shadow Magic - Sorcerer Subclass
-- Champion fighter PHB 2024
+- [AdvancedTabletopSpells](https://www.nexusmods.com/baldursgate3/mods/14429)
+- [Valkrana's Spellbook](https://www.nexusmods.com/baldursgate3/mods/1258)
+- [Veenab Homebrew and 5e Spells](https://www.nexusmods.com/baldursgate3/mods/14824)
+- [Animate Dead Plus Plus](https://www.nexusmods.com/baldursgate3/mods/642)
+- [Valkrana's Skeleton Crew](https://www.nexusmods.com/baldursgate3/mods/4496)
+- [Valkrana's Skeleton Emporium](https://www.nexusmods.com/baldursgate3/mods/5808)
+- [Features from DnD 5E Spelljammer](https://www.nexusmods.com/baldursgate3/mods/13195)
+- [The Ruffian - A Strength Rogue](https://www.nexusmods.com/baldursgate3/mods/13512)
+- [The Genie Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/2895) + Added `GenieWarlock_ToggledWrath`.
+- [The Fathomless Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/2724)
+- [Shadow Magic - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/9420)
+- [Champion fighter PHB 2024](https://www.nexusmods.com/baldursgate3/mods/14957)
 
 ### Other mods:🔍
 

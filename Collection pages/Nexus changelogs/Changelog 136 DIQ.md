@@ -8,13 +8,13 @@
 - Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
 - No it's not save safe, new games only, preferably proper clean installs too.
 - Don't forget to update your [BG3MM](https://github.com/LaughingLeader/BG3ModManager) to the latest version, at present that's [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.9).
-- DIQ Archive changelog has not been put up yet.
+- [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) changelog has not been put up yet.
 
 ***
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Read archive changelog!
+- Read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)!
 
 ***
 
@@ -106,7 +106,7 @@
 
 - [Better Character and Party Panels](https://www.nexusmods.com/baldursgate3/mods/1580) `16x10 4 chars 5x9 inventory`; `UW 6 chars 6x9 inventory`
 - [Shadows of the Gate](https://www.nexusmods.com/baldursgate3/mods/17611) `Shadowcasting`; `Shadowed Torches`; `Vegetation Shadows`\
-  **Note:** _Vegetation Shadows_ may cause flickering issues.
+  **Note:** `Vegetation Shadows` may cause flickering issues.
 - [Jules' Tattoos 1](https://www.nexusmods.com/baldursgate3/mods/17555) `KAVT - Additional Tattoo Slots`
 - [Myky's Makeup and Tattoos](https://www.nexusmods.com/baldursgate3/mods/11280) `KAVT`
 
@@ -146,10 +146,10 @@
 - [The Ruffian - A Strength Rogue](https://www.nexusmods.com/baldursgate3/mods/13512)
 - [Aberrant Mind Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/3901)
 - [Giant Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/9960) \
-  swapped to _Raw levels version_.
+  swapped to `Raw levels version`.
 - [Lunar Sorcery Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/8218)
 - [Stone Sorcery - Subclass for Sorcerer](https://www.nexusmods.com/baldursgate3/mods/8299) \
-  swapped to _Raw levels version_.
+  swapped to `Raw levels version`.
 - [The Raven Queen Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/1895)
 - [Graviturgy Magic Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/484)
 - [Feats Overhaul](https://www.nexusmods.com/baldursgate3/mods/15044)
@@ -185,7 +185,7 @@
 - [Better Context Menu](https://www.nexusmods.com/baldursgate3/mods/3617)
 - [Damage Preview 2](https://www.nexusmods.com/baldursgate3/mods/4137)
 - [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597) `Better Inventory UI`\
-  + _Addon for Better Inventory UI (unofficial)_ & _Lodestones Icons Addon_.
+  + `Addon for Better Inventory UI (unofficial)` & `Lodestones Icons Addon`.
 - [Companions Panel and Camp Chest Everywhere](https://www.nexusmods.com/baldursgate3/mods/4968)
 - [Better Various Widgets](https://www.nexusmods.com/baldursgate3/mods/5291)
 - [Better Dyeing](https://www.nexusmods.com/baldursgate3/mods/5673)
@@ -199,7 +199,7 @@
 - [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224) `2. DVQR - Audio`
 - [DVQR - Really Shadowheart Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/15822)
 - [XS Sporty Sexy Map for UTAV - KAVT](https://www.nexusmods.com/baldursgate3/mods/8413) \
-  swapped out _UTAV_ for _KAVT_.
+  swapped out `UTAV` for `KAVT`.
 - [P4 Bangs Bangs Everywhere (a Fringes and Extra Hair mod)](https://www.nexusmods.com/baldursgate3/mods/4681) `Patch 8 - P4 Bangs Bangs Everywhere`
 - [Lara Croft Hairstyle ( Ponytail )](https://www.nexusmods.com/baldursgate3/mods/2630)
 - [Epilogue bug fixes](https://www.nexusmods.com/baldursgate3/mods/14626)

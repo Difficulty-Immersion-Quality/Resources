@@ -6,7 +6,7 @@
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
-- Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog), view the archive changelog.
+- Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog), view the [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
 - Loot highlighting is now a toggle.
 - Dodge may not be on your hotbar when you load in, check your spellbook.
 - Remove [Extra Attack Compatibility (EAC)](https://www.nexusmods.com/baldursgate3/mods/1981) if you are having issues with extra attacks triggering. I'll be uploading a fixed version for next revision.

@@ -27,7 +27,7 @@
 - [Aura of Murder Rebalanced (Bhaalist Armour and Bhaalist Cultists)](https://www.nexusmods.com/baldursgate3/mods/14890)
 - [Impactful Backgrounds](https://www.nexusmods.com/baldursgate3/mods/8941)
 - [JWL Histories and Occupations for Patch 7](https://www.nexusmods.com/baldursgate3/mods/14867) `Plus`\
-  + _No ASI Patch_.
+  + `No ASI Patch`.
 - [Veenab Homebrew and 5e Spells](https://www.nexusmods.com/baldursgate3/mods/14824) \
   All files.
 - [Champion fighter PHB 2024](https://www.nexusmods.com/baldursgate3/mods/14957)
@@ -35,7 +35,7 @@
 - [College of Command - A Bard Subclass](https://www.nexusmods.com/baldursgate3/mods/13830)
 - [5e Primeval Guardian - Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/14686)
 - [The Fathomless Patron for Warlocks](https://www.nexusmods.com/baldursgate3/mods/2724) `Plunge`\
-  + _AquaticVFX_.
+  + `AquaticVFX`.
 - [Dragonborn and Breath Weapon Enhanced - inspired by Fizban's Treasury of Dragons](https://www.nexusmods.com/baldursgate3/mods/12169)
 - [Mordenkainen's Tome of Tieflings](https://www.nexusmods.com/baldursgate3/mods/14885)
 - [Actual Fire Surface Damage Boost](https://www.nexusmods.com/baldursgate3/mods/14830)

@@ -58,7 +58,7 @@
 - [Incubate Death - Necromancy Spell](https://www.nexusmods.com/baldursgate3/mods/5716)
 - [Troubadour](https://www.nexusmods.com/baldursgate3/mods/472)
 - [Expansion](https://www.nexusmods.com/baldursgate3/mods/279) \
-  Swapped to _Bladesinger Only_.
+  Swapped to `Bladesinger Only`.
 - [The First Vampire Warlock Subclass](https://www.nexusmods.com/baldursgate3/mods/9487)
 - [Fathomless Patron For Warlocks](https://www.nexusmods.com/baldursgate3/mods/2724)
 - [Shadow Sorcery](https://www.nexusmods.com/baldursgate3/mods/9420)
@@ -80,13 +80,13 @@
 - [Elven Weaponry - Sword Dancer](https://www.nexusmods.com/baldursgate3/mods/9243)
 - [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) `VFX`
 - [Astralities' Glow Eyes](https://www.nexusmods.com/baldursgate3/mods/4964) + UTAV patch.
-- Gale Edits - Piercings and Beard
-- Jerinski's Alt Hairs
-- Tasha's Cauldron of Hairstyles
-- Tasha's Cauldron of Faces
-- Even More Heads by Koralina
-- Hearts' Heads
-- Customized Subclass Icons
+- [Gale Edits - Piercings and Beard](https://www.nexusmods.com/baldursgate3/mods/9372)
+- [Jerinski's Alt Hairs](https://www.nexusmods.com/baldursgate3/mods/4163)
+- [Tasha's Cauldron of Hairstyles](https://www.nexusmods.com/baldursgate3/mods/5549)
+- [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/6635)
+- [Even More Heads by Koralina](https://www.nexusmods.com/baldursgate3/mods/9826)
+- [Hearts' Heads](https://www.nexusmods.com/baldursgate3/mods/5989)
+- [Customized Subclass Icons](https://www.nexusmods.com/baldursgate3/mods/8807)
 
 ### Updated optional mods: 🔧
 

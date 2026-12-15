@@ -27,7 +27,7 @@
 
 # Moved 📨
 
-### Moved to DIQ Extras: 👔
+### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
 
 - [Ellian's trinkets (camp version)](https://www.nexusmods.com/baldursgate3/mods/1209)
 - [Box of necklaces](https://www.nexusmods.com/baldursgate3/mods/7748)

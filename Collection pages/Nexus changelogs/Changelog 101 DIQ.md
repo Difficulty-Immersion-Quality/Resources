@@ -58,45 +58,45 @@
 
 ### Class, spell and feat mods:✨
 
-- 5e Spells
-- Valkrana's Spellbook
-- Automated Summons
-- Animate Dead Plus Plus
-- Valkrana's Skeleton Crew
-- Blackguard
-- Raven Queen Warlock
-- Death Soul - Sorcerer + _Your Favourite Knife_.
-- 5e Path of the Beast - Barbarian
-- 5e Path of the Battlerager - Barbarian
-- 5e Path of the Zealot - Barbarian
-- 5e Path of the Giant - Barbarian
+- [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)
+- [Valkrana's Spellbook](https://www.nexusmods.com/baldursgate3/mods/1258)
+- [Automated Summons](https://www.nexusmods.com/baldursgate3/mods/10922)
+- [Animate Dead Plus Plus](https://www.nexusmods.com/baldursgate3/mods/642)
+- [Valkrana's Skeleton Crew](https://www.nexusmods.com/baldursgate3/mods/4496)
+- [Blackguard](https://www.nexusmods.com/baldursgate3/mods/6612)
+- [Raven Queen Warlock](https://www.nexusmods.com/baldursgate3/mods/1895)
+- [Death Soul - Sorcerer](https://www.nexusmods.com/baldursgate3/mods/5763) + `Your Favourite Knife`.
+- [5e Path of the Beast - Barbarian](https://www.nexusmods.com/baldursgate3/mods/6404)
+- [5e Path of the Battlerager - Barbarian](https://www.nexusmods.com/baldursgate3/mods/5085)
+- [5e Path of the Zealot - Barbarian](https://www.nexusmods.com/baldursgate3/mods/5587)
+- [5e Path of the Giant - Barbarian](https://www.nexusmods.com/baldursgate3/mods/8037)
 
 ### Other mods:🔍
 
-- DIQ Patches
-- Hardcore Help
-- Undead Encounters
-- Multiclass Preferred Casting Ability Fix
-- Scroll Casting Revised
-- Fix Stragglers
-- Better Dyeing
-- Community Library
-- AahzLib
-- Volition Cabinet
-- Mark books
-- Secret Scrolls for 5e Spells
-- Vanilla Equipment Overhaul
-- Helm's Armory
-- Dwarven Weaponry - Steam Carbine/Battleaxes
-- Shadowheart Concept Outfit
-- Elven Weaponry - Academy Robes
-- Glow Eyes
-- CBR Strong Heads
-- Yogurt Heads
-- Bububull's hair pack 01/02
+- [DIQ Patches](https://www.nexusmods.com/baldursgate3/mods/9095)
+- [Hardcore Help](https://www.nexusmods.com/baldursgate3/mods/10340)
+- [Undead Encounters](https://www.nexusmods.com/baldursgate3/mods/9024)
+- [Multiclass Preferred Casting Ability Fix](https://www.nexusmods.com/baldursgate3/mods/10209)
+- [Scroll Casting Revised](https://www.nexusmods.com/baldursgate3/mods/10027)
+- [Fix Stragglers](https://www.nexusmods.com/baldursgate3/mods/10795)
+- [Better Dyeing](https://www.nexusmods.com/baldursgate3/mods/5673)
+- [Community Library](https://www.nexusmods.com/baldursgate3/mods/1333)
+- [AahzLib](https://www.nexusmods.com/baldursgate3/mods/9832)
+- [Volition Cabinet](https://www.nexusmods.com/baldursgate3/mods/7676)
+- [Mark books](https://www.nexusmods.com/baldursgate3/mods/3682)
+- [Secret Scrolls for 5e Spells](https://www.nexusmods.com/baldursgate3/mods/2145)
+- [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312)
+- [Helm's Armory](https://www.nexusmods.com/baldursgate3/mods/6345)
+- [Dwarven Weaponry - Steam Carbine/Battleaxes](https://www.nexusmods.com/baldursgate3/mods/10614)
+- [Shadowheart Concept Outfit](https://www.nexusmods.com/baldursgate3/mods/6578)
+- [Elven Weaponry - Academy Robes](https://www.nexusmods.com/baldursgate3/mods/8137)
+- [Glow Eyes](https://www.nexusmods.com/baldursgate3/mods/4964)
+- [CBR Strong Heads](https://www.nexusmods.com/baldursgate3/mods/6610)
+- [Yogurt Heads](https://www.nexusmods.com/baldursgate3/mods/4213)
+- [Bububull's hair pack 01](https://www.nexusmods.com/baldursgate3/mods/9098)/[02](https://www.nexusmods.com/baldursgate3/mods/10835)
 
 ### Updated optional mods: 🔧
 
 - [Encounters Overhaul - Additional Enemies and Encounters](https://www.nexusmods.com/baldursgate3/mods/7740)
-- EasyCheat with in-game UI (MCM)(SE)
-- Configurable movement speed - MCM compatible
+- [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827)
+- [Configurable movement speed - MCM compatible](https://www.nexusmods.com/baldursgate3/mods/2861)

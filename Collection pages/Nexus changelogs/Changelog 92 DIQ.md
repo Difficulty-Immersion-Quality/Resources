@@ -6,7 +6,7 @@
 
 **❗ WARNING: PLEASE read the entire changelog. ❗**
 
-- If you have an existing playthrough, you will likely need to download the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj). You only need to download the 5 Required files. Don't download Optional ("_Recommended_") files. They are still present in the load order.
+- If you have an existing playthrough, you will likely need to download the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj). You only need to download the 5 Required files. Don't download Optional (`Recommended`) files. They are still present in the load order.
 - [Path of the Giant - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/1806) has also been removed, respec out of this custom subclass prior to updating.
 - **Note:** AMD GPUs, Vulkan and overlay software may interact negatively with mods introducing custom GUI overlays.
 
@@ -14,7 +14,7 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Please read the archive changelog.
+- Please read the [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
 
 ***
 
@@ -57,7 +57,7 @@
 - [DIQ Patches - Clothing Treasure Tables](https://www.nexusmods.com/baldursgate3/mods/9095)
 - [DIQ Patches - Dye Treasure Tables](https://www.nexusmods.com/baldursgate3/mods/8935)
 - [Magic Mirror Menu (MMM)](https://www.nexusmods.com/baldursgate3/mods/7258) \
-  Formerly _Body Tattoo Switcher_.
+  Formerly *Body Tattoo Switcher*.
 - [Preemptively Label Containers](https://www.nexusmods.com/baldursgate3/mods/6313)
 - [Auto Lockpicking](https://www.nexusmods.com/baldursgate3/mods/6188)
 - [Auto Send Food To Camp](https://www.nexusmods.com/baldursgate3/mods/6086)
@@ -69,7 +69,7 @@
 - [Elven Weaponry - Phoenix and Valkyrie](https://www.nexusmods.com/baldursgate3/mods/6923)
 - [Elven Weaponry - Blades](https://www.nexusmods.com/baldursgate3/mods/4073)
 - [Elven Weaponry - Longbows and Quivers](https://www.nexusmods.com/baldursgate3/mods/4246) \
-  Formerly just _Longbows_.
+  Formerly just *Longbows*.
 - [Piercing Improvement - Physics](https://www.nexusmods.com/baldursgate3/mods/6705)
 - [LVNDR's makeup and tattoo colours](https://www.nexusmods.com/baldursgate3/mods/5292)
 - [Ghouls Customization Compendium](https://www.nexusmods.com/baldursgate3/mods/2409) + `Unique Tav Patch`

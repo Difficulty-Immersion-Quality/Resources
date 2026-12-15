@@ -66,7 +66,7 @@
 - [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/3432)
 - [Short Flowery Hair](https://www.nexusmods.com/baldursgate3/mods/5926)
 - [Gothyanki Gear](https://www.nexusmods.com/baldursgate3/mods/5485) \
-  w/ _unarmoured patch_.
+  w/ `unarmoured patch`.
 - [Focus Core](https://www.nexusmods.com/baldursgate3/mods/5972)
 - [Dagur and Guts - T2 and T4 Human Half-Elf Elf and Drow Head](https://www.nexusmods.com/baldursgate3/mods/6029)
 - [Jerinski's Alt Hairs](https://www.nexusmods.com/baldursgate3/mods/4163)

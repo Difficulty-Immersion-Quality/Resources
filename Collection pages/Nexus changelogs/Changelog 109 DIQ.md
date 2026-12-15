@@ -21,7 +21,7 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Many files, view the archive changelog.
+- Many files, view the [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
 
 ***
 
@@ -58,26 +58,26 @@
 - [The Undead subclass](https://www.nexusmods.com/baldursgate3/mods/3045)
 - [Pirate](https://www.nexusmods.com/baldursgate3/mods/3070)
 - [Echo Knight](https://www.nexusmods.com/baldursgate3/mods/3939)
-- Samurai
-- Banneret
-- Arcane Archer
-- Rune Knight
-- Psi Warrior
-- Path of the Battlerager
-- Path of the Zealot
-- Path of the Beast
-- Path of the Giant
-- Path of the Ancestral Guardian
-- Way of the Long Death
-- Way of the Astral Self
-- Way of the Sun Soul
-- Way of the Ascendant Dragon
-- Way of the Kensei
+- [Samurai](https://www.nexusmods.com/baldursgate3/mods/7236)
+- [Banneret](https://www.nexusmods.com/baldursgate3/mods/5210)
+- [Arcane Archer](https://www.nexusmods.com/baldursgate3/mods/4769)
+- [Rune Knight](https://www.nexusmods.com/baldursgate3/mods/6831)
+- [Psi Warrior](https://www.nexusmods.com/baldursgate3/mods/2859)
+- [Path of the Battlerager](https://www.nexusmods.com/baldursgate3/mods/5085)
+- [Path of the Zealot](https://www.nexusmods.com/baldursgate3/mods/5587)
+- [Path of the Beast](https://www.nexusmods.com/baldursgate3/mods/6404)
+- [Path of the Giant](https://www.nexusmods.com/baldursgate3/mods/8037)
+- [Path of the Ancestral Guardian](https://www.nexusmods.com/baldursgate3/mods/11267)
+- [Way of the Long Death](https://www.nexusmods.com/baldursgate3/mods/9715)
+- [Way of the Astral Self](https://www.nexusmods.com/baldursgate3/mods/10078)
+- [Way of the Sun Soul](https://www.nexusmods.com/baldursgate3/mods/10606)
+- [Way of the Ascendant Dragon](https://www.nexusmods.com/baldursgate3/mods/10909)
+- [Way of the Kensei](https://www.nexusmods.com/baldursgate3/mods/11748)
 
 **Why Revision 109?**
 
 - Had to downgrade [Expansion](https://www.nexusmods.com/baldursgate3/mods/279) it was being wack and not reading/writing configs.
-- Updated [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _Misc Patches_ because I forgot.
+- Updated [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Misc Patches` because I forgot.
 
 ### Updated optional mods: 🔧
 

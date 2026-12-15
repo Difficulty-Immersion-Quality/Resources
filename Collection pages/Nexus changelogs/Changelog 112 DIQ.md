@@ -55,57 +55,57 @@
 
 ### Class, spell and feat mods:✨
 
-- Expansion
-- Features from DnD 5E Planescape
-- Eldritch Blast Overhaul (Scarlet Warlock) (Patch 7 Ready)
-- Valkrana's Spellbook
-- Valkrana's Skeleton Emporium - Over 50 New Animate Dead Options
-- 5e Reckless Attack
-- Blackguard
+- [Expansion](https://www.nexusmods.com/baldursgate3/mods/279)
+- [Features from DnD 5E Planescape](https://www.nexusmods.com/baldursgate3/mods/12096)
+- [Eldritch Blast Overhaul (Scarlet Warlock) (Patch 7 Ready)](https://www.nexusmods.com/baldursgate3/mods/1462)
+- [Valkrana's Spellbook](https://www.nexusmods.com/baldursgate3/mods/1258)
+- [Valkrana's Skeleton Emporium - Over 50 New Animate Dead Options](https://www.nexusmods.com/baldursgate3/mods/5808)
+- [5e Reckless Attack](https://www.nexusmods.com/baldursgate3/mods/10924)
+- [Blackguard](https://www.nexusmods.com/baldursgate3/mods/6612)
 - [5e Way of the Kensei](https://www.nexusmods.com/baldursgate3/mods/11748) \
   RESPEC ALL MONKS!
-- 5e Rune Knight
-- 5e Banneret
-- 5e Path of the Beast
-- Celestial Warlock
-- Circle of Stars
-- Oath of Conquest
+- [5e Rune Knight](https://www.nexusmods.com/baldursgate3/mods/6831)
+- [5e Banneret](https://www.nexusmods.com/baldursgate3/mods/5210)
+- [5e Path of the Beast](https://www.nexusmods.com/baldursgate3/mods/6404)
+- [Celestial Warlock](https://www.nexusmods.com/baldursgate3/mods/1567)
+- [Circle of Stars](https://www.nexusmods.com/baldursgate3/mods/505)
+- [Oath of Conquest](https://www.nexusmods.com/baldursgate3/mods/477)
 - [Hexblade Warlock Subclass - Patch 7 Plus](https://www.nexusmods.com/baldursgate3/mods/12575) + `Hexblade Invocations - Unearthed Arcana`
 
 ### Other mods:🔍
 
-- DIQ Patches - _Dyes_, _Clothing_, _Nerfs_, _Misc_.
-- Hardcore Help
-- Bloodless Begone
-- Lathander's Armory
-- Randomized Equipment Loot v3
-- Ancient Armoury
-- Valkrana's Undead Encounters
-- Darker Underdark
-- Mod Configuration Menu (MCM)
-- Volition Cabinet
-- Auto Send Food To Camp
-- Advanced Character Sheet (ACS)
-- Better Tooltips
-- Better Inventory UI + _Lodestones Icons Addon_.
-- Mod Manager Fixes and Tweaks
-- Gothyanki Gear
-- Boring Dyes
-- Concept Art Styled Withers
-- NPC Visual Overhaul (WIP) - NPC VO + added _Apikusis_.
+- [DIQ Patches](https://www.nexusmods.com/baldursgate3/mods/9095) `Dyes`; `Clothing`; `Nerfs`; `Misc`.
+- [Hardcore Help](https://www.nexusmods.com/baldursgate3/mods/10340)
+- [Bloodless Begone](https://www.nexusmods.com/baldursgate3/mods/4520)
+- [Lathander's Armory](https://www.nexusmods.com/baldursgate3/mods/4711)
+- [Randomized Equipment Loot v3](https://www.nexusmods.com/baldursgate3/mods/6326)
+- [Ancient Armoury](https://www.nexusmods.com/baldursgate3/mods/7771)
+- [Valkrana's Undead Encounters](https://www.nexusmods.com/baldursgate3/mods/9024)
+- [Darker Underdark](https://www.nexusmods.com/baldursgate3/mods/12237)
+- [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162)
+- [Volition Cabinet](https://www.nexusmods.com/baldursgate3/mods/7676)
+- [Auto Send Food To Camp](https://www.nexusmods.com/baldursgate3/mods/6086)
+- [Advanced Character Sheet (ACS)](https://www.nexusmods.com/baldursgate3/mods/6458)
+- [Better Tooltips](https://www.nexusmods.com/baldursgate3/mods/6324)
+- [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597) + `Lodestones Icons Addon`.
+- [Mod Manager Fixes and Tweaks](https://www.nexusmods.com/baldursgate3/mods/11954)
+- [Gothyanki Gear](https://www.nexusmods.com/baldursgate3/mods/5485)
+- [Boring Dyes](https://www.nexusmods.com/baldursgate3/mods/3444)
+- [Concept Art Styled Withers](https://www.nexusmods.com/baldursgate3/mods/5437)
+- [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) + added `Apikusis`.
 - The following 2 mods are now 2 files.
 
-Jerinski's Masc Gith Heads + _Patch for Unique Tav or Kaz Virtual Tav_.
+Jerinski's Masc Gith Heads + `Patch for Unique Tav or Kaz Virtual Tav`.
 
-Jerinski's Heads for the Short Lads + _Patch for Unique Tav or Kaz Virtual Tav_.
+Jerinski's Heads for the Short Lads + `Patch for Unique Tav or Kaz Virtual Tav`.
 
-- Saer's Horns
-- Ghouls Custom Piercings
-- Ghouls Simple Braid and Ponytail Hairstyle
-- Jerinski's Alt Hairs
-- P4 Bangs Bangs Everywhere
-- P4 Patches `Patches_for_VFX_Heads`.
+- [Saer's Horns](https://www.nexusmods.com/baldursgate3/mods/1833)
+- [Ghouls Custom Piercings](https://www.nexusmods.com/baldursgate3/mods/5317)
+- [Ghouls Simple Braid and Ponytail Hairstyle](https://www.nexusmods.com/baldursgate3/mods/6679)
+- [Jerinski's Alt Hairs](https://www.nexusmods.com/baldursgate3/mods/4163)
+- [P4 Bangs Bangs Everywhere](https://www.nexusmods.com/baldursgate3/mods/4681)
+- [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patches_for_VFX_Heads`.
 
 ### Updated optional mods: 🔧
 
-- Sit This One Out 2
+- [Sit This One Out 2](https://www.nexusmods.com/baldursgate3/mods/6183)

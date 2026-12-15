@@ -13,13 +13,13 @@
 
 - [Monk - Way of the Kensei Subclass Standalone](https://www.nexusmods.com/baldursgate3/mods/3332) \
   Respec out of this class.
-- View the Archive changelog for more.
+- View the [Archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) for more.
 
 ***
 
 # Moved 📨
 
-### Moved to DIQ Extras: 👔
+### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
 
 - [Dissidia Heads - Male T2 and T4 Presets -](https://www.nexusmods.com/baldursgate3/mods/2188)
 - [New CC Head Presets Vol. 2](https://www.nexusmods.com/baldursgate3/mods/7370)
@@ -44,7 +44,7 @@
 - [Dye Support for Shields](https://www.nexusmods.com/baldursgate3/mods/11768)
 - [Alternative Shadowheart Tattoos](https://www.nexusmods.com/baldursgate3/mods/8115) `Asymmetrical with Chest Tattoo`
 - [Companions - Old Shaders](https://www.nexusmods.com/baldursgate3/mods/4774) + `Textures`\
-  Back from Archive.
+  Back from [Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj).
 - [Action Resource Passives](https://www.nexusmods.com/baldursgate3/mods/8913)
 
 ### Added to optional mods: 💯

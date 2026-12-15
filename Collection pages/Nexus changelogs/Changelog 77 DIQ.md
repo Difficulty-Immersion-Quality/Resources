@@ -74,8 +74,8 @@ Respec out of the following 3 classes prior to updating.
 ### Swapped out:
 
 - [Lodestones](https://www.nexusmods.com/baldursgate3/mods/6244) \
-  & [Focus Core](https://www.nexusmods.com/baldursgate3/mods/5972) swapped out for [FocusBG3 Repository - Miraculous Dyes and Lodestones](https://www.nexusmods.com/baldursgate3/mods/7417) _Lodestones_ & _FocusCore_.\
+  & [Focus Core](https://www.nexusmods.com/baldursgate3/mods/5972) swapped out for [FocusBG3 Repository - Miraculous Dyes and Lodestones](https://www.nexusmods.com/baldursgate3/mods/7417) `Lodestones` & `FocusCore`.\
   Same files, just from a different source. The author has quit BG3 modding, they are being hosted on a new page.
 - [ImprovedUI](https://www.nexusmods.com/baldursgate3/mods/366) `Dialogue`\
-  swapped out for [UI Dialogue Framework](https://www.nexusmods.com/baldursgate3/mods/7428) _ImprovedUI Dialogue Preset_.\
+  swapped out for [UI Dialogue Framework](https://www.nexusmods.com/baldursgate3/mods/7428) `ImprovedUI Dialogue Preset`.\
   Same file, but hosted on a new page.

@@ -9,7 +9,7 @@
 - Links updated for Mantis' custom head presets, they've also been made optional files as it's inevitable the download links will break.
 - Added custom head preset mods that I missed yesterday when Vortex was mucking me around.
 - **WARNING:** Please put all of these outfits into the summoned Tutorial Chest to delete them prior to updating from ***Revision 8*** or below. (If using the outfits for transmog please clear the transmog.)\
-  ![](https://i.postimg.cc/QCmt5Nbm/Screenshot-2024-04-29-141715.png)If you have already updated, or cannot load your save please revert [Blossom's Shunned and Forgotten Collection](https://www.nexusmods.com/baldursgate3/mods/8880) to version 1 in Vortex, and disable the *NSFW Variants* addon too.
+  ![](https://i.postimg.cc/QCmt5Nbm/Screenshot-2024-04-29-141715.png)If you have already updated, or cannot load your save please revert [Blossom's Shunned and Forgotten Collection](https://www.nexusmods.com/baldursgate3/mods/8880) to version 1 in Vortex, and disable the `NSFW Variants` addon too.
 
 ***
 

@@ -4,7 +4,7 @@
 
 ***
 
-Load order reorganised to make looking through character creation options easier. 
+Load order reorganised to make looking through character creation options easier.
 
 ***
 

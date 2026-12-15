@@ -30,64 +30,64 @@
 - [Grove and Growl - Druid Equipment](https://www.nexusmods.com/baldursgate3/mods/10304)
 - [Ancient Jewelry](https://www.nexusmods.com/baldursgate3/mods/1425)
 - [Ancient Weaponry](https://www.nexusmods.com/baldursgate3/mods/4584)
-- FocusBG3 Repository + _Lodestones_.
-- WASD Character Movement
-- Native Camera Tweaks
-- Auto Send Food To Camp
-- Auto Lockpicking
-- Reduce NPC Banter Repetitiveness
-- Encounters Overhaul - Additional Enemies and Encounters _ZeroXP_.
-- ImpUI (ImprovedUI) Patch7Ready
-- Mod Configuration Menu (MCM)
-- Magic Mirror Menu (MMM)
-- Better Character and Party Panels
-- Better Containers
-- Better Split Item Menu
-- Better Trade Menu
-- Dynamic Sidebar
-- Better Various Widgets
-- Companions Panel and Camp Chest Everywhere
-- Better Topbar
-- Better Target Info
-- Damage Preview
-- Better Context Menu
-- Better Dyeing
-- Better Tooltips
-- No Intro
-- Advanced Character Sheet (ACS)
-- Highlight North
-- Always Show Approvals
-- Darker Paper
-- Vivid Landscapes - Fire and Ashes _1k_.
-- Baldur's Gate 3 Community Library
+- [FocusBG3 Repository](https://www.nexusmods.com/baldursgate3/mods/7417) + `Lodestones`
+- [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781)
+- [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945)
+- [Auto Send Food To Camp](https://www.nexusmods.com/baldursgate3/mods/6086)
+- [Auto Lockpicking](https://www.nexusmods.com/baldursgate3/mods/6188)
+- [Reduce NPC Banter Repetitiveness](https://www.nexusmods.com/baldursgate3/mods/7034)
+- [Encounters Overhaul - Additional Enemies and Encounters](https://www.nexusmods.com/baldursgate3/mods/7740) `ZeroXP`.
+- [ImpUI (ImprovedUI)](https://www.nexusmods.com/baldursgate3/mods/366) Patch7Ready
+- [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162)
+- [Magic Mirror Menu (MMM)](https://www.nexusmods.com/baldursgate3/mods/7258)
+- [Better Character and Party Panels](https://www.nexusmods.com/baldursgate3/mods/1580)
+- [Better Containers](https://www.nexusmods.com/baldursgate3/mods/1416)
+- [Better Split Item Menu](https://www.nexusmods.com/baldursgate3/mods/1722)
+- [Better Trade Menu](https://www.nexusmods.com/baldursgate3/mods/1893)
+- [Dynamic Sidebar](https://www.nexusmods.com/baldursgate3/mods/2668)
+- [Better Various Widgets](https://www.nexusmods.com/baldursgate3/mods/5291)
+- [Companions Panel and Camp Chest Everywhere](https://www.nexusmods.com/baldursgate3/mods/4968)
+- [Better Topbar](https://www.nexusmods.com/baldursgate3/mods/2790)
+- [Better Target Info](https://www.nexusmods.com/baldursgate3/mods/3269)
+- [Damage Preview](https://www.nexusmods.com/baldursgate3/mods/1950)
+- [Better Context Menu](https://www.nexusmods.com/baldursgate3/mods/3617)
+- [Better Dyeing](https://www.nexusmods.com/baldursgate3/mods/5673)
+- [Better Tooltips](https://www.nexusmods.com/baldursgate3/mods/6324)
+- [No Intro](https://www.nexusmods.com/baldursgate3/mods/680)
+- [Advanced Character Sheet (ACS)](https://www.nexusmods.com/baldursgate3/mods/6458)
+- [Highlight North](https://www.nexusmods.com/baldursgate3/mods/7613)
+- [Always Show Approvals](https://www.nexusmods.com/baldursgate3/mods/4675)
+- [Darker Paper](https://www.nexusmods.com/baldursgate3/mods/3021)
+- [Vivid Landscapes - Fire and Ashes](https://www.nexusmods.com/baldursgate3/mods/11520) `1k`.
+- [Baldur's Gate 3 Community Library](https://www.nexusmods.com/baldursgate3/mods/1333)
 - [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224)
 - [Trips' Shader Pack](https://www.nexusmods.com/baldursgate3/mods/4752)
-- Volition Cabinet
-- Vlad's Grimoire - Spell VFX Library (Patch 7 Ready)
-- VFX Library by Shivero (Part 1)
-- AahzLib
-- Myky's Heads
-- Gale's Wizardly Updo
-- Half-Tiefs (Tiefling Horns and Tail for All)
-- Kay's Hair Mod
-- Jerinski's Alt Hairs
-- Kay's Hair Extensions
-- P4 Bangs Bangs Everywhere (a Fringes and Extra Hair mod)
-- Astralities' Hair Color Supplement
-- Astralities' Hair Color Overhaul
-- Astralities' Hair Color Collection + _Compatibility Patch_.
-- Astralities' Fantasy Skintone Expansion
-- Astralities' Sublime Skintones
-- Draconic Scales - Color Expansion
-- P4 Dragonborn Scale Colours
-- Trips' Accessory Collection
-- P4 Horn Makeup Lip and Tattoo Colours (Custom and Vanilla)
-- LVNDR's makeup and tattoo colours
-- Astralities' Glow Eyes + _UTAV Patch_.
-- Demon Eyes - Eye Color Collection
-- Feywild Eyes - Eye Color Collection
-- Tasha's Cauldron of Faces
-- Dice of Shar
-- Bane Spell Dice
-- Feywild Dice - Commission
-- Dark Urge (Durge) Dice - Path of Nightmares - Commission (Blood Warning)
+- [Volition Cabinet](https://www.nexusmods.com/baldursgate3/mods/7676)
+- [Vlad's Grimoire - Spell VFX Library (Patch 7 Ready)](https://www.nexusmods.com/baldursgate3/mods/1820)
+- [VFX Library by Shivero (Part 1)](https://www.nexusmods.com/baldursgate3/mods/3888)
+- [AahzLib](https://www.nexusmods.com/baldursgate3/mods/9832)
+- [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274)
+- [Gale's Wizardly Updo](https://www.nexusmods.com/baldursgate3/mods/3546)
+- [Half-Tiefs (Tiefling Horns and Tail for All)](https://www.nexusmods.com/baldursgate3/mods/2538)
+- [Kay's Hair Mod](https://www.nexusmods.com/baldursgate3/mods/4023)
+- [Jerinski's Alt Hairs](https://www.nexusmods.com/baldursgate3/mods/4163)
+- [Kay's Hair Extensions](https://www.nexusmods.com/baldursgate3/mods/5006)
+- [P4 Bangs Bangs Everywhere (a Fringes and Extra Hair mod)](https://www.nexusmods.com/baldursgate3/mods/4681)
+- [Astralities' Hair Color Supplement](https://www.nexusmods.com/baldursgate3/mods/2002)
+- [Astralities' Hair Color Overhaul](https://www.nexusmods.com/baldursgate3/mods/5020)
+- [Astralities' Hair Color Collection](https://www.nexusmods.com/baldursgate3/mods/7852) + `Compatibility Patch`.
+- [Astralities' Fantasy Skintone Expansion](https://www.nexusmods.com/baldursgate3/mods/2900)
+- [Astralities' Sublime Skintones](https://www.nexusmods.com/baldursgate3/mods/8534)
+- [Draconic Scales - Color Expansion](https://www.nexusmods.com/baldursgate3/mods/10686)
+- [P4 Dragonborn Scale Colours](https://www.nexusmods.com/baldursgate3/mods/2981)
+- [Trips' Accessory Collection](https://www.nexusmods.com/baldursgate3/mods/2067)
+- [P4 Horn Makeup Lip and Tattoo Colours (Custom and Vanilla)](https://www.nexusmods.com/baldursgate3/mods/340)
+- [LVNDR's makeup and tattoo colours](https://www.nexusmods.com/baldursgate3/mods/5292)
+- [Astralities' Glow Eyes](https://www.nexusmods.com/baldursgate3/mods/4964) + `UTAV Patch`.
+- [Demon Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/4974)
+- [Feywild Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/9097)
+- [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/6635)
+- [Dice of Shar](https://www.nexusmods.com/baldursgate3/mods/1865)
+- [Bane Spell Dice](https://www.nexusmods.com/baldursgate3/mods/2136)
+- [Feywild Dice - Commission](https://www.nexusmods.com/baldursgate3/mods/9013)
+- [Dark Urge (Durge) Dice - Path of Nightmares - Commission (Blood Warning)](https://www.nexusmods.com/baldursgate3/mods/9080)

@@ -64,7 +64,7 @@
 - [Githyanki Ridged Spots (Body and Face) OVERHAUL](https://www.nexusmods.com/baldursgate3/mods/9058) `Githyanki Body Ridges - Unique Tav`
 - [Handsome Half-Orc Body Textures](https://www.nexusmods.com/baldursgate3/mods/6191) `Handsome Half-Orc Body Textures for Player and NPC`; `Handsome Half-Orc Body Textures for Unique Tav`
 - [Seamless and Smooth Fem Gith Body Textures](https://www.nexusmods.com/baldursgate3/mods/2844) `SSFGBT - Unique Tav`\
-  + _Addon for other genitalia_.
+  + `Addon for other genitalia`.
 - [Myky's Makeup and Tattoos](https://www.nexusmods.com/baldursgate3/mods/11280) `Myky's Makeup and Tattoos - KAVT`
 - [Body Switcher Tattoo's](https://www.nexusmods.com/baldursgate3/mods/7323) `Body Switcher Tattoos Pack 3`
 - [Lawful or Chaotic - Sleeve Back and Chest Body Tattoos](https://www.nexusmods.com/baldursgate3/mods/5425) `Body Tattoo Switcher Atlas`

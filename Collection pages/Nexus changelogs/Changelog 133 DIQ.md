@@ -17,7 +17,7 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Read archive changelog!
+- Read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)!
 
 ***
 
@@ -70,21 +70,21 @@
 - [Karlach Romance - Better Hot Date](https://www.nexusmods.com/baldursgate3/mods/15134)
 - [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524)
 - [Lone Wolf Feat - SE](https://www.nexusmods.com/baldursgate3/mods/14351) \
-  Swapped to "_No DR_".
-- Mordenkainen's Tome of Tieflings
-- Gale and His Netherese Orb - A Magical Appetite
-- Valkrana's Undead Encounters
+  Swapped to `No DR`.
+- [Mordenkainen's Tome of Tieflings](https://www.nexusmods.com/baldursgate3/mods/14885)
+- [Gale and His Netherese Orb - A Magical Appetite](https://www.nexusmods.com/baldursgate3/mods/14442)
+- [Valkrana's Undead Encounters](https://www.nexusmods.com/baldursgate3/mods/9024)
 - [Highlight Everything Revised Addons](https://www.nexusmods.com/baldursgate3/mods/12078) `Everything Else`
-- Lathander's Armory - Shields Armour Books - Cleric Paladin
-- Helm's Armory - Shield and Longsword for Paladin Cleric
-- Tasha's Cauldron of Faces
-- Arcane Jinx Hairstyle
-- P4 Horn Makeup Lip and Tattoo Colours (Custom and Vanilla)
+- [Lathander's Armory - Shields Armour Books - Cleric Paladin](https://www.nexusmods.com/baldursgate3/mods/4711)
+- [Helm's Armory - Shield and Longsword for Paladin Cleric](https://www.nexusmods.com/baldursgate3/mods/6345)
+- [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/6635)
+- [Arcane Jinx Hairstyle](https://www.nexusmods.com/baldursgate3/mods/13402)
+- [P4 Horn Makeup Lip and Tattoo Colours (Custom and Vanilla)](https://www.nexusmods.com/baldursgate3/mods/340)
 - Vivid Landscapes - Fire and Ashes 1k.
-- Goon's Passive Library for Combat Extender
-- Bonk Enhanced - Knocked Out Failsafe - Non-Lethal Attacks and Damage Overhaul
-- Fade's Equipment Distribution (FED)
-- PPMeter damage meter and combat statistics
+- [Goon's Passive Library for Combat Extender](https://www.nexusmods.com/baldursgate3/mods/12834)
+- [Bonk Enhanced - Knocked Out Failsafe - Non-Lethal Attacks and Damage Overhaul](https://www.nexusmods.com/baldursgate3/mods/13727)
+- [Fade's Equipment Distribution (FED)](https://www.nexusmods.com/baldursgate3/mods/13824)
+- [PPMeter damage meter and combat statistics](https://www.nexusmods.com/baldursgate3/mods/14722)
 
 ### Updated optional mods: 🔧
 

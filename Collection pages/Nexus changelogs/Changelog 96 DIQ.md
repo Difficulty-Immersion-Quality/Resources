@@ -20,7 +20,7 @@
 
 # Moved 📨
 
-### Moved to DIQ Extras: 👔
+### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
 
 - [Meet Everdawn (head)](https://www.nexusmods.com/baldursgate3/mods/8799) \
   Updated too.

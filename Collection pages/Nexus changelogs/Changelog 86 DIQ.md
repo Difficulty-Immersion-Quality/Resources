@@ -31,7 +31,7 @@
 - [M Half Elf Head E Preset for Other Races](https://www.nexusmods.com/baldursgate3/mods/287) \
   All 3 files.
 - [Malus head and drip](https://www.nexusmods.com/baldursgate3/mods/6447) \
-  UT + _Uv drip more like surgeon's drip_.
+  UT + `Uv drip more like surgeon's drip`.
 - [Vessnelle's Hair Collection](https://www.nexusmods.com/baldursgate3/mods/1420) `Pack 4`
 - [Astralities' Hair Color Collection](https://www.nexusmods.com/baldursgate3/mods/7852) + `Astralities' Hair Color Compatibility Patch`
 - [XS Sporty Sexy Map for UTAV](https://www.nexusmods.com/baldursgate3/mods/8413)

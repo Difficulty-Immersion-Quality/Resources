@@ -12,7 +12,7 @@
 
 # Moved 📨
 
-### Moved to DIQ Extras:
+### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg):
 
 - [Lydia's Heads](https://www.nexusmods.com/baldursgate3/mods/5706)
 
@@ -65,32 +65,32 @@
 ### Other mods:🔍
 
 - [Hardcore Help](https://www.nexusmods.com/baldursgate3/mods/10340)
-- DIQ Patches - Treasure Tables and More - _Nerfs_.
-- DIQ Patches - Dye Treasure Tables
-- Goon's Loading Screen Hints
-- Difficulty Immersion Quality Collection - Misc Files
+- [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `Nerfs`.
+- [DIQ Patches - Dye Treasure Tables](https://www.nexusmods.com/baldursgate3/mods/8935)
+- [Goon's Loading Screen Hints](https://www.nexusmods.com/baldursgate3/mods/7644)
+- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)
 - [Valkrana's Undead Encounters](https://www.nexusmods.com/baldursgate3/mods/9024)
-- Baldur's Gate 3 Community Library
-- Compatibility Framework
-- Volition Cabinet
-- Mod Configuration Menu (MCM)
-- Mod Uninstaller
-- BlocknMiss Differentiation
+- [Baldur's Gate 3 Community Library](https://www.nexusmods.com/baldursgate3/mods/1333)
+- [Compatibility Framework](https://www.nexusmods.com/baldursgate3/mods/1933)
+- [Volition Cabinet](https://www.nexusmods.com/baldursgate3/mods/7676)
+- [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162)
+- [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701)
+- [BlocknMiss Differentiation](https://www.nexusmods.com/baldursgate3/mods/9646)
 - [Do Not Attack the Ground](https://www.nexusmods.com/baldursgate3/mods/10445)
 - [Power Hunger - Story Buffs Enhanced](https://www.nexusmods.com/baldursgate3/mods/3989) + `Hag Hair Choice`
 - [Scroll Casting Revised](https://www.nexusmods.com/baldursgate3/mods/10027)
-- Secret Scrolls for 5e Spells
-- Dwarven Weaponry - Drakefire Flintlock
-- Elven Weaponry - Glaives
-- Elven Weaponry - Wands
-- Drow Weaponry - Greataxes
-- Drow Weaponry - Rapiers
+- [Secret Scrolls for 5e Spells](https://www.nexusmods.com/baldursgate3/mods/2145)
+- [Dwarven Weaponry - Drakefire Flintlock](https://www.nexusmods.com/baldursgate3/mods/8797)
+- [Elven Weaponry - Glaives](https://www.nexusmods.com/baldursgate3/mods/6639)
+- [Elven Weaponry - Wands](https://www.nexusmods.com/baldursgate3/mods/5458)
+- [Drow Weaponry - Greataxes](https://www.nexusmods.com/baldursgate3/mods/10595)
+- [Drow Weaponry - Rapiers](https://www.nexusmods.com/baldursgate3/mods/5937)
 - [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) `VFX`
-- P4 Custom Tattoo and Makeup Colours
-- Yogurt Heads - Half Orc and Elf Presets
-- Tav's Hair Salon
-- Icon and Race Patches for Tav's Hair Salon
-- Customized Subclass Icons
+- [P4 Custom Tattoo and Makeup Colours](https://www.nexusmods.com/baldursgate3/mods/340)
+- [Yogurt Heads - Half Orc and Elf Presets](https://www.nexusmods.com/baldursgate3/mods/4213)
+- [Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/213)
+- [Icon and Race Patches for Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/3346)
+- [Customized Subclass Icons](https://www.nexusmods.com/baldursgate3/mods/8807)
 
 ### Updated optional mods: 🔧
 

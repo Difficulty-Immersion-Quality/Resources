@@ -8,22 +8,22 @@
 
 - [Tutorial Chest Summoning](https://www.nexusmods.com/baldursgate3/mods/457) is still an optional mod for now, but it's 100% just for cheating and you do not need it for any reason outside of that. Wither's sells all of the vanity items, and [Trashcan](https://www.nexusmods.com/baldursgate3/mods/2974) can be used to delete items as needed.\
   There is a download on the mod page for uninstalling the mod if you desire.
-- [Custom Subclass Icon and Compatibility Framework Fixes](https://www.nexusmods.com/baldursgate3/mods/4117) _Stone Sorcery_. **You must respec out of this subclass prior to updating!**
+- [Custom Subclass Icon and Compatibility Framework Fixes](https://www.nexusmods.com/baldursgate3/mods/4117) `Stone Sorcery`. **You must respec out of this subclass prior to updating!**
 - **THERE'S NEW CONFIG FILES!** Get them from the Discord under #📑configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784).
 
 ***
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- View the Archive changelog.
+- View the [Archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
 
 ***
 
 # Moved 📨
 
-### Moved to DIQ Extras: 👔
+### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
 
-- View the Extras changelog.
+- View the [Extras changelog](https://next.nexusmods.com/baldursgate3/collections/k3zucg?tab=changelog).
 
 ### Moved to optional mods: 💯
 
@@ -84,7 +84,7 @@
 - [Secret Scrolls](https://www.nexusmods.com/baldursgate3/mods/416)
 - [Secret Scrolls for 5e Spells](https://www.nexusmods.com/baldursgate3/mods/2145)
 - [Veils of Faerun](https://www.nexusmods.com/baldursgate3/mods/8629) \
-  And added _Auto Veils_.
+  And added `Auto Veils`.
 - [Kylin's Horns](https://www.nexusmods.com/baldursgate3/mods/8681)
 - [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/6635)
 - [Lydia's Heads (Face Presets)](https://www.nexusmods.com/baldursgate3/mods/5706)

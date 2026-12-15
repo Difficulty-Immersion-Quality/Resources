@@ -5,8 +5,8 @@
 ***
 
 - ⚠️ **R**ead previous changelogs for information regarding Hotfix 16 issues, and optionally playing the collection on Hotfix 15. ⚠️
-- ❗ Oopsie, I didn't set _"Githyanki Ridged Spots Body"_ & _"Githyanki Ridged Spots Face VANILLA"_ to _"BG3 Replacer"_ in Vortex.
-  - You can set them to _"BG3 Replacer"_ manually by double clicking them and going to the "Mod Type" drop down menu.
+- ❗ Oopsie, I didn't set `Githyanki Ridged Spots Body` & `Githyanki Ridged Spots Face VANILLA` to `BG3 Replacer` in Vortex.
+  - You can set them to `BG3 Replacer` manually by double clicking them and going to the "Mod Type" drop down menu.
   - When deploying you may be shown 'files changed', just select "Use Staging Folder" and/or "Revert Change". This isn't a big deal, so I'll just fix it next revision.
 - I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
@@ -41,9 +41,9 @@ I recommend using some of the optional difficulty mods, the balance changes to t
 # Added 📦
 
 - [Difficulty Plus](https://www.nexusmods.com/baldursgate3/mods/2515) \
-  _"Attack Plus - B"_. +1 Attack roll for every 4 levels till 12, so max +4.\
-  _"Spell Save DC Plus - B"_. +1 SpellSaveDC for every 4 levels till 12, so max +4.\
-  _"Damage Plus - F"_. 1dLevel damage. (Doesn't apply to everything, namely Steel Watchers.)
+  `Attack Plus - B`. +1 Attack roll for every 4 levels till 12, so max +4.\
+  `Spell Save DC Plus - B`. +1 SpellSaveDC for every 4 levels till 12, so max +4.\
+  `Damage Plus - F`. 1dLevel damage. (Doesn't apply to everything, namely Steel Watchers.)
 - [Universal Max Stack](https://www.nexusmods.com/baldursgate3/mods/4359)
 - [Druid Quality of Life - Hotbar Restore](https://www.nexusmods.com/baldursgate3/mods/5877)
 - [Druid Wildshape Items - Weapons Armor and more gear](https://www.nexusmods.com/baldursgate3/mods/4535) \
@@ -61,7 +61,7 @@ I recommend using some of the optional difficulty mods, the balance changes to t
 - [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822)
 - [Vanguard Class - Arcane martial half-caster (NOW WITH BLINK DOG)](https://www.nexusmods.com/baldursgate3/mods/3686)
 - [Scarlet Warlock - Eldritch Blast Overhaul](https://www.nexusmods.com/baldursgate3/mods/1462) \
-  Main file & _"Elemental Damage addon"_.
+  Main file & `Elemental Damage addon`.
 - [Druid Quality of Life](https://www.nexusmods.com/baldursgate3/mods/3214)
 
 ### Other mods:🔍

@@ -13,7 +13,7 @@
 
 # Moved 📨
 
-### Moved to DIQ Extras: 👔
+### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
 
 - [Kay's Hair Mod](https://www.nexusmods.com/baldursgate3/mods/4023)
 
@@ -52,9 +52,9 @@
 ### Other mods:🔍
 
 - [Goon's Loading Screen Hints](https://www.nexusmods.com/baldursgate3/mods/7644) \
-  New version _Goon's Immersive Hints_.
+  New version `Goon's Immersive Hints`.
 - [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Misc Patches`\
-  I now also have _Norbyte's BG3SE Configs_ downloaded from here as a mod so my local SE settings don't overwrite.
+  I now also have `Norbyte's BG3SE Configs` downloaded from here as a mod so my local SE settings don't overwrite.
 - [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `Nerfs`; `Misc Items`
 - [Hardcore Help](https://www.nexusmods.com/baldursgate3/mods/10340)
 - [Goon's Passive Library for Combat Extender](https://www.nexusmods.com/baldursgate3/mods/12834)

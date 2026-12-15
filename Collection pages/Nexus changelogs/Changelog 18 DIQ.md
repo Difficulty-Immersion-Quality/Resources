@@ -20,7 +20,7 @@
 - [Icon Patches for Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/3346)
 - [Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/213)
 - [ImprovedUI ReleaseReady](https://www.nexusmods.com/baldursgate3/mods/366) `ImprovedUI`\
-  **and** _ImprovedUI Assets_.
+  **and** `ImprovedUI Assets`.
 
 ***
 
@@ -29,4 +29,4 @@
 ### Swapped:
 
 - [Difficulty Plus](https://www.nexusmods.com/baldursgate3/mods/2515) `Damage Plus - F`\
-  **to** _Damage Plus - E._
+  **to** `Damage Plus - E`.

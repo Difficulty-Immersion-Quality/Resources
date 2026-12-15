@@ -60,7 +60,7 @@ The following mods are not safe to remove mid-playthrough:
 ### Other mods:🔍
 
 - [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) \
-  both files + added _Aaron_.
+  both files + added `Aaron`.
 - [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827)
 - [Reduce NPC Banter Repetitiveness](https://www.nexusmods.com/baldursgate3/mods/7034)
 - [Unofficial Bug Fixer](https://www.nexusmods.com/baldursgate3/mods/5595)
