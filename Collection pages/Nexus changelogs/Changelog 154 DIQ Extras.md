@@ -4,7 +4,7 @@
 
 ***
 
-### Updated:✅
+### Updated: ✅
 
-- [Fourteenth of the Hill - Triss Merigold's outfit](https://www.nexusmods.com/baldursgate3/mods/24318) `Fourteenth of the Hill`
-- [Merigold the Fearless - Triss Merigold's alternative outfit](https://www.nexusmods.com/baldursgate3/mods/24411) `Merigold the Fearless`
+- [Fourteenth of the Hill - Triss Merigold's outfit](https://www.nexusmods.com/baldursgate3/mods/24318) `Fourteenth of the Hill` (2 → 4)
+- [Merigold the Fearless - Triss Merigold's alternative outfit](https://www.nexusmods.com/baldursgate3/mods/24411) `Merigold the Fearless` (1 → 3)
