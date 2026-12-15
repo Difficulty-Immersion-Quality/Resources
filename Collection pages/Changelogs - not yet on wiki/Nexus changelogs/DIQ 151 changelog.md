@@ -1,12 +1,10 @@
-### Revision 151 Changelog (Work in progress)
-
 # 🔥Patch #8/Hotfix #36 - A Very Late Halloween Update with Even Later Maintenance!🔥
 
-### ✅Don't forget to endorse the collection if you enjoy it! 😘 You can support the continued development of DIQ via my [Kofi](https://ko-fi.com/baldursgoonsack)!💖
+### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
 ***
 
-- Read!📜Follow [updating instructions](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/04-Updating)!
+- Read!📜Follow [updating instructions](https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/04-Updating)!
 - [BG3MM](https://github.com/LaughingLeader/BG3ModManager) version [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.9).
 - Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
 - Save safe!✅**BUT**, updating instructions must be followed and the following must actually be read.
@@ -14,7 +12,7 @@
 ***
 
 - ❗It's a save safe revision but I can't really say nothing weird will happen when updating mid-playthrough. \
-  \- Take a look through the points marked with ❗and see what's what.
+  Take a look through the points marked with ❗ and see what's what.
 - I'll probably do another sweep to add extra details later, when Vex or I are doing the Wabbajack fork and we need our ducks in a row.
 - This revision should be more performant again, and you might even feel load time improvements.
 - The visual fidelity should be a lot higher due to really shaking up that portion of the list, and [lexo1000](https://www.nexusmods.com/baldursgate3/users/67490)'s [Immersive World Textures](https://www.nexusmods.com/baldursgate3/mods/18252) dropping not long ago.
@@ -37,23 +35,23 @@
 ### Gameplay:🧌
 
 - [Scratch and Shovel](https://www.nexusmods.com/baldursgate3/mods/3423) \
-  -❗Probably not safe to remove while any of the touched summons are on the level. It was optional and flagged as pending for removal for a good while. Just add it back into your load order if needed.
+  ❗Probably not safe to remove while any of the touched summons are on the level. It was optional and flagged as pending for removal for a good while. Just add it back into your load order if needed.
 - [Ziphop - Teleport My Characters](https://www.nexusmods.com/baldursgate3/mods/15407) `ziphop`
-- [Hit Dice RAW](https://www.nexusmods.com/baldursgate3/mods/22898) `Hit Dice RAW - OG Version` (renamed from `Hit Dice RAW`)\
-  \- Replaced by `Hit Dice RAW - Faster Casting`
+- [Hit Dice RAW](https://www.nexusmods.com/baldursgate3/mods/22898) \
+  Replaced by `Hit Dice RAW - Faster Casting`
 - [Native Camera Tweaks with GUI](https://www.nexusmods.com/baldursgate3/mods/22892) `NativeCameraTweaksGUI`
 - [BG3WASD Camera Follow (Fork) - Smooth Camera Modes](https://www.nexusmods.com/baldursgate3/mods/23413) `BG3WASD CameraFollow V1.2.0`\
-  \- Not using dodgy forks anymore, back to basics!
+  Not using dodgy forks anymore, back to basics!
 
 ### Items:⚔️
 
 - [Heavy Weapons RAW](https://www.nexusmods.com/baldursgate3/mods/19028) `Heavy Weapons RAW - 5.5e`\
-  \- Replaced by `Heavy Weapons RAW - DIQ Edition`
+  Replaced by `Heavy Weapons RAW - DIQ Edition`
 
 ### UI:💻
 
 - [HybridUI](https://www.nexusmods.com/baldursgate3/mods/17906) `Hybrid UI`\
-  \- Had to be removed to bring in [Starting Equipment Selection](https://www.nexusmods.com/baldursgate3/mods/23680), but it also had a niche bug with tooltips getting stuck to the screen and stuff.
+  Had to be removed to bring in [Starting Equipment Selection](https://www.nexusmods.com/baldursgate3/mods/23680), but it also had a niche bug with tooltips getting stuck to the screen and stuff.
 
 ### Visuals:📸
 
@@ -78,13 +76,13 @@
 - [ABSolutely](https://www.nexusmods.com/baldursgate3/mods/18726) `KAVT GTY F Smooth`; `KAVT Normie ELF Softer`; `KAVT TIF F Softer`
 - [ABSolutely Companions](https://www.nexusmods.com/baldursgate3/mods/19073) `ABSolutely Laezel`; `ABSolutely Karlach`; `ABSolutely Shadowheart Softer`
 - [Galestarion](https://www.nexusmods.com/baldursgate3/mods/23900) \
-  \- 5 mods above just swapped to be using [STAV - Snailzx Tattoos And VTs](https://www.nexusmods.com/baldursgate3/mods/23613) compatible stuff.
+  5 mods above just swapped to be using [STAV - Snailzx Tattoos And VTs](https://www.nexusmods.com/baldursgate3/mods/23613) compatible stuff.
 
 ### Character customisation:👗
 
 - [Appearance Edit Enhanced](https://www.nexusmods.com/baldursgate3/mods/899) + `Appearance Edit Origins`\
-  \- Replaced by [Baldur's Emporium](https://www.nexusmods.com/baldursgate3/mods/26347). \
-  -❗Probably best to use the Restore spell (inside the Utility Spells container on your hotbar) if you've used Resculpt and done anything crazy like with your origins and such.
+  Replaced by [Baldur's Emporium](https://www.nexusmods.com/baldursgate3/mods/26347). \
+  ❗Probably best to use the Restore spell (inside the Utility Spells container on your hotbar) if you've used Resculpt and done anything crazy like with your origins and such.
 - [Kazstra's CC Body Tattoo Selector](https://www.nexusmods.com/baldursgate3/mods/17702) + `OPTIONAL - Loose File Atlas`
 - [Kaz x Astralities - Scarred Visage](https://www.nexusmods.com/baldursgate3/mods/16595) `Scarred Visage - All In One`
 - [Tav with a Backstory - Heavy Scarring Options](https://www.nexusmods.com/baldursgate3/mods/16782) `Tav with a Backstory - Scar Options`
@@ -95,7 +93,7 @@
 - [Jules' Tattoos 1](https://www.nexusmods.com/baldursgate3/mods/17555) `Jules' Tattoos - KAVT - Additional Tattoo Slots`
 - [Origin Color Swatches Unlocked](https://www.nexusmods.com/baldursgate3/mods/9872)&#x20;
 - [Githyanki Heads by BG3.Portraits](https://www.nexusmods.com/baldursgate3/mods/15132) `Githyanki Heads Unique Tav`\
-  \- Replaced by the regular.
+  Replaced by the regular.
 
 ### Other:🔍
 
@@ -106,7 +104,7 @@
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
 
 - [Modular Equipment](https://www.nexusmods.com/baldursgate3/mods/443)&#x20;
 - [Parrying Weapons](https://www.nexusmods.com/baldursgate3/mods/496)&#x20;
@@ -136,7 +134,7 @@
 - [Heavy Weapons RAW](https://www.nexusmods.com/baldursgate3/mods/19028) `Heavy Weapons RAW - DIQ Edition`
 - [Starting Equipment Selection](https://www.nexusmods.com/baldursgate3/mods/23680)&#x20;
 - [Apostasy (Clothing - Ayuro Collab)](https://www.nexusmods.com/baldursgate3/mods/24273) `ONYX - Apostasy`\
-  \- Just in for [Gortash Redux - The Golden Tyrant](https://www.nexusmods.com/baldursgate3/mods/24575) visuals, patched over.
+  Just in for [Gortash Redux - The Golden Tyrant](https://www.nexusmods.com/baldursgate3/mods/24575) visuals, patched over.
 
 ### Dialogue and cutscenes:🤗
 
@@ -147,7 +145,7 @@
 
 - [Better Trade Menu](https://www.nexusmods.com/baldursgate3/mods/1893)&#x20;
 - [BG3 Native Camera Fix](https://www.nexusmods.com/baldursgate3/mods/26249) `BG3 Camera Raycast Fix`\
-  \- Fixed the wonky camera in [Early Access Nautiloid](https://www.nexusmods.com/baldursgate3/mods/23007)!
+  Fixed the wonky camera in [Early Access Nautiloid](https://www.nexusmods.com/baldursgate3/mods/23007)!
 - [Dynamic Camera Rotation Sensitivity](https://www.nexusmods.com/baldursgate3/mods/21806) `Dynamic Camera Rotation Sensitivity 1.0.0`
 - [Mazzle's FOCK (Quiet NPCs)](https://www.nexusmods.com/baldursgate3/mods/25843) `Mazzle's FOCK 1.1.1`
 
@@ -160,12 +158,12 @@
 - [Nightwarden Minthara](https://www.nexusmods.com/baldursgate3/mods/22156)&#x20;
 - [Shadowheart Hair Physics](https://www.nexusmods.com/baldursgate3/mods/25795)&#x20;
 - [Shadowheart Hair Tweak](https://www.nexusmods.com/baldursgate3/mods/5885) `Shadowheart Hair Tweak - De-creased`\
-  \- \[FILE REPLICATION] Removed the *Resources* folder with adjustments to the circlet that makes it stretch out away from her forehead and over the bangs; not very immersive.&#x20;
+  \[FILE REPLICATION] Removed the `Resources` folder with adjustments to the circlet that makes it stretch out away from her forehead and over the bangs; not very immersive.&#x20;
 - [ABSolutely](https://www.nexusmods.com/baldursgate3/mods/18726) `STAV AIO Softer`
 - [ABSolutely Companions](https://www.nexusmods.com/baldursgate3/mods/19073) `STAV ABSolutely Companions AIO`; `STAV ABSolutely Shadowheart Softer`
 - [Galestarion](https://www.nexusmods.com/baldursgate3/mods/23900) `STAV Galestarion`
 - [Mazzle's Everybody Blinks Naturally](https://www.nexusmods.com/baldursgate3/mods/26187) `Mazzle's Everybody Blinks`
-- [Mazzle's Stolen Glances](https://www.nexusmods.com/baldursgate3/mods/26308) `Mazzle Stolen Glances`&#x20;
+- [Mazzle's Stolen Glances](https://www.nexusmods.com/baldursgate3/mods/26308) `Mazzle Stolen Glances`
 - [Gortash Redux - The Golden Tyrant](https://www.nexusmods.com/baldursgate3/mods/24575)&#x20;
 - [Storm And Spectral Dice](https://www.nexusmods.com/baldursgate3/mods/17521)&#x20;
 - [Deities Dice Pack](https://www.nexusmods.com/baldursgate3/mods/23925)&#x20;
@@ -183,7 +181,7 @@
 ### Other:🔍
 
 - [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Configs`; `Native Mod Configs`\
-  \- Yep, SE configs can come inside Vortex now.
+  Yep, SE configs can come inside Vortex now.
 
 ### Added to optional mods: 📦
 
@@ -194,7 +192,7 @@
 
 ***
 
-## Updated 🔧
+# Updated 🔧
 
 > 📌It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
@@ -229,7 +227,7 @@
 - [Echo Knight Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/3939) `Echo Knight`
 - [Goon's Paladin Overhaul](https://www.nexusmods.com/baldursgate3/mods/17535)&#x20;
 - [Oath of Glory - Paladin Subclass Lv20 Expansion](https://www.nexusmods.com/baldursgate3/mods/19027) `Oath of Glory - Paladin Subclass`\
-  -❗"Important! If you have already acquired Legend Lore or Yolande's Regal Presence, respec your character and save your game before installing this mod."
+  ❗"Important! If you have already acquired Legend Lore or Yolande's Regal Presence, respec your character and save your game before installing this mod."
 - [Goon's Rogue Overhaul](https://www.nexusmods.com/baldursgate3/mods/17612)&#x20;
 - [The Ruffian - A Strength Rogue](https://www.nexusmods.com/baldursgate3/mods/13512) `The Ruffian - Grappling Framework Extension`
 - [Command Undead - Necromancy Subclass Feature](https://www.nexusmods.com/baldursgate3/mods/6291) `Command Undead Level 14`
@@ -247,7 +245,7 @@
 - [Valkrana's Undead Encounters - New Bosses Fights Items and Allies - Including Act 3](https://www.nexusmods.com/baldursgate3/mods/9024) `Valkrana's Undead Encounters`
 - [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639)&#x20;
 - [Fall of the Valorous](https://www.nexusmods.com/baldursgate3/mods/23901) \
-  -❗Mid-playthrough updating is best done when finished with a region. Not all changes will function as intended for levels that are already loaded.
+  ❗Mid-playthrough updating is best done when finished with a region. Not all changes will function as intended for levels that are already loaded.
 - [Ultimate Cut Content Restoration Mod](https://www.nexusmods.com/baldursgate3/mods/20353)&#x20;
 - [Buff Exploit Fix - MCM](https://www.nexusmods.com/baldursgate3/mods/13652) `Buff Exploit Fix`
 - [End-turn Exploit Fix](https://www.nexusmods.com/baldursgate3/mods/24413) `EndTurnExploitFix`
@@ -278,7 +276,7 @@
 
 - [Epilogue bug fixes](https://www.nexusmods.com/baldursgate3/mods/14626) `HT_EpilogueFixes`
 - [Companion Gale Can Consume Shadow Weave](https://www.nexusmods.com/baldursgate3/mods/16877) \
-  \- No longer an override.
+  No longer an override.
 
 ### UI:💻
 
@@ -287,7 +285,7 @@
 - [Dice Roulette](https://www.nexusmods.com/baldursgate3/mods/20857)&#x20;
 - [Sensible Mod Info](https://www.nexusmods.com/baldursgate3/mods/24614)&#x20;
 - [Mazzle's EZ-Documentation (MazzleDocs)](https://www.nexusmods.com/baldursgate3/mods/18883) `MazzleDocs 2.7..6` (renamed from `MazzleDocs 2.7.1`)
-- [Tav's Journal](https://www.nexusmods.com/baldursgate3/mods/19332) `Journal 2.3.0` (renamed from `Tav's Journal 2.2.0`)
+- [Tav's Journal](https://www.nexusmods.com/baldursgate3/mods/19332) `Tav's Journal 2.3.0` (renamed from `Tav's Journal 2.2.0`)
 - [Fricken FreeCam](https://www.nexusmods.com/baldursgate3/mods/22888) `FreeCam 2.6.0` (renamed from `FreeCam 2.0.2`)
 
 ### Visuals:📸

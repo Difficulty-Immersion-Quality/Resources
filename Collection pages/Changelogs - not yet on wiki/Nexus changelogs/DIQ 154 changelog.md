@@ -113,7 +113,7 @@
 ### Visuals:📸
 
 - [Depths of Faerun - Dungeons Overhaul](https://www.nexusmods.com/baldursgate3/mods/27376) `SGT_Depths Of Faerun - Dungeons Overhaul`
-- [Immersive Environment - Enhanced Weather](https://www.nexusmods.com/baldursgate3/mods/26407) `SGT_Immersive Environment - All In One`&#x20;
+- [Immersive Environment - Enhanced Weather](https://www.nexusmods.com/baldursgate3/mods/26407) `SGT_Immersive Environment - All In One`
 
 ### Character customisation:👗
 
@@ -180,7 +180,7 @@
 
 ### Visuals:📸
 
-- [Lighty Lights and Photo Mode stuff](https://www.nexusmods.com/baldursgate3/mods/14364) `Dani Danies (Lighty Lights)` (name changed from `Dani Danies`); `Gobos and garbage`
+- [Lighty Lights and Photo Mode stuff](https://www.nexusmods.com/baldursgate3/mods/14364) `Dani Danies (Lighty Lights)` (renamed from `Dani Danies`); `Gobos and garbage`
 - [Race CC Universal Automatic Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/22551)&#x20;
 - [Universal Pose Patcher (now with Animation support)](https://www.nexusmods.com/baldursgate3/mods/23212) `Universal Pose Patcher`
 - [Quick Small Animation Thingy (QSAT)](https://www.nexusmods.com/baldursgate3/mods/17737) `Danimations (QSAS)` (renamed from `QSAT`)
