@@ -16,6 +16,41 @@
 
 ***
 
+# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+
+- [Expansion (with Bladesinger) Level 13-20 (Configurable)](https://www.nexusmods.com/baldursgate3/mods/279) `Bladesinger Only`
+- [Cleric Subclasses - Release](https://www.nexusmods.com/baldursgate3/mods/432) `Blessed Strikes Addon`
+- [Better Hints and New Loading Screens](https://www.nexusmods.com/baldursgate3/mods/816) `Artbook Loading Screens Pak`\
+  and `Textures`.
+- [Alternate Monk - Complete Class and Subclass Rework](https://www.nexusmods.com/baldursgate3/mods/2266) + `5E Spells Compatibility Patch`
+- [Blade of Avernus- A Wyll Passive Overhaul](https://www.nexusmods.com/baldursgate3/mods/3262)
+- [Aether's No Party Limits](https://www.nexusmods.com/baldursgate3/mods/3479)
+- [Sorcerer Subclass - The Bladeweaver](https://www.nexusmods.com/baldursgate3/mods/4198)
+- [5e Path of the Ancestral Guardian - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/6411)
+- [Oath of Redemption Paladin Subclass](https://www.nexusmods.com/baldursgate3/mods/7635)
+- [Preemptively Label Containers](https://www.nexusmods.com/baldursgate3/mods/6313)
+- [More Mimics](https://www.nexusmods.com/baldursgate3/mods/10025)
+- [Tim Henson - T2 Head and Hair -](https://www.nexusmods.com/baldursgate3/mods/10145) `Head`
+- [Valdacil's Spell Adjustments (Vanilla and 5E Spells)](https://www.nexusmods.com/baldursgate3/mods/4426) \
+  VSA (Patch) - Alternate Monk.
+
+***
+
+# Moved 📨
+
+### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
+
+- [Mystic Class](https://www.nexusmods.com/baldursgate3/mods/2786)
+- [Valdacil's Spell Adjustments (Vanilla and 5E Spells)](https://www.nexusmods.com/baldursgate3/mods/4426) `VSA (Patch) - Mystic`
+- [Harlequin Class Mod](https://www.nexusmods.com/baldursgate3/mods/2120)
+- [Wielder Class](https://www.nexusmods.com/baldursgate3/mods/3829)
+- [Magus Class](https://www.nexusmods.com/baldursgate3/mods/422) + `Blade Cantrip Usable with Spell Strike`
+- [Tal'Dorei Blood Magic - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/5328)
+- [Bloodletter - a rogue sublcass](https://www.nexusmods.com/baldursgate3/mods/5018)
+- [LaserLlama Shaman Class](https://www.nexusmods.com/baldursgate3/mods/6081) + `Shaman Magus Compatibility Patch`; `Shaman Rebalance Level 4 Spells Patch`
+
+***
+
 # Added 📦
 
 - [Expansion](https://www.nexusmods.com/baldursgate3/mods/279) + `Expansion XP`
@@ -65,7 +100,7 @@
 - [Valkrana's Skeleton Crew](https://www.nexusmods.com/baldursgate3/mods/4496)
 - [Blackguard](https://www.nexusmods.com/baldursgate3/mods/6612)
 - [Raven Queen Warlock](https://www.nexusmods.com/baldursgate3/mods/1895)
-- [Death Soul - Sorcerer](https://www.nexusmods.com/baldursgate3/mods/5763) + `Your Favourite Knife`.
+- [Death Soul - Sorcerer](https://www.nexusmods.com/baldursgate3/mods/5763) + `Your Favourite Knife`
 - [5e Path of the Beast - Barbarian](https://www.nexusmods.com/baldursgate3/mods/6404)
 - [5e Path of the Battlerager - Barbarian](https://www.nexusmods.com/baldursgate3/mods/5085)
 - [5e Path of the Zealot - Barbarian](https://www.nexusmods.com/baldursgate3/mods/5587)

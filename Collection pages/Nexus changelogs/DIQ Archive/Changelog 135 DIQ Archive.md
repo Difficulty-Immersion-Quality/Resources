@@ -80,10 +80,6 @@
 - [Slayer Class Redux](https://www.nexusmods.com/baldursgate3/mods/6154) Just too buggy.
 - [Slayer Redux Multiclass Fix](https://www.nexusmods.com/baldursgate3/mods/12949)
 
-### Moved from [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf): 🗑
-
--
-
 ### Moved from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 🗑
 
 - [Ketheric's Hair and Hair Color](https://www.nexusmods.com/baldursgate3/mods/4367)

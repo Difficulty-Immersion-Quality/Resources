@@ -23,6 +23,9 @@
 - **Moon Sickle** - Dammon, Lower City.
 - **Shepherd's Crook** - Entharl Danthelon, Wyrm's Crossing.
 
+- [Krayn Head](https://www.nexusmods.com/baldursgate3/mods/3432) \
+  replaced by [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/6635)
+
 If destroying the items isn't enough respec all characters.
 
 ***

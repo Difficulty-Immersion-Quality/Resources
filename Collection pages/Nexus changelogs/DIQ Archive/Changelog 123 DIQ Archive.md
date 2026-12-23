@@ -18,10 +18,6 @@
   While these bugs are not guaranteed to happen on every playthrough the reports became increasingly common and upon looking at the script for the mod it becomes clear why.\
   Thankfully removing it mid-playthrough and resting will start granting those camp events you missed if they're still eligible to happen.
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
-
--
-
 ### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
 
 - [Basket Equipment to Camp Clothing](https://www.nexusmods.com/baldursgate3/mods/744)

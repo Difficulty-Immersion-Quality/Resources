@@ -16,7 +16,11 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Stuff, read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
+- [Modesty Leaf Underwear Two - New and Improved](https://www.nexusmods.com/baldursgate3/mods/7136)
+- [Chronurgy and Graviturgy Wizard 5e Spells Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/3547)
+- [Duchell's Half-Orcs](https://www.nexusmods.com/baldursgate3/mods/3477)
+- [Eldritch Blast Overhaul (Scarlet Warlock)](https://www.nexusmods.com/baldursgate3/mods/1462) \
+  old `Elemental Version`.
 
 ***
 

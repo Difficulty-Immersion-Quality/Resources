@@ -14,7 +14,14 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-Follow the link for the full changelog.
+- [Infinite Turn Fix](https://www.nexusmods.com/baldursgate3/mods/11440)
+- [(Beta) EasyDye with in-game UI](https://www.nexusmods.com/baldursgate3/mods/12007)
+- [Wyll Meets Minsc Fix](https://www.nexusmods.com/baldursgate3/mods/9998)
+- [Epilogue Kisses For Wyll](https://www.nexusmods.com/baldursgate3/mods/9550)
+- [Astarion Kiss Dialogue Fixed](https://www.nexusmods.com/baldursgate3/mods/8471)
+- [Astarion Romance Reactions Fixed](https://www.nexusmods.com/baldursgate3/mods/6539)
+- [E-Cores Excluder](https://www.nexusmods.com/baldursgate3/mods/11060) \
+  Disabling E-Cores was causing CTD on launch for Patch #7 specifically.
 
 The following mods are not safe to remove mid-playthrough:
 
@@ -27,6 +34,15 @@ The following mods are not safe to remove mid-playthrough:
 - [Utut's Core Library](https://www.nexusmods.com/baldursgate3/mods/11061)
 - [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763) `Your Favourite Knife - Kressa's Keepsake`; `Your Favourite Knife`\
   **NOTE:** You could use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for `Your Favourite Knife` however until this revision (1.4.0 of MU) [Circle of the Shepherd Druid Subclass](https://www.nexusmods.com/baldursgate3/mods/8515) stopped it from working.
+
+***
+
+# Moved 📨
+
+### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+
+- [Mantis' Face Preset Collections](https://www.nexusmods.com/baldursgate3/mods/11456) `Fantasy Presets`\
+  Fixed!
 
 ***
 

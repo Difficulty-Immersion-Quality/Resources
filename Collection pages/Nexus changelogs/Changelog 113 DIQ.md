@@ -16,7 +16,18 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- View the archive.
+- [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patch 6 - Patches for CC Races.lsx`
+- [Lab's Boratory (Misc Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/329) `Wyll's Keyart Armor`
+- [Animate Dead Plus Plus](https://www.nexusmods.com/baldursgate3/mods/642) `Undead Automation SE`
+- [Automated Summons](https://www.nexusmods.com/baldursgate3/mods/10922) \
+  Non-SE.
+- [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) `16to9 6x33 grid 0.75`
+- [Highlight (Almost) All](https://www.nexusmods.com/baldursgate3/mods/885)
+- [P4 Custom Horn Colours (Includes Darker Black)](https://www.nexusmods.com/baldursgate3/mods/933)
+- [Alternate Horns for Tieflings](https://www.nexusmods.com/baldursgate3/mods/1226) \
+  Pack 1-3.
+- [Fighter Subclass - Cavalier](https://www.nexusmods.com/baldursgate3/mods/4979)
+- [Harder Bosses on Tactician Difficulty](https://www.nexusmods.com/baldursgate3/mods/10370) `Harder Bosses`; `addon Damage Resistances`
 
 ***
 
@@ -28,7 +39,7 @@
 - [Uncanny Dodge Reaction Fix](https://www.nexusmods.com/baldursgate3/mods/11921)
 - [Tomes and Manuals](https://www.nexusmods.com/baldursgate3/mods/12914)
 - [Automatic Inventory Manager (AIM)](https://www.nexusmods.com/baldursgate3/mods/6163)
-- [Highlight Everything Revised Addons](https://www.nexusmods.com/baldursgate3/mods/12078) `Light Sources, Everything else, Small Fixes`
+- [Highlight Everything Revised Addons](https://www.nexusmods.com/baldursgate3/mods/12078) `Light Sources`; `Everything else`; `Small Fixes`
 - [Astarion Romance Reactions Fixed](https://www.nexusmods.com/baldursgate3/mods/6539)
 - [Wyll Greeting Fix](https://www.nexusmods.com/baldursgate3/mods/12845)
 - [Vampire Lord Astarion - Epilogue Party Affection Dialog](https://www.nexusmods.com/baldursgate3/mods/12475)
@@ -55,7 +66,7 @@
 ### Class, spell and feat mods:✨
 
 - [Expansion](https://www.nexusmods.com/baldursgate3/mods/279)
-- [Automated Summons](https://www.nexusmods.com/baldursgate3/mods/10922) swapped to `SE`.
+- [Automated Summons](https://www.nexusmods.com/baldursgate3/mods/10922) swapped to `SE`
 - [Valkrana's Skeleton Crew](https://www.nexusmods.com/baldursgate3/mods/4496)
 - [Valkrana's Skeleton Emporium](https://www.nexusmods.com/baldursgate3/mods/5808)
 - [Commoner Class](https://www.nexusmods.com/baldursgate3/mods/12581)
@@ -71,7 +82,7 @@
 
 ### Other mods:🔍
 
-- [DIQ Patches](https://www.nexusmods.com/baldursgate3/mods/9095) `Dyes, Clothing, Nerfs, Misc, Companions, IWT`.
+- [DIQ Patches](https://www.nexusmods.com/baldursgate3/mods/9095) `Dyes`; `Clothing`; `Nerfs`; `Misc`; `Companions`; `IWT`
 - [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639) \
   HP bug fixed
 - [Unlocked Unarmed Strike](https://www.nexusmods.com/baldursgate3/mods/1345)
@@ -79,7 +90,7 @@
 - [Beast and Bow - Ranger Equipment](https://www.nexusmods.com/baldursgate3/mods/12016)
 - [Faith and Fortitude - Cleric Equipment](https://www.nexusmods.com/baldursgate3/mods/9415)
 - [Dark Urge Banter Dialogue Fixes](https://www.nexusmods.com/baldursgate3/mods/12683)
-- [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) Swapped to `Scaling - Vova's Edition`.
+- [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) Swapped to `Scaling - Vova's Edition`
 - [Better Target Info](https://www.nexusmods.com/baldursgate3/mods/3269)
 - [Mod Manager Fixes and Tweaks](https://www.nexusmods.com/baldursgate3/mods/11954)
 - [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162)
@@ -95,11 +106,11 @@
 - [Gothyanki Gear](https://www.nexusmods.com/baldursgate3/mods/5485)
 - [Ghouls Customization Compendium](https://www.nexusmods.com/baldursgate3/mods/2409)
 - [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274)
-- [Jerinski's Heads for the Short Lads](https://www.nexusmods.com/baldursgate3/mods/3695) + `UTAV Patch`.
+- [Jerinski's Heads for the Short Lads](https://www.nexusmods.com/baldursgate3/mods/3695) + `UTAV Patch`
 - [Veils of Faerun](https://www.nexusmods.com/baldursgate3/mods/8629)
 - [Saer's Horns](https://www.nexusmods.com/baldursgate3/mods/1833)
 - [Alternate Horns for Tieflings](https://www.nexusmods.com/baldursgate3/mods/1226) `AIO`
-- [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patch 7 - Patches for CC Races`.
+- [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patch 7 - Patches for CC Races`
 
 ### Updated optional mods: 🔧
 

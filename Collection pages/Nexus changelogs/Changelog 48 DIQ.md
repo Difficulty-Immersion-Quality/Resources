@@ -9,8 +9,29 @@
 - You will probably have to hit "Randomise Appearance" to change your character's appearance through the mirror. Adding beards to elves caused the crash.
 - If you're having problems with extra attacks not triggering correctly you can remove [Extra Attack Compatibility (EAC)](https://www.nexusmods.com/baldursgate3/mods/1981) or toggle Lethal Attacks off and on again constantly.
 - You will have to use the "-continueGame" launch parameter to load your game. You can enter this into your Steam/GOG/BG3MM launch settings, instructions in the [Discord](https://discord.com/invite/baldursgoonsacks) under **"Troubleshooting"** in the thread **"Loading save with missing mods"**.
-- Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj), view the [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
+- Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj).
 - I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE PRIOR TO UPDATING! If you do not you may crash on loading in at worst, at best other issues may arise, or you simply won't have access to new features.
+
+***
+
+# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+
+- [More Penises](https://www.nexusmods.com/baldursgate3/mods/3560) + `Smoother Penises`\
+  Physics not currently supported, and the textures are bugged out.
+- [Plus Cosmetics - Voss' Hair](https://www.nexusmods.com/baldursgate3/mods/3969) \
+  Hairstyle is already a vanilla option.
+- [Lightning's Hairstyle](https://www.nexusmods.com/baldursgate3/mods/3836) \
+  Nexus page taken down.
+- [V's Hairstyle](https://www.nexusmods.com/baldursgate3/mods/4316) \
+  Nexus page taken down.
+- [Thomas the Tank Engine](https://www.nexusmods.com/baldursgate3/mods/4109) \
+  Nexus page taken down.
+- [Plus Cosmetics - Gale's Beard](https://www.nexusmods.com/baldursgate3/mods/3993) \
+  These add beards to elves, which causes crashes when selecting "Randomise Appearance".
+- [Plus Cosmetics - Elminster's Beard](https://www.nexusmods.com/baldursgate3/mods/3850)
+- [Plus Cosmetics - Ketheric's Beard](https://www.nexusmods.com/baldursgate3/mods/3040)
+- [Tav's Hair Mixer](https://www.nexusmods.com/baldursgate3/mods/3854) \
+  The latest version is not included, this is 1.3 not 2.0. As that's what was in the collection previously.
 
 ***
 

@@ -86,6 +86,16 @@
   If your guardian is a dragonborn you probably ought to keep this for the duration of your playthrough.
 - [Moonrise Towers Tadpole Cargo Dialogue Bug Fix](https://www.nexusmods.com/baldursgate3/mods/8015)
 
+### Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+
+- [The Fathomless Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/2724) + `FathomlessPlunge(6.0.0)`
+- [The Genie Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/2895) + `GenieWarlock_ToggledWrath(1.0.0)`
+- [The Star Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/17843)
+- [Veenab Homebrew and 5e Spells](https://www.nexusmods.com/baldursgate3/mods/14824) `VBT_Spells(1.2.7)`; `VBT_Spells5e(1.2.7)`; `VBT_Scrolls(1.2.6)`; `VBT_Scrolls5e(1.2.6)`
+- [Veenab Library](https://www.nexusmods.com/baldursgate3/mods/11461) \
+  ❗️Use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) on both included files. `VBT_Resource`; `VBT_Toolkit_c11543b5-10b6-3be8-7322-d8fc739b32d4`, or whatever they actually display as in the [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) interface, will update.
+- [Blackguard Smite Bonus Action Removal Patch](https://www.nexusmods.com/baldursgate3/mods/17349)
+
 ***
 
 # Added 📦

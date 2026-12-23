@@ -65,10 +65,6 @@
   ❗️Use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) on both included files. `VBT_Resource`; `VBT_Toolkit_c11543b5-10b6-3be8-7322-d8fc739b32d4`, or whatever they actually display as in the [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) interface, will update.
 - [Blackguard Smite Bonus Action Removal Patch](https://www.nexusmods.com/baldursgate3/mods/17349)
 
-### Moved from [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf): 🗑
-
--
-
 ### Moved from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 🗑
 
 - [Malus head and drip](https://www.nexusmods.com/baldursgate3/mods/6447) `Malus head UT version`; `Uv drip more like surgeon's drip`.\

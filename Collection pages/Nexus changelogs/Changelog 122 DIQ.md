@@ -12,21 +12,37 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- View the [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
+- [Unlocked Unarmed Strike](https://www.nexusmods.com/baldursgate3/mods/1345) \
+  No clue what's going on with this mod, but it's not working rn I tried multiple versions. If not updated shortly will likely just make my own.
+- [Bags of Sorting - Bean's Preset with auto-sort function](https://www.nexusmods.com/baldursgate3/mods/2797) \
+  Replaced, has an issue with enabling weapon stacking when that's the role of other mods.
+- [Universal Max Stack](https://www.nexusmods.com/baldursgate3/mods/4359) \
+  Since Patch #7 there's been no stack count icon for items which aren't traditionally stackable, primarily noticed with weapons.
+- [DIQ Patches - Dye Treasure Tables](https://www.nexusmods.com/baldursgate3/mods/8935) \
+  I've merged them with DIQ Miscellaneous Item Patches from [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095).
+- [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `DIQ Extras Clothing Patches`\
+  have been merged with `DIQ Clothing Patches`.
+- [Non-Lethal Ranged Attacks and Spells](https://www.nexusmods.com/baldursgate3/mods/9977) \
+  made redundant by my new mod [Bonk Enhanced - Knocked Out Failsafe - Non-Lethal Attacks and Damage Overhaul](https://www.nexusmods.com/baldursgate3/mods/13727).
+- [Save Alfira](https://www.nexusmods.com/baldursgate3/mods/12709) \
+  made redundant by [Always Save Alfira](https://www.nexusmods.com/baldursgate3/mods/13740).
+- [Approval Rate Customizer](https://www.nexusmods.com/baldursgate3/mods/13459) \
+  the implementation keeps being mistaken as a terrible bug by users when it's not, so we'll go with [Approval Tweaks](https://www.nexusmods.com/baldursgate3/mods/644) for the moment.
 
 ***
 
 # Moved 📨
 
-### Added from:
+### Moved to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) from [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
-- [Scribe - Mouseover Inspector](https://www.nexusmods.com/baldursgate3/mods/9200)
+- [Scribe - Mouseover Inspector](https://www.nexusmods.com/baldursgate3/mods/9200) \
+  Despite the listed SE v21 requirement in BG3MM, and the SE console errors, it's not actually a problem.
 
 ### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
 
 - [Lich Feats](https://www.nexusmods.com/baldursgate3/mods/13540)
 
-### Added from:
+### Moved to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
 
 - [Homebrew Spells](https://www.nexusmods.com/baldursgate3/mods/473)
 - [Homebrew Spells Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/8003)

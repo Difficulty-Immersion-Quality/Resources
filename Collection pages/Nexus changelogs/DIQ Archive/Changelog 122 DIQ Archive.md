@@ -17,14 +17,6 @@
 - [Save Alfira](https://www.nexusmods.com/baldursgate3/mods/12709) made redundant by [Always Save Alfira](https://www.nexusmods.com/baldursgate3/mods/13740).
 - [Approval Rate Customizer](https://www.nexusmods.com/baldursgate3/mods/13459) the implementation keeps being mistaken as a terrible bug by users when it's not, so we'll go with [Approval Tweaks](https://www.nexusmods.com/baldursgate3/mods/644) for the moment.
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
-
--
-
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
-
--
-
 ***
 
 ### Moved back to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) from [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑

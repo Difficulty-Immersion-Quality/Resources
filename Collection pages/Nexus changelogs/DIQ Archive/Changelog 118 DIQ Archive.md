@@ -14,10 +14,6 @@
 - [Halsin's Salon](https://www.nexusmods.com/baldursgate3/mods/2481) `EA Halsin Tattoo Colour`. Causes a neck seam to appear when used with [Jax' Companion Edits - Halsin](https://www.nexusmods.com/baldursgate3/mods/13424)
 - [Initiative Variants](https://www.nexusmods.com/baldursgate3/mods/1247) D6. Replaced by [Initiative Variants](https://www.nexusmods.com/baldursgate3/mods/1247) `MCM - A`.
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
-
--
-
 ### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
 
 - [Satan's Splendid Spectacles For Lokelani's Seth's Glasses (MCM)](https://www.nexusmods.com/baldursgate3/mods/11908) the culprit of flickering equipment on save and character swap.

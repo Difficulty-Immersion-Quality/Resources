@@ -6,8 +6,6 @@
 
 ***
 
-## Moved from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🗑
-
 ### Visuals:
 
 - [XS Sporty Sexy Map for UTAV - KAVT](https://www.nexusmods.com/baldursgate3/mods/8413) `XS Sporty Sexy Map BG3 - KAVT`.\
@@ -97,15 +95,3 @@
   ❗️Require use of [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for mid-playthrough updating.\
   It's under moderation review as of this WIP changelog and will only be in the archive if it becomes available again.\
   Community drama and moderation review aside, dialogue mods are compatibility hell and it's way less work for me to just not support this mod.
-
-## Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
-
--
-
-## Moved from [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf): 🗑
-
--
-
-## Moved from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 🗑
-
--

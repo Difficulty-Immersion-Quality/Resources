@@ -6,12 +6,22 @@
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
-- Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog), view the [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
+- Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
 - Loot highlighting is now a toggle.
 - Dodge may not be on your hotbar when you load in, check your spellbook.
 - Remove [Extra Attack Compatibility (EAC)](https://www.nexusmods.com/baldursgate3/mods/1981) if you are having issues with extra attacks triggering. I'll be uploading a fixed version for next revision.
 - Please read about the optional mods found under _"8. Optional, Archived & Future Mods"_ before installing them.
 - I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE PRIOR TO UPDATING! If you do not you may crash on loading in at worst, at best other issues may arise, or you simply won't have access to new features.
+
+***
+
+# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+
+- [Modular Highlight Tooltip](https://www.nexusmods.com/baldursgate3/mods/1373) \
+  It's no longer needed with the introduction of [Improved World Tooltips](https://www.nexusmods.com/baldursgate3/mods/5342) in the main collection.
+- [stop hotbar reset for alternate forms](https://www.nexusmods.com/baldursgate3/mods/3204) \
+  in need of updates.
+- Enhanced World Tooltips would also be in this archive but it's been under moderation review for a few days, making it inaccessible.
 
 ***
 

@@ -11,7 +11,21 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- View archive.
+- [Tav's tent in Act II Camp - Last Light (Haven Beach)](https://www.nexusmods.com/baldursgate3/mods/12846) \
+  **WARNING:** If you've loaded this camp in your playthrough keep this mod installed, it won't harm you to keep it for the duration of the playthrough.
+- [Redesigned Tent - Shadowheart](https://www.nexusmods.com/baldursgate3/mods/12965)
+- [Redesigned Tent - Halsin](https://www.nexusmods.com/baldursgate3/mods/12964)
+- [Redesigned Tent - Wyll](https://www.nexusmods.com/baldursgate3/mods/12963)
+- [Redesigned Tent - Astarion](https://www.nexusmods.com/baldursgate3/mods/12701)
+- [Redesigned Tent - Karlach](https://www.nexusmods.com/baldursgate3/mods/12700)
+- [Redesigned Tent - Gale](https://www.nexusmods.com/baldursgate3/mods/12698)
+- [Redesigned Tent - Laezel](https://www.nexusmods.com/baldursgate3/mods/12697)
+- [Fey Wanderer - Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/3710) \
+  replaced
+- [OneDnD Spells - Starry Wisp Cantrip](https://www.nexusmods.com/baldursgate3/mods/5355) \
+  replaced
+- [Patch for Fathomless Warlock](https://www.nexusmods.com/baldursgate3/mods/6907) beyond redundant\
+  All the following are replaced and redundant
 
 ***
 
@@ -84,17 +98,17 @@
 - [Mass Unsummon](https://www.nexusmods.com/baldursgate3/mods/5870)
 - [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639)
 - [Valkrana's Undead Encounters](https://www.nexusmods.com/baldursgate3/mods/9024)
-- [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224) `Audio`.
+- [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224) `Audio`
 - NPC Visual Overhaul (WIP) - NPC VO All included files.
 - [Fade's Equipment Distribution (FED)](https://www.nexusmods.com/baldursgate3/mods/13824) Swapped to SE.
 - [Beast and Bow - Ranger Equipment](https://www.nexusmods.com/baldursgate3/mods/12016)
-- [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) + `Nerfs`.
-- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Misc Patches`.
+- [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) + `Nerfs`
+- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Misc Patches`
 - [Goon's Passive Library for Combat Extender](https://www.nexusmods.com/baldursgate3/mods/12834)
-- [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274) + `UTAV Patch`.
+- [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274) + `UTAV Patch`
 - [hijimare hairs](https://www.nexusmods.com/baldursgate3/mods/13881)
 - [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524)
-- [Highlight Everything Revised Addons](https://www.nexusmods.com/baldursgate3/mods/12078) `Everything Else`.
+- [Highlight Everything Revised Addons](https://www.nexusmods.com/baldursgate3/mods/12078) `Everything Else`
 - [Awakened Blood of Lathander](https://www.nexusmods.com/baldursgate3/mods/12628)
 - [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193)
 - [Clean and Furnished Camp - Lower City (Slums) - Act III](https://www.nexusmods.com/baldursgate3/mods/13137)

@@ -15,15 +15,24 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- View the [Archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
+- [Visible Shields](https://www.nexusmods.com/baldursgate3/mods/492)
+- [That Unsightly Mole - A Very Subtle Astarion Edit](https://www.nexusmods.com/baldursgate3/mods/1613)
+- [New eye colours (and blindness for all eyes)](https://www.nexusmods.com/baldursgate3/mods/2072) `BLOODSHOT`; `FANTASY`
+- [Beholder Tattoo Replacement](https://www.nexusmods.com/baldursgate3/mods/3389)
+- [Custom Subclass Icon and Compatibility Framework Fixes](https://www.nexusmods.com/baldursgate3/mods/4117) `Stone Sorcery`
+- [Spell List Combiner Revised](https://www.nexusmods.com/baldursgate3/mods/6394)
+- [Immersive Reading](https://www.nexusmods.com/baldursgate3/mods/7704) `Books Only`
 
 ***
 
 # Moved 📨
 
 ### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
-
-- View the [Extras changelog](https://next.nexusmods.com/baldursgate3/collections/k3zucg?tab=changelog).
+- [Blossom's Unique Presets](https://www.nexusmods.com/baldursgate3/mods/8560)
+- [Blossom's Presets](https://www.nexusmods.com/baldursgate3/mods/8317) \
+  Old versions.
+- [Half-Tiefs - Flora and Fauna (Custom Horn Pack)](https://www.nexusmods.com/baldursgate3/mods/8871)
+- [keysuspect's Hair Edits](https://www.nexusmods.com/baldursgate3/mods/5825)
 
 ### Moved to optional mods: 💯
 

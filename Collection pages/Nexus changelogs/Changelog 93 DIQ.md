@@ -16,6 +16,13 @@
 
 ***
 
+# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+
+- [Makeups for Minthara and dirt remove](https://www.nexusmods.com/baldursgate3/mods/1795) `Main`; `BG3 Loose`\
+  Broken with Vortex 1.1.
+
+***
+
 # Moved 📨
 
 ### Moved to optional mods: 💯

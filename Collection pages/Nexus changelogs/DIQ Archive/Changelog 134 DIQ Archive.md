@@ -30,10 +30,6 @@
 - [5e Sharpshooter - Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/14161)
 - [5e Primeval Guardian - Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/14686)
 
-### Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
-
--
-
 ***
 
 ### Mods pending updates for return to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):

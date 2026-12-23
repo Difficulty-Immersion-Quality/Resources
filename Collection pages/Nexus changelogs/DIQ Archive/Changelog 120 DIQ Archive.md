@@ -11,14 +11,6 @@
 - [Celestial Warlock](https://www.nexusmods.com/baldursgate3/mods/1567)
 - [Infestation - 5e cantrip](https://www.nexusmods.com/baldursgate3/mods/6631)
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
-
--
-
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
-
--
-
 ***
 
 ### Mods pending updates for return to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):

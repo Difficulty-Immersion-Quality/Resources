@@ -31,7 +31,7 @@
 - I have limited time, and have spent an absurd amount of it on DIQ, this would give me time back
 - The userbase in the Discord will be playing a much similar game, instead of getting build recommendations for mods they don't have installed etc. causing a fractured social experience instead of everyone just playing DIQ as intended
 - It's harder to gauge where difficulty should be for the list, when 50% of the userbase has a bunch of unintended OP crap, it robs me of good feedback
-- People can just add a class mod or whatever and come to ⁠❗**_bg3-modified-list-help_** because it's generally not rocket science to add them, with few exceptions
+- People can just add a class mod or whatever and come to ❗**_bg3-modified-list-help_** because it's generally not rocket science to add them, with few exceptions
 - Realistically the addon packs were a recycling bin for crap I no longer wanted, then just became a dumping ground for things others may find cool that didn't seem like they would set the list on fire; I have no passion for them at all.
 
 g

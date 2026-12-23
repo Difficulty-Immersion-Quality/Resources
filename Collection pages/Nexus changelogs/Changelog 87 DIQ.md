@@ -68,14 +68,14 @@
 - [Raphael's Outfit as Camp Clothing](https://www.nexusmods.com/baldursgate3/mods/5326)
 - [Druid Wildshape Items - Weapons Armor and more gear](https://www.nexusmods.com/baldursgate3/mods/4535)
 - [Elven Weaponry - Academy Robes](https://www.nexusmods.com/baldursgate3/mods/8137)
-- [Elven Weaponry - Longbows](https://www.nexusmods.com/baldursgate3/mods/4246) + `Remove Keen Eye`.
-- [Elven Weaponry - Katana](https://www.nexusmods.com/baldursgate3/mods/4145) + `Friendly`.
+- [Elven Weaponry - Longbows](https://www.nexusmods.com/baldursgate3/mods/4246) + `Remove Keen Eye`
+- [Elven Weaponry - Katana](https://www.nexusmods.com/baldursgate3/mods/4145) + `Friendly`
 - [Elven Weaponry - Blades](https://www.nexusmods.com/baldursgate3/mods/4073)
 - [Fancy noble gear](https://www.nexusmods.com/baldursgate3/mods/5397)
 - [Secret Scrolls for 5e Spells](https://www.nexusmods.com/baldursgate3/mods/2145)
 - [JWL Deck of Many Things](https://www.nexusmods.com/baldursgate3/mods/7820)
-- [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) `Races` & `VFX`.
-- [Unique Tav Custom Appearance](https://www.nexusmods.com/baldursgate3/mods/2754) `PAK`.
+- [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) `Races` & `VFX`
+- [Unique Tav Custom Appearance](https://www.nexusmods.com/baldursgate3/mods/2754) `PAK`
 - [P4 Custom Eye Colours](https://www.nexusmods.com/baldursgate3/mods/423)
 - [Demon Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/4974)
 - [Neon's Assorted Hairs](https://www.nexusmods.com/baldursgate3/mods/4507)

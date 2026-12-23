@@ -6,15 +6,9 @@
 
 ***
 
-## Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
-
 ### Spells:✨
 
 - [RandoRuda's Repertoire of Random Requests](https://www.nexusmods.com/baldursgate3/mods/5862) `Spell List - Circle Shepherd Spells for others`. (1.0.0.0)
-
-### Feats:💪
-
--
 
 ### Classes and class features:📊
 
@@ -45,14 +39,6 @@
 
 - [Yield to Temptation - Tutorial Chest Anti-Cheat](https://www.nexusmods.com/baldursgate3/mods/4913) (1.0.0) \
   Did my own overwrite in DIQ Misc Patches with blackjack and hookers. People removing this mod and causing themselves issues with a non-functional tutorial level is just not something I ever want to see again. Now there's a couple injury kits and a rez scroll in there too, will probably add some other things in the future.
-
-### Dialogue and cutscenes:🤗
-
--
-
-### UI:💻
-
--
 
 ### Visuals:📸
 

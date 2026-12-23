@@ -11,7 +11,8 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Please read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) for important removals.
+- [Wyll's True Bloodstone Eye](https://www.nexusmods.com/baldursgate3/mods/5636) \
+  Version A replaced by version C.
 
 ***
 

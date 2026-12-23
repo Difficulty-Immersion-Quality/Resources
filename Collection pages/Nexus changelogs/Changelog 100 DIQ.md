@@ -65,7 +65,7 @@
 ### Other mods:🔍
 
 - [Hardcore Help](https://www.nexusmods.com/baldursgate3/mods/10340)
-- [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `Nerfs`.
+- [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `Nerfs`
 - [DIQ Patches - Dye Treasure Tables](https://www.nexusmods.com/baldursgate3/mods/8935)
 - [Goon's Loading Screen Hints](https://www.nexusmods.com/baldursgate3/mods/7644)
 - [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)

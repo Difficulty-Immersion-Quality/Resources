@@ -13,20 +13,6 @@
   The two above mods have alleged ties to multiplayer funkiness, but what doesn't on Patch #7. At the end of the day it's 2 pak files that save such a marginal amount of time, I don't think it's a huge loss.
 - [Viconia and Sarevok head replacement WIP](https://www.nexusmods.com/baldursgate3/mods/8751) Swapped from `Viconia and Sarevok head replacement` to `Sarevok head replacement`.
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
-
--
-
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
-
--
-
-***
-
-### Moved back to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) from [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
-
--
-
 ***
 
 ### Mods pending updates for return to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):

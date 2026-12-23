@@ -16,7 +16,18 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- View the archive.
+- [Nath Interesting Drow](https://www.nexusmods.com/baldursgate3/mods/2167)
+- [A Tent for Tav](https://www.nexusmods.com/baldursgate3/mods/12220)
+- [HD Hair and Beards v1.1.1 (.PAK NOW AVAILABLE)](https://www.nexusmods.com/baldursgate3/mods/3496)
+- [Hexblade Subclass and New Invocations (Separate Mods)](https://www.nexusmods.com/baldursgate3/mods/1100) + `Hexblade Invocations`
+
+***
+
+# Moved 📨
+
+### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
+
+- [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763)
 
 ***
 
@@ -74,7 +85,7 @@
 
 ### Other mods:🔍
 
-- [DIQ Patches](https://www.nexusmods.com/baldursgate3/mods/9095) `Dyes`; `Clothing`; `Nerfs`; `Misc`.
+- [DIQ Patches](https://www.nexusmods.com/baldursgate3/mods/9095) `Dyes`; `Clothing`; `Nerfs`; `Misc`
 - [Hardcore Help](https://www.nexusmods.com/baldursgate3/mods/10340)
 - [Bloodless Begone](https://www.nexusmods.com/baldursgate3/mods/4520)
 - [Lathander's Armory](https://www.nexusmods.com/baldursgate3/mods/4711)
@@ -87,12 +98,12 @@
 - [Auto Send Food To Camp](https://www.nexusmods.com/baldursgate3/mods/6086)
 - [Advanced Character Sheet (ACS)](https://www.nexusmods.com/baldursgate3/mods/6458)
 - [Better Tooltips](https://www.nexusmods.com/baldursgate3/mods/6324)
-- [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597) + `Lodestones Icons Addon`.
+- [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597) + `Lodestones Icons Addon`
 - [Mod Manager Fixes and Tweaks](https://www.nexusmods.com/baldursgate3/mods/11954)
 - [Gothyanki Gear](https://www.nexusmods.com/baldursgate3/mods/5485)
 - [Boring Dyes](https://www.nexusmods.com/baldursgate3/mods/3444)
 - [Concept Art Styled Withers](https://www.nexusmods.com/baldursgate3/mods/5437)
-- [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) + added `Apikusis`.
+- [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) + added `Apikusis`
 - The following 2 mods are now 2 files.
 
 Jerinski's Masc Gith Heads + `Patch for Unique Tav or Kaz Virtual Tav`.
@@ -104,7 +115,7 @@ Jerinski's Heads for the Short Lads + `Patch for Unique Tav or Kaz Virtual Tav`.
 - [Ghouls Simple Braid and Ponytail Hairstyle](https://www.nexusmods.com/baldursgate3/mods/6679)
 - [Jerinski's Alt Hairs](https://www.nexusmods.com/baldursgate3/mods/4163)
 - [P4 Bangs Bangs Everywhere](https://www.nexusmods.com/baldursgate3/mods/4681)
-- [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patches_for_VFX_Heads`.
+- [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patches_for_VFX_Heads`
 
 ### Updated optional mods: 🔧
 

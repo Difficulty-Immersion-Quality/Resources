@@ -19,6 +19,13 @@
 
 ***
 
+# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+
+- [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) is removed until it can be made compatible with [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312).\
+  The only feature you will be missing by from [Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376) without the [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) installed is armor types reducing movement speed. A compatibility patch will be available at some point, [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) will return.
+
+***
+
 # Added 📦
 
 - [Ranger's Leather Armor](https://www.nexusmods.com/baldursgate3/mods/5590)

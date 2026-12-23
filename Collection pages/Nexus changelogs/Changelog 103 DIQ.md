@@ -10,7 +10,24 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Stuff, read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
+- [Expansion (with Bladesinger) Level 13-20 (Configurable)](https://www.nexusmods.com/baldursgate3/mods/279) `Expansion XP`\
+  Redundant.
+- [Psi Warrior](https://www.nexusmods.com/baldursgate3/mods/2859) \
+  replaced by [5e Psi Warrior - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/11413)
+- [Wolf's Goth Hair Colors](https://www.nexusmods.com/baldursgate3/mods/4440)
+- [Wolf's Candy Floss Hair Colors](https://www.nexusmods.com/baldursgate3/mods/4188)
+- [Wolf's Sunset Dreams Hair Colors](https://www.nexusmods.com/baldursgate3/mods/4283)
+- [OneDnD Modules - Wizard](https://www.nexusmods.com/baldursgate3/mods/9661) \
+  Main file
+
+***
+
+# Moved 📨
+
+### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+
+- [Yogurt Heads - Half Orc and Elf Presets](https://www.nexusmods.com/baldursgate3/mods/4213)
+- [Some Heads For Bodytype 2](https://www.nexusmods.com/baldursgate3/mods/928) + `heads_bodytype4`
 
 ***
 

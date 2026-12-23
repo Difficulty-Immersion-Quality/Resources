@@ -14,6 +14,11 @@
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - Nothing of consequence.
+- [No Intro](https://www.nexusmods.com/baldursgate3/mods/680)
+- [No Press Any Key Menu](https://www.nexusmods.com/baldursgate3/mods/745) \
+  The two above mods have alleged ties to multiplayer funkiness, but what doesn't on Patch #7. At the end of the day it's 2 pak files that save such a marginal amount of time, I don't think it's a huge loss.
+- [Viconia and Sarevok head replacement WIP](https://www.nexusmods.com/baldursgate3/mods/8751) \
+  Swapped from `Viconia and Sarevok head replacement` to `Sarevok head replacement`.
 
 ***
 

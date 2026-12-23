@@ -6,8 +6,6 @@
 
 ***
 
-## Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
-
 ### Spells:✨
 
 - [RandoRuda's Repertoire of Random Requests](https://www.nexusmods.com/baldursgate3/mods/5862) `Spell List - Tasha's Mind Whip for Warlocks` (1.0.0.1)\

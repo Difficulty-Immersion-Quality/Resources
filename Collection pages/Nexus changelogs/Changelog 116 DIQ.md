@@ -11,6 +11,18 @@
 
 ***
 
+# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+
+- [DIQ Loading Screen Hints](https://www.nexusmods.com/baldursgate3/mods/7644) \
+  Main file replaced with `Goon's Immersive Hints`.
+
+### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+
+- [Marauder (Rogue Subclass)](https://www.nexusmods.com/baldursgate3/mods/12384) \
+  You will have to respec out of this class entirely, no CF support and breaks Rogue multiclassing not sure how I missed this prior to adding it.
+
+***
+
 # Moved 📨
 
 ### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔

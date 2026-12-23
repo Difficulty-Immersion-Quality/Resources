@@ -14,11 +14,6 @@
 - [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639) `MMM Zero Exp`. Many complain about it, the curve hasn't been adjusted but it will be with feedback, and math.
 - [Misc Little Mods](https://www.nexusmods.com/baldursgate3/mods/6137) `Little Spell List Patches - Shadowheart Cantrip - Night Piercer Compatibility`. Redundant.
 - [Valkrana's Spellbook - 12 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Revert Glow-in-the-Dark VFX`. It shouldn't be needed for those fringe cases anymore, the VFX is now all custom and new.
--
-
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
-
--
 
 ### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
 

@@ -16,10 +16,6 @@
 - [Fully Edited Level -1- Elfsong camp with separated beds and night-day cycle](https://www.nexusmods.com/baldursgate3/mods/13786)
 - [OneDnD Barbarian - Instinctive Pounce](https://www.nexusmods.com/baldursgate3/mods/8359) Redundant, Expansion has this included.
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
-
--
-
 ### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
 
 - [Half-Githyanki Heads](https://www.nexusmods.com/baldursgate3/mods/4444) removed and replaced by [Femme Githyanki Heads](https://www.nexusmods.com/baldursgate3/mods/14031) in the main collection.

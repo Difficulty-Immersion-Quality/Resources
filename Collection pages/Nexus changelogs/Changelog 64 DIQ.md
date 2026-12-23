@@ -11,6 +11,17 @@
 
 ***
 
+# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+
+- [Vanguard Class](https://www.nexusmods.com/baldursgate3/mods/3686) + `Charisma Variant`
+- [Critical Miss Has Consequences](https://www.nexusmods.com/baldursgate3/mods/1883)
+- [Point Blank Shot](https://www.nexusmods.com/baldursgate3/mods/1896)
+- [Balance Tweaks for Several Feats](https://www.nexusmods.com/baldursgate3/mods/3708)
+- [Hair With Long Bang Cover Eyes](https://www.nexusmods.com/baldursgate3/mods/2614) `FL Bang Horn`\
+  New versions will cause randomize appearance crashes.
+
+***
+
 # Added 📦
 
 - [Repelling Blast Fix](https://www.nexusmods.com/baldursgate3/mods/6034)

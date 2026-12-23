@@ -10,12 +10,6 @@
 
 - [Early Access Nautiloid](https://www.nexusmods.com/baldursgate3/mods/23007) (1.0.0.9)
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
-
--
-
 ### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm): 🗑
-
--
 
 Also removed a bunch of files I'll never care to see again.

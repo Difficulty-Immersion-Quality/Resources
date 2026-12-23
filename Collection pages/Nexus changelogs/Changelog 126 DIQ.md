@@ -12,7 +12,10 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Please read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) for important removals.
+- [Fully Edited Level -2- Last Light Inn camp V1 RED with a tent for Tav](https://www.nexusmods.com/baldursgate3/mods/13990)
+- [Fully Edited Level -1- Elfsong camp with separated beds and night-day cycle](https://www.nexusmods.com/baldursgate3/mods/13786)
+- [OneDnD Barbarian - Instinctive Pounce](https://www.nexusmods.com/baldursgate3/mods/8359) \
+  Redundant, Expansion has this included.
 
 ***
 

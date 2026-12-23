@@ -13,15 +13,24 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- View the [Archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
+- [Feats Extra](https://www.nexusmods.com/baldursgate3/mods/167) + `Addon_Valdacil`; `ORDERFEATS`\
+  **WARNING:** You must remove these feats through respec if they are in use.
+- [Shadow Sorcerer - Subclass](https://www.nexusmods.com/baldursgate3/mods/923) \
+  Respec out of this class.
+- [Less Veins on Face](https://www.nexusmods.com/baldursgate3/mods/1961)
+- [Illithid Eye Effect Remover](https://www.nexusmods.com/baldursgate3/mods/4732)
+- [More Piercing Combos](https://www.nexusmods.com/baldursgate3/mods/8689)
+- [Origin's Gods](https://www.nexusmods.com/baldursgate3/mods/6305) \
+  Replaced with `Origin Gods AEE`.
 
 ***
 
 # Moved 📨
 
 ### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
-
-- View the [Extras changelog](https://next.nexusmods.com/baldursgate3/collections/k3zucg?tab=changelog).
+- [Half-Githyanki Heads](https://www.nexusmods.com/baldursgate3/mods/4444)
+- [Leyline Leila's Loops And Swirls Piercing Mod](https://www.nexusmods.com/baldursgate3/mods/5934)
+- [Luneo's Horns](https://www.nexusmods.com/baldursgate3/mods/8084)
 
 ### Moved from optional mods to main list: 💯
 

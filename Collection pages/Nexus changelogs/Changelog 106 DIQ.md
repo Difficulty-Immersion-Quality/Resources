@@ -13,7 +13,15 @@
 
 - [Monk - Way of the Kensei Subclass Standalone](https://www.nexusmods.com/baldursgate3/mods/3332) \
   Respec out of this class.
-- View the [Archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) for more.
+- [Weapon Skills While Dual Wield](https://www.nexusmods.com/baldursgate3/mods/836) \
+  Compatibility issues, I'll be looking at doing my own implementation of mods like this through SE or something.
+- [Purchasable Camp Clothes and Underwear](https://www.nexusmods.com/baldursgate3/mods/1426)
+- [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398)
+- [Add Unarmed Attacks to Savage Attacker and Savage Attacks](https://www.nexusmods.com/baldursgate3/mods/2473) \
+  Feat.
+- [Shadowheart's Tattoos](https://www.nexusmods.com/baldursgate3/mods/6541) `Lighter Version`
+- [Blossom's Unique Presets](https://www.nexusmods.com/baldursgate3/mods/8560) `Vol.1 - Blossom's Unique Presets`
+- [Blossom's Presets](https://www.nexusmods.com/baldursgate3/mods/8317) `Presets`; `Presets Revamped`
 
 ***
 

@@ -11,9 +11,18 @@
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Please read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) for important removals.
 - [Ajax's Degreaser](https://www.nexusmods.com/baldursgate3/mods/14194) \
   Gotta hit this with [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) prior to updating.
+- [5e Fey Wanderer - Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/13959) \
+  Swapped to the `CompanionAISafe` version.
+- [Start with Oathbreaker Unlocked](https://www.nexusmods.com/baldursgate3/mods/12052) \
+  Not worth having until the event for the Oathbreaker dude can be implemented.
+- [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639) `MMM Zero Exp`\
+  Many complain about it, the curve hasn't been adjusted but it will be with feedback, and math.
+- [Misc Little Mods](https://www.nexusmods.com/baldursgate3/mods/6137) `Little Spell List Patches - Shadowheart Cantrip - Night Piercer Compatibility`\
+  Redundant.
+- [Valkrana's Spellbook - 12 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Revert Glow-in-the-Dark VFX`\
+  It shouldn't be needed for those fringe cases anymore, the VFX is now all custom and new.
 
 ***
 

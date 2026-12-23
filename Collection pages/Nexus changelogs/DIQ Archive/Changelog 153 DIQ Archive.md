@@ -6,8 +6,6 @@
 
 ***
 
-## Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
-
 ### Gameplay:🧌
 
 - [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Remove_Toggle_Corpse_Requirements_ADPP` (2.0)\

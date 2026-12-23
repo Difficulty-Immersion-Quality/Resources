@@ -24,6 +24,36 @@
 ### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
 
 - Basically all of [Kharneth](https://next.nexusmods.com/profile/kharneth/mods?gameId=3474)'s mods (Elven Weaponry etc.) are being moved. You will need this addon collection for existing saves, otherwise use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) to remove them all. (Transmogged items will not be uninstalled properly.)
+- [Elven Weaponry - Smithing Kit](https://www.nexusmods.com/baldursgate3/mods/4549) `Elven_Weaponry_Smithing_Kit`
+- [Elven Weaponry - Longbows and Quivers](https://www.nexusmods.com/baldursgate3/mods/4246) + `Remove Keen Eye`
+- [Elven Weaponry - Wands](https://www.nexusmods.com/baldursgate3/mods/5458) + `Remove ASI`
+- [Elven Weaponry - Shortbows](https://www.nexusmods.com/baldursgate3/mods/5669)
+- [Elven Weaponry - Spears](https://www.nexusmods.com/baldursgate3/mods/4944)
+- [Elven Weaponry - Katana](https://www.nexusmods.com/baldursgate3/mods/4145) + `Friendly`
+- [Elven Weaponry - Blades](https://www.nexusmods.com/baldursgate3/mods/4073)
+- [Elven Weaponry - Axes](https://www.nexusmods.com/baldursgate3/mods/10688)
+- [Elven Weaponry - Daggers and Shortswords](https://www.nexusmods.com/baldursgate3/mods/6017)
+- [Elven Weaponry - Needle of the Outlaw Rogue](https://www.nexusmods.com/baldursgate3/mods/6117)
+- [Elven Weaponry - Glaives](https://www.nexusmods.com/baldursgate3/mods/6639)
+- [Elven Weaponry - Chainmail](https://www.nexusmods.com/baldursgate3/mods/4489)
+- [Elven Weaponry - Ranger Armor](https://www.nexusmods.com/baldursgate3/mods/6384)
+- [Elven Weaponry - Phoenix and Valkyrie](https://www.nexusmods.com/baldursgate3/mods/6923)
+- [Elven Weaponry - Dryad](https://www.nexusmods.com/baldursgate3/mods/7405)
+- [Elven Weaponry - Academy Robes](https://www.nexusmods.com/baldursgate3/mods/8137)
+- [Elven Weaponry - Sword Dancer](https://www.nexusmods.com/baldursgate3/mods/9243)
+- [Elven Weaponry - Bladesinger](https://www.nexusmods.com/baldursgate3/mods/10090)
+- [Elven Weaponry - Rogue](https://www.nexusmods.com/baldursgate3/mods/8588)
+- [Elven Weaponry - Paladin](https://www.nexusmods.com/baldursgate3/mods/10253)
+- [Dwarven Weaponry - Drakefire Flintlock](https://www.nexusmods.com/baldursgate3/mods/8797)
+- [Dwarven Weaponry - Steam Carbine](https://www.nexusmods.com/baldursgate3/mods/10614)
+- [Dwarven Weaponry - Kingsguard](https://www.nexusmods.com/baldursgate3/mods/11114)
+- [Dwarven Weaponry - Hammers](https://www.nexusmods.com/baldursgate3/mods/11379)
+- [Dwarven Weaponry - Battleaxes](https://www.nexusmods.com/baldursgate3/mods/10539)
+- [Drow Weaponry - Fencer](https://www.nexusmods.com/baldursgate3/mods/10873)
+- [Drow Weaponry - Greataxes](https://www.nexusmods.com/baldursgate3/mods/10595)
+- [Drow Weaponry - Hand Crossbows](https://www.nexusmods.com/baldursgate3/mods/11486)
+- [Drow Weaponry - Rapiers](https://www.nexusmods.com/baldursgate3/mods/5937)
+- [Wasteland Weaponry - Barbarian Armory](https://www.nexusmods.com/baldursgate3/mods/9762)
 
 ### Moved to optional mods: 💯
 

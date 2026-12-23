@@ -6,8 +6,6 @@
 
 ***
 
-## Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
-
 ### Classes and class features:📊
 
 - [The Undying Light - Warlock Subclass](https://www.nexusmods.com/baldursgate3/mods/9245) `The Undying Light 1.5.0` (1.5.0); `The Undying Light Great Old One Tag 1.1.0` (1.1.0)
@@ -88,7 +86,3 @@
 - [Geralt - Henry Cavill T2 and T4](https://www.nexusmods.com/baldursgate3/mods/16386) `ASTRL` (1.0)
 - [Yir'eh Head Preset](https://www.nexusmods.com/baldursgate3/mods/21900) `Yir'eh Head Preset (Glow Eyes)` (1.1.2)\
   We have universal automatic patchers (UAPs) for this stuff.
-
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm): 🗑
-
--

@@ -6,10 +6,22 @@
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
-- Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj), view the [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
+- Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj).
 - Hotfix 15 has fixed the issue preventing us from loading saves with missing mods! Workarounds are no longer needed!
 - [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037) is currently under "Moderation Review", and is not present in the collection.
 - I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE PRIOR TO UPDATING! If you do not you may crash on loading in at worst, at best other issues may arise, or you simply won't have access to new features.
+
+***
+
+# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+
+- [Baldur's Gate 3 Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141)
+- [True Elf Song Tavern Music Replacer](https://www.nexusmods.com/baldursgate3/mods/1550) \
+  Sadly not functional since Patch #5. Just gonna have to play the Dark Alliance tavern music through your web browser while in the Elfsong Tavern lmao.
+- [Compatibility Framework Legacy Support Patches](https://www.nexusmods.com/baldursgate3/mods/4131) a few Compatibility Framework patches are no longer needed, moving them here for now. More will be moved soon.\
+  `Ranger Drakewarden (KiderionLykon) CF Legacy Patch`\
+  `Warlock Pacts (Veenab) CF Legacy Patch`\
+  `Wizard Bladesinger (DiZ) CF Legacy Patch`
 
 ***
 

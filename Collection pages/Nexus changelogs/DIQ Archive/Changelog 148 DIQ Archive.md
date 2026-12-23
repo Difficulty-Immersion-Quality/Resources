@@ -13,10 +13,6 @@
 - [Shadowheart Cantrip Night Piercer](https://www.nexusmods.com/baldursgate3/mods/1560) `Night Piercer SE`.\
   Overpowered, too accessible, destroys class identity; and I kept saying I'd patch it but just never did, so it's yeeted for now.
 
-### Feats:💪
-
--
-
 ### Classes and class features:📊
 
 - [Smart Cunning Action](https://www.nexusmods.com/baldursgate3/mods/8906) `SmartCunningAction`.
@@ -86,10 +82,6 @@
 - [Elledwyn Hairstyles - Autosnapping hair with custom physics (WIP) - DELETED](https://www.nexusmods.com/baldursgate3/mods/17842) `Elledwyn Hairstyles (WIP)`.\
   Replaced by [Elledwyn Hairstyles (Reupload)](https://www.nexusmods.com/baldursgate3/mods/23172).
 
-### Other:🔍
-
--
-
 ### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
 
 - [No Crest for Dragonborn](https://www.nexusmods.com/baldursgate3/mods/13054) (1.0.0.4)
@@ -109,7 +101,3 @@
 - [Seadragon Assets DMH - Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/13660) (1.0.0.5)
 - [Seadragon Assets Rathgor - Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/13661) (1.0.0.4)
 - [DMH Assets Rathgor - Dark Urge Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/13726) (1.0.0.4)
-
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm): 🗑
-
--

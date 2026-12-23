@@ -24,6 +24,7 @@
 
 - [Meet Everdawn (head)](https://www.nexusmods.com/baldursgate3/mods/8799) \
   Updated too.
+- [New eye colours (and blindness for all eyes)](https://www.nexusmods.com/baldursgate3/mods/2072) `BLOODSHOT`
 
 ***
 

@@ -14,6 +14,8 @@
 
 - [Tadpole Dialogue Without Resting](https://www.nexusmods.com/baldursgate3/mods/2162)
 - [Long Rest Bugfix](https://www.nexusmods.com/baldursgate3/mods/1706)
+- [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) `Scaling - Vova's Edition`\
+  Swapped to the other version of Vova's hotbar.
 
 ***
 

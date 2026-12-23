@@ -115,7 +115,3 @@
 - [Ancient Jewelry](https://www.nexusmods.com/baldursgate3/mods/1425) `Roleplay`.
 - [Ancient Weaponry](https://www.nexusmods.com/baldursgate3/mods/4584) `Roleplay`.
 - [Master's Cloaks](https://www.nexusmods.com/baldursgate3/mods/3537) `Roleplay`.
-
-### Moved from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 🗑
-
--

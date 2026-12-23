@@ -20,7 +20,49 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 
 # Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- Read [archive changelog](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)!
+- [Everybody Dyes Unlimited Dyeing](https://www.nexusmods.com/baldursgate3/mods/936) \
+  Redundant.
+- [Permanent Weapon Bond](https://www.nexusmods.com/baldursgate3/mods/2673) \
+  Will be getting replaced by me next revision most likely, I have a mostly functional WIP that'll be the best QoL mod out for weapon enchants (probably).
+- [Seamless and Smooth Fem Gith Body Textures](https://www.nexusmods.com/baldursgate3/mods/2844) \
+  Replaced
+- [Balance Tweaks for Several Feats](https://www.nexusmods.com/baldursgate3/mods/3708) \
+  Replaced by [Feats Overhaul](https://www.nexusmods.com/baldursgate3/mods/15044) by [Cahooots](https://www.nexusmods.com/baldursgate3/users/50497581)
+- [Rebalance - Feats](https://www.nexusmods.com/baldursgate3/mods/5614) \
+  Replaced, same as above
+- [Rebalance - Nerfs](https://www.nexusmods.com/baldursgate3/mods/5712) \
+  Also replaced, but we're now just using the files for spells and common effects.
+- [Valuable Gemstones](https://www.nexusmods.com/baldursgate3/mods/5963) \
+  Math was weird
+- [Thrown Weapon Effects](https://www.nexusmods.com/baldursgate3/mods/7907) \
+  Replaced by my mod [Goon's Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126)
+- [Eldritch Knight Spellcasting Modifier UI BUGFIX](https://www.nexusmods.com/baldursgate3/mods/11966) \
+  Redundant
+- [The Great Goon Library](https://www.nexusmods.com/baldursgate3/mods/12932) \
+  Redundant
+- [Throw Trajectory (Path is interrupted fix)](https://www.nexusmods.com/baldursgate3/mods/13724) \
+  This and the following mod are removed but I still need to finish my implementations of these features. Which is the ability to choose the throwing trajectory, and to allow finesse throwing without issues.
+- [Finesse Throwing Fix](https://www.nexusmods.com/baldursgate3/mods/6012)
+- [All Players In Dialogue](https://www.nexusmods.com/baldursgate3/mods/14330) \
+  Bugged unfortunately, no UI for players joining dialogue with friends
+- [Countdown to Ceremorphosis](https://www.nexusmods.com/baldursgate3/mods/14672) \
+  More people were going to accidentally install this and remove it than those who actually want to use it
+- [JWL Histories and Occupations for Patch 7](https://www.nexusmods.com/baldursgate3/mods/14867) `No ASI Patch`\
+  Integrated in my own patches.
+- Item and Spell Bug Fixes - Mod.io Broken links after 1 week, not really needed anyway.
+
+### Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+
+- [Dark Ranger](https://www.nexusmods.com/baldursgate3/mods/8082) \
+  Replaced by [Umbral Archer - Ranger subclass](https://www.nexusmods.com/baldursgate3/mods/14971).
+
+***
+
+# Moved 📨
+
+### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+
+- [Camp Pants - Item Shipment Framework](https://www.nexusmods.com/baldursgate3/mods/4437)
 
 ***
 
@@ -71,7 +113,7 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 - [Valkrana's Skeleton Emporium](https://www.nexusmods.com/baldursgate3/mods/5808)
 - [Features from DnD 5E Spelljammer](https://www.nexusmods.com/baldursgate3/mods/13195)
 - [The Ruffian - A Strength Rogue](https://www.nexusmods.com/baldursgate3/mods/13512)
-- [The Genie Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/2895) + Added `GenieWarlock_ToggledWrath`.
+- [The Genie Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/2895) + Added `GenieWarlock_ToggledWrath`
 - [The Fathomless Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/2724)
 - [Shadow Magic - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/9420)
 - [Champion fighter PHB 2024](https://www.nexusmods.com/baldursgate3/mods/14957)

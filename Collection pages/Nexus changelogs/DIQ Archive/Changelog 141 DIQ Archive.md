@@ -10,18 +10,6 @@
 
 > Any class mods you started the game as may have included custom items, and will also require use of [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for mid-playthrough updating.
 
-### Spells:
-
--
-
-### Feats:
-
--
-
-### Classes and class features:
-
--
-
 ### Visuals:
 
 - [Shadows of the Gate](https://www.nexusmods.com/baldursgate3/mods/17611) `Shadowed Torches`.\
@@ -46,18 +34,10 @@
 - [Customizable Auto Loot Aura - Item Pickup AoE for Obsessive Hoarders](https://www.nexusmods.com/baldursgate3/mods/2342) + `AoE Reduced 5`.\
   Replaced by [All-In-One Collector Total (Auto Loot)](https://www.nexusmods.com/baldursgate3/mods/17089).
 
-### Items:
-
--
-
 ### UI:
 
 - [5eSpells Icon fixes](https://www.nexusmods.com/baldursgate3/mods/18435) \
   Redundant.
-
-### Dialogue and cutscenes:
-
--
 
 ### Other:
 
