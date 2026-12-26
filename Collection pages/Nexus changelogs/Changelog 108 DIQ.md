@@ -36,7 +36,7 @@
 - [Auto Send Food To Camp](https://www.nexusmods.com/baldursgate3/mods/6086)
 - [Auto Lockpicking](https://www.nexusmods.com/baldursgate3/mods/6188)
 - [Reduce NPC Banter Repetitiveness](https://www.nexusmods.com/baldursgate3/mods/7034)
-- [Encounters Overhaul - Additional Enemies and Encounters](https://www.nexusmods.com/baldursgate3/mods/7740) `ZeroXP`.
+- [Encounters Overhaul - Additional Enemies and Encounters](https://www.nexusmods.com/baldursgate3/mods/7740) `ZeroXP`
 - [ImpUI (ImprovedUI)](https://www.nexusmods.com/baldursgate3/mods/366) Patch7Ready
 - [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162)
 - [Magic Mirror Menu (MMM)](https://www.nexusmods.com/baldursgate3/mods/7258)
@@ -58,7 +58,7 @@
 - [Highlight North](https://www.nexusmods.com/baldursgate3/mods/7613)
 - [Always Show Approvals](https://www.nexusmods.com/baldursgate3/mods/4675)
 - [Darker Paper](https://www.nexusmods.com/baldursgate3/mods/3021)
-- [Vivid Landscapes - Fire and Ashes](https://www.nexusmods.com/baldursgate3/mods/11520) `1k`.
+- [Vivid Landscapes - Fire and Ashes](https://www.nexusmods.com/baldursgate3/mods/11520) `1k`
 - [Baldur's Gate 3 Community Library](https://www.nexusmods.com/baldursgate3/mods/1333)
 - [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224)
 - [Trips' Shader Pack](https://www.nexusmods.com/baldursgate3/mods/4752)
@@ -75,7 +75,7 @@
 - [P4 Bangs Bangs Everywhere (a Fringes and Extra Hair mod)](https://www.nexusmods.com/baldursgate3/mods/4681)
 - [Astralities' Hair Color Supplement](https://www.nexusmods.com/baldursgate3/mods/2002)
 - [Astralities' Hair Color Overhaul](https://www.nexusmods.com/baldursgate3/mods/5020)
-- [Astralities' Hair Color Collection](https://www.nexusmods.com/baldursgate3/mods/7852) + `Compatibility Patch`.
+- [Astralities' Hair Color Collection](https://www.nexusmods.com/baldursgate3/mods/7852) + `Compatibility Patch`
 - [Astralities' Fantasy Skintone Expansion](https://www.nexusmods.com/baldursgate3/mods/2900)
 - [Astralities' Sublime Skintones](https://www.nexusmods.com/baldursgate3/mods/8534)
 - [Draconic Scales - Color Expansion](https://www.nexusmods.com/baldursgate3/mods/10686)
@@ -83,7 +83,7 @@
 - [Trips' Accessory Collection](https://www.nexusmods.com/baldursgate3/mods/2067)
 - [P4 Horn Makeup Lip and Tattoo Colours (Custom and Vanilla)](https://www.nexusmods.com/baldursgate3/mods/340)
 - [LVNDR's makeup and tattoo colours](https://www.nexusmods.com/baldursgate3/mods/5292)
-- [Astralities' Glow Eyes](https://www.nexusmods.com/baldursgate3/mods/4964) + `UTAV Patch`.
+- [Astralities' Glow Eyes](https://www.nexusmods.com/baldursgate3/mods/4964) + `UTAV Patch`
 - [Demon Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/4974)
 - [Feywild Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/9097)
 - [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/6635)
